@@ -1,6 +1,11 @@
 # Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision
 
-> `align` · 2021 · `vlm` · `major` · 原始脉络节点
+> `align` · 2021 · `vlm` · `major`
+
+## 标题对照
+
+- **English** — Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision
+- **中文** — 通过噪声文本监督扩大视觉和视觉语言表示学习
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> While representation learning in NLP has transitioned to training on raw text without human annotations, visual and vision-language representations still rely heavily on curated training datasets that are expensive or require expert knowledge.
+> **English** — While representation learning in NLP has transitioned to training on raw text without human annotations, visual and vision-language representations still rely heavily on curated training datasets that are expensive or require expert knowledge.
+>
+> **中文** — 虽然 NLP 中的表示学习已经转变为在没有人工注释的情况下对原始文本进行训练，但视觉和视觉语言表示仍然严重依赖于昂贵或需要专业知识的精选训练数据集。
 
-> For vision applications, representations are mostly learned using datasets with explicit class labels such as ImageNet or OpenImages.
+> **English** — For vision applications, representations are mostly learned using datasets with explicit class labels such as ImageNet or OpenImages.
+>
+> **中文** — 对于视觉应用，表示主要是使用具有显式类标签的数据集（例如 ImageNet 或 OpenImages）来学习的。
 
 ### 论文摘要（英文原文）
 
 > Pre-trained representations are becoming crucial for many NLP and perception tasks. While representation learning in NLP has transitioned to training on raw text without human annotations, visual and vision-language representations still rely heavily on curated training datasets that are expensive or require expert knowledge. For vision applications, representations are mostly learned using datasets with explicit class labels such as ImageNet or OpenImages. For vision-language, popular datasets like Conceptual Captions, MSCOCO, or CLIP all involve a non-trivial data collection (and cleaning) process. This costly curation process limits the size of datasets and hence hinders the scaling of trained models. In this paper, we leverage a noisy dataset of over one billion image alt-text pairs, obtained without expensive filtering or post-processing steps in the Conceptual Captions dataset. A simple dual-encoder architecture learns to align visual and language representations of the image and text pairs using a contrastive loss. We show that the scale of our corpus can make up for its noise and leads to state-of-the-art representations even with such a simple learning scheme. Our visual representation achieves strong performance when transferred to classification tasks such as ImageNet and VTAB. The aligned visual and language representations enables zero-shot image classification and also set new state-of-the-art results on Flickr30K and MSCOCO image-text retrieval benchmarks, even when compared with more sophisticated cross-attention models. The representations also enable cross-modality search with complex text and text + image queries.
 
+### 论文摘要（中文翻译）
+
+> 预训练表示对于许多 NLP 和感知任务变得至关重要。虽然 NLP 中的表示学习已经转变为在没有人工注释的情况下对原始文本进行训练，但视觉和视觉语言表示仍然严重依赖于昂贵或需要专业知识的精选训练数据集。对于视觉应用，表示主要是使用具有显式类标签的数据集（例如 ImageNet 或 OpenImages）来学习的。对于视觉语言，概念字幕、MSCOCO 或 CLIP 等流行数据集都涉及一个不平凡的数据收集（和清理）过程。这种成本高昂的管理过程限制了数据集的大小，从而阻碍了训练模型的扩展。在本文中，我们利用了包含超过十亿个图像替代文本对的噪声数据集，这些数据集无需在概念字幕数据集中进行昂贵的过滤或后处理步骤即可获得。简单的双编码器架构学习使用对比损失来对齐图像和文本对的视觉和语言表示。我们证明，即使使用如此简单的学习方案，我们的语料库的规模也可以弥补其噪音并产生最先进的表示。当转移到 ImageNet 和 VTAB 等分类任务时，我们的视觉表示实现了强大的性能。对齐的视觉和语言表示实现了零样本图像分类，并且在 Flickr30K 和 MSCOCO 图像文本检索基准上设置了新的最先进结果，即使与更复杂的交叉注意模型相比也是如此。这些表示还支持复杂文本和文本+图像查询的跨模态搜索。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We show that the scale of our corpus can make up for its noise and leads to state-of-the-art representations even with such a simple learning scheme.
+> **English** — We show that the scale of our corpus can make up for its noise and leads to state-of-the-art representations even with such a simple learning scheme.
+>
+> **中文** — 我们证明，即使使用如此简单的学习方案，我们的语料库的规模也可以弥补其噪音并产生最先进的表示。
 
-> Our visual representation achieves strong performance when transferred to classification tasks such as ImageNet and VTAB.
+> **English** — Our visual representation achieves strong performance when transferred to classification tasks such as ImageNet and VTAB.
+>
+> **中文** — 当转移到 ImageNet 和 VTAB 等分类任务时，我们的视觉表示实现了强大的性能。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

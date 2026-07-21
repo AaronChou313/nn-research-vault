@@ -1,19 +1,4 @@
 {
-  "1909.05029": {
-    "title": "Nonadiabatic Sunlight-harvesting",
-    "abstract": "Experimental and theoretical evidence point out to the crucial role of specific resonant intramolecular vibrational modes in the interpretation of long-lived coherences observed in two-dimensional spectra of some natural and synthetic light harvesting complexes. For the natural situation of illumination by incoherent (sun)light, the relevance of these vibrations is analyzed here for light-harvesting vibronic prototype dimers. The detailed analysis of the density matrix dynamics reveals that the inclusion of the intramolecular vibrational modes reinforce up to one order of magnitude the exciton coherence and may increase the populations of lowest energy single exciton states, as well as populations and coherences in the site basis. In sharp contrast to the case of initial-state preparation by coherent (laser)light-sources, the initial thermal state of the local vibrational modes, as well as that of the anti-correlated mode, evolves devoid of non-classical correlations as confirmed by the absence of negative values of its phase-space quasi-probability distribution at all times. Therefore, not only the long-lived coherences observed in two-dimensional spectra are induced by the coherent character of pulsed laser sources, but it is unambiguously shown here that the non-classical character generally assigned to the anti-correlated vibrational mode also comes as the result of the preparation of the initial state by coherent pulsed laser sources.",
-    "published": "2019-07-12T21:19:14Z",
-    "updated": "2019-07-12T21:19:14Z",
-    "authors": [
-      "Leonardo F. Calderón",
-      "Leonardo A. Pachón"
-    ],
-    "categories": [
-      "physics.chem-ph",
-      "physics.bio-ph",
-      "quant-ph"
-    ]
-  },
   "1908.02265": {
     "title": "ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations for Vision-and-Language Tasks",
     "abstract": "We present ViLBERT (short for Vision-and-Language BERT), a model for learning task-agnostic joint representations of image content and natural language. We extend the popular BERT architecture to a multi-modal two-stream model, pro-cessing both visual and textual inputs in separate streams that interact through co-attentional transformer layers. We pretrain our model through two proxy tasks on the large, automatically collected Conceptual Captions dataset and then transfer it to multiple established vision-and-language tasks -- visual question answering, visual commonsense reasoning, referring expressions, and caption-based image retrieval -- by making only minor additions to the base architecture. We observe significant improvements across tasks compared to existing task-specific models -- achieving state-of-the-art on all four tasks. Our work represents a shift away from learning groundings between vision and language only as part of task training and towards treating visual grounding as a pretrainable and transferable capability.",

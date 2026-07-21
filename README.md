@@ -6,7 +6,7 @@
 
 - [总时间线](indexes/timeline.md)：按年份阅读完整发展脉络。
 - [主题索引](indexes/by-branch.md)：按六条研究分支浏览。
-- [覆盖审计](indexes/coverage-audit.md)：查看相对原始脉络补充了哪些工作及原因。
+- [覆盖审计](indexes/coverage-audit.md)：查看知识库覆盖与维护说明。
 - [工作目录](data/works.json)：机器可读的唯一事实源（source of truth）。
 - [逐项报告](reports/)：每个工作一份独立报告。
 - [覆盖范围与分级](methodology/scope-and-levels.md)：说明何谓里程碑、重要工作和改进工作。

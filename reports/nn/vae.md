@@ -1,6 +1,11 @@
 # Auto-Encoding Variational Bayes
 
-> `vae` · 2013 · `nn` · `milestone` · 本轮调研补充节点
+> `vae` · 2013 · `nn` · `milestone`
+
+## 标题对照
+
+- **English** — Auto-Encoding Variational Bayes
+- **中文** — 自动编码变分贝叶斯
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce a stochastic variational inference and learning algorithm that scales to large datasets and, under some mild differentiability conditions, even works in the intractable case.
+> **English** — We introduce a stochastic variational inference and learning algorithm that scales to large datasets and, under some mild differentiability conditions, even works in the intractable case.
+>
+> **中文** — 我们引入了一种随机变分推理和学习算法，该算法可以扩展到大型数据集，并且在一些温和的可微性条件下，甚至可以在棘手的情况下工作。
 
 ### 论文摘要（英文原文）
 
 > How can we perform efficient inference and learning in directed probabilistic models, in the presence of continuous latent variables with intractable posterior distributions, and large datasets? We introduce a stochastic variational inference and learning algorithm that scales to large datasets and, under some mild differentiability conditions, even works in the intractable case. Our contributions are two-fold. First, we show that a reparameterization of the variational lower bound yields a lower bound estimator that can be straightforwardly optimized using standard stochastic gradient methods. Second, we show that for i.i.d. datasets with continuous latent variables per datapoint, posterior inference can be made especially efficient by fitting an approximate inference model (also called a recognition model) to the intractable posterior using the proposed lower bound estimator. Theoretical advantages are reflected in experimental results.
 
+### 论文摘要（中文翻译）
+
+> 在存在具有难以处理的后验分布的连续潜变量和大型数据集的情况下，我们如何在有向概率模型中进行有效的推理和学习？我们引入了一种随机变分推理和学习算法，该算法可以扩展到大型数据集，并且在一些温和的可微性条件下，甚至可以在棘手的情况下工作。我们的贡献是双重的。首先，我们证明了变分下界的重新参数化产生了一个下界估计量，可以使用标准随机梯度方法直接优化。其次，我们证明对于 i.i.d.对于每个数据点具有连续潜在变量的数据集，通过使用所提出的下界估计器将近似推理模型（也称为识别模型）拟合到棘手的后验，可以使后验推理特别有效。理论优势体现在实验结果中。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> First, we show that a reparameterization of the variational lower bound yields a lower bound estimator that can be straightforwardly optimized using standard stochastic gradient methods.
+> **English** — First, we show that a reparameterization of the variational lower bound yields a lower bound estimator that can be straightforwardly optimized using standard stochastic gradient methods.
+>
+> **中文** — 首先，我们证明了变分下界的重新参数化产生了一个下界估计量，可以使用标准随机梯度方法直接优化。
 
-> Second, we show that for i.i.d.
+> **English** — Second, we show that for i.i.d.
+>
+> **中文** — 其次，我们证明对于 i.i.d.
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

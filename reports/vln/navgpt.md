@@ -1,6 +1,11 @@
 # NavGPT: Explicit Reasoning in Vision-and-Language Navigation with Large Language Models
 
-> `navgpt` · 2023 · `vln` · `major` · 原始脉络节点
+> `navgpt` · 2023 · `vln` · `major`
+
+## 标题对照
+
+- **English** — NavGPT: Explicit Reasoning in Vision-and-Language Navigation with Large Language Models
+- **中文** — NavGPT：使用大型语言模型进行视觉和语言导航的显式推理
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In this work, we introduce the NavGPT, a purely LLM-based instruction-following navigation agent, to reveal the reasoning capability of GPT models in complex embodied scenes by performing zero-shot sequential action prediction for vision-and-language navigation (VLN).
+> **English** — In this work, we introduce the NavGPT, a purely LLM-based instruction-following navigation agent, to reveal the reasoning capability of GPT models in complex embodied scenes by performing zero-shot sequential action prediction for vision-and-language navigation (VLN).
+>
+> **中文** — 在这项工作中，我们引入了 NavGPT，一种纯粹基于 LLM 的指令跟踪导航代理，通过对视觉和语言导航（VLN）执行零样本顺序动作预测来揭示 GPT 模型在复杂具体场景中的推理能力。
 
 ### 论文摘要（英文原文）
 
 > Trained with an unprecedented scale of data, large language models (LLMs) like ChatGPT and GPT-4 exhibit the emergence of significant reasoning abilities from model scaling. Such a trend underscored the potential of training LLMs with unlimited language data, advancing the development of a universal embodied agent. In this work, we introduce the NavGPT, a purely LLM-based instruction-following navigation agent, to reveal the reasoning capability of GPT models in complex embodied scenes by performing zero-shot sequential action prediction for vision-and-language navigation (VLN). At each step, NavGPT takes the textual descriptions of visual observations, navigation history, and future explorable directions as inputs to reason the agent's current status, and makes the decision to approach the target. Through comprehensive experiments, we demonstrate NavGPT can explicitly perform high-level planning for navigation, including decomposing instruction into sub-goal, integrating commonsense knowledge relevant to navigation task resolution, identifying landmarks from observed scenes, tracking navigation progress, and adapting to exceptions with plan adjustment. Furthermore, we show that LLMs is capable of generating high-quality navigational instructions from observations and actions along a path, as well as drawing accurate top-down metric trajectory given the agent's navigation history. Despite the performance of using NavGPT to zero-shot R2R tasks still falling short of trained models, we suggest adapting multi-modality inputs for LLMs to use as visual navigation agents and applying the explicit reasoning of LLMs to benefit learning-based models.
 
+### 论文摘要（中文翻译）
+
+> ChatGPT 和 GPT-4 等大型语言模型 (LLM) 经过前所未有的数据规模训练，通过模型扩展展现出显着的推理能力。这种趋势凸显了用无限语言数据训练法学硕士的潜力，推动了通用实体代理的开发。在这项工作中，我们引入了 NavGPT，一种纯粹基于 LLM 的指令跟踪导航代理，通过对视觉和语言导航（VLN）执行零样本顺序动作预测来揭示 GPT 模型在复杂具体场景中的推理能力。在每一步中，NavGPT 都会将视觉观察、导航历史和未来可探索方向的文本描述作为输入来推理智能体的当前状态，并做出接近目标的决定。通过全面的实验，我们证明 NavGPT 可以明确地执行高级导航规划，包括将指令分解为子目标、整合与导航任务分辨率相关的常识知识、从观察到的场景中识别地标、跟踪导航进度以及通过计划调整来适应异常情况。此外，我们还表明，LLM 能够根据路径上的观察和动作生成高质量的导航指令，并根据代理的导航历史绘制准确的自上而下的度量轨迹。尽管使用 NavGPT 执行零样本 R2R 任务的性能仍然低于经过训练的模型，但我们建议采用 LLM 的多模态输入作为视觉导航代理，并应用 LLM 的显式推理来使基于学习的模型受益。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Through comprehensive experiments, we demonstrate NavGPT can explicitly perform high-level planning for navigation, including decomposing instruction into sub-goal, integrating commonsense knowledge relevant to navigation task resolution, identifying landmarks from observed scenes, tracking navigation progress, and adapting to exceptions with plan adjustment.
+> **English** — Through comprehensive experiments, we demonstrate NavGPT can explicitly perform high-level planning for navigation, including decomposing instruction into sub-goal, integrating commonsense knowledge relevant to navigation task resolution, identifying landmarks from observed scenes, tracking navigation progress, and adapting to exceptions with plan adjustment.
+>
+> **中文** — 通过全面的实验，我们证明 NavGPT 可以明确地执行高级导航规划，包括将指令分解为子目标、整合与导航任务分辨率相关的常识知识、从观察到的场景中识别地标、跟踪导航进度以及通过计划调整来适应异常情况。
 
-> Furthermore, we show that LLMs is capable of generating high-quality navigational instructions from observations and actions along a path, as well as drawing accurate top-down metric trajectory given the agent's navigation history.
+> **English** — Furthermore, we show that LLMs is capable of generating high-quality navigational instructions from observations and actions along a path, as well as drawing accurate top-down metric trajectory given the agent's navigation history.
+>
+> **中文** — 此外，我们还表明，LLM 能够根据路径上的观察和动作生成高质量的导航指令，并根据代理的导航历史绘制准确的自上而下的度量轨迹。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

@@ -1,6 +1,11 @@
 # Language Models are Unsupervised Multitask Learners
 
-> `gpt2` · 2019 · `llm` · `major` · 本轮调研补充节点
+> `gpt2` · 2019 · `llm` · `major`
+
+## 标题对照
+
+- **English** — Language Models are Unsupervised Multitask Learners
+- **中文** — 语言模型是无监督的多任务学习者
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

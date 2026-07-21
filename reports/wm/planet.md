@@ -1,6 +1,11 @@
 # Learning Latent Dynamics for Planning from Pixels
 
-> `planet` · 2019 · `wm` · `milestone` · 原始脉络节点
+> `planet` · 2019 · `wm` · `milestone`
+
+## 标题对照
+
+- **English** — Learning Latent Dynamics for Planning from Pixels
+- **中文** — 从像素学习规划的潜在动态
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We propose the Deep Planning Network (PlaNet), a purely model-based agent that learns the environment dynamics from images and chooses actions through fast online planning in latent space.
+> **English** — We propose the Deep Planning Network (PlaNet), a purely model-based agent that learns the environment dynamics from images and chooses actions through fast online planning in latent space.
+>
+> **中文** — 我们提出了深度规划网络（PlaNet），这是一种纯粹基于模型的代理，可以从图像中学习环境动态，并通过潜在空间中的快速在线规划来选择动作。
 
-> Moreover, we propose a multi-step variational inference objective that we name latent overshooting.
+> **English** — Moreover, we propose a multi-step variational inference objective that we name latent overshooting.
+>
+> **中文** — 此外，我们提出了一个多步变分推理目标，我们将其命名为潜在超调。
 
 ### 论文摘要（英文原文）
 
 > Planning has been very successful for control tasks with known environment dynamics. To leverage planning in unknown environments, the agent needs to learn the dynamics from interactions with the world. However, learning dynamics models that are accurate enough for planning has been a long-standing challenge, especially in image-based domains. We propose the Deep Planning Network (PlaNet), a purely model-based agent that learns the environment dynamics from images and chooses actions through fast online planning in latent space. To achieve high performance, the dynamics model must accurately predict the rewards ahead for multiple time steps. We approach this using a latent dynamics model with both deterministic and stochastic transition components. Moreover, we propose a multi-step variational inference objective that we name latent overshooting. Using only pixel observations, our agent solves continuous control tasks with contact dynamics, partial observability, and sparse rewards, which exceed the difficulty of tasks that were previously solved by planning with learned models. PlaNet uses substantially fewer episodes and reaches final performance close to and sometimes higher than strong model-free algorithms.
 
+### 论文摘要（中文翻译）
+
+> 对于具有已知环境动态的控制任务来说，规划非常成功。为了在未知环境中利用规划，智能体需要从与世界的交互中学习动态。然而，学习足够准确的动态模型来进行规划一直是一个长期的挑战，特别是在基于图像的领域。我们提出了深度规划网络（PlaNet），这是一种纯粹基于模型的代理，可以从图像中学习环境动态，并通过潜在空间中的快速在线规划来选择动作。为了实现高性能，动态模型必须准确预测多个时间步骤的未来奖励。我们使用具有确定性和随机转换分量的潜在动力学模型来解决这个问题。此外，我们提出了一个多步变分推理目标，我们将其命名为潜在超调。仅使用像素观察，我们的代理就可以解决具有接触动力学、部分可观察性和稀疏奖励的连续控制任务，这超出了之前通过学习模型进行规划来解决的任务的难度。 PlaNet 使用的剧集数量少得多，最终性能接近甚至有时高于强大的无模型算法。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> To achieve high performance, the dynamics model must accurately predict the rewards ahead for multiple time steps.
+> **English** — To achieve high performance, the dynamics model must accurately predict the rewards ahead for multiple time steps.
+>
+> **中文** — 为了实现高性能，动态模型必须准确预测多个时间步骤的未来奖励。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

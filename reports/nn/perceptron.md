@@ -1,6 +1,11 @@
 # The Perceptron
 
-> `perceptron` · 1958 · `nn` · `milestone` · 原始脉络节点
+> `perceptron` · 1958 · `nn` · `milestone`
+
+## 标题对照
+
+- **English** — The Perceptron
+- **中文** — 感知器
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

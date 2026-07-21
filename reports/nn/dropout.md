@@ -1,6 +1,11 @@
 # Improving Neural Networks by Preventing Co-adaptation of Feature Detectors
 
-> `dropout` · 2014 · `nn` · `major` · 本轮调研补充节点
+> `dropout` · 2014 · `nn` · `major`
+
+## 标题对照
+
+- **English** — Improving Neural Networks by Preventing Co-adaptation of Feature Detectors
+- **中文** — 通过防止特征检测器的共同适应来改进神经网络
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> This "overfitting" is greatly reduced by randomly omitting half of the feature detectors on each training case.
+> **English** — This "overfitting" is greatly reduced by randomly omitting half of the feature detectors on each training case.
+>
+> **中文** — 通过在每个训练案例中随机省略一半的特征检测器，可以大大减少这种“过度拟合”。
 
-> This prevents complex co-adaptations in which a feature detector is only helpful in the context of several other specific feature detectors.
+> **English** — This prevents complex co-adaptations in which a feature detector is only helpful in the context of several other specific feature detectors.
+>
+> **中文** — 这可以防止复杂的协同适应，其中特征检测器仅在几个其他特定特征检测器的上下文中才有帮助。
 
 ### 论文摘要（英文原文）
 
 > When a large feedforward neural network is trained on a small training set, it typically performs poorly on held-out test data. This "overfitting" is greatly reduced by randomly omitting half of the feature detectors on each training case. This prevents complex co-adaptations in which a feature detector is only helpful in the context of several other specific feature detectors. Instead, each neuron learns to detect a feature that is generally helpful for producing the correct answer given the combinatorially large variety of internal contexts in which it must operate. Random "dropout" gives big improvements on many benchmark tasks and sets new records for speech and object recognition.
 
+### 论文摘要（中文翻译）
+
+> 当大型前馈神经网络在小型训练集上进行训练时，它通常在保留的测试数据上表现不佳。通过在每个训练案例中随机省略一半的特征检测器，可以大大减少这种“过度拟合”。这可以防止复杂的协同适应，其中特征检测器仅在几个其他特定特征检测器的上下文中才有帮助。相反，每个神经元都会学习检测一个特征，该特征通常有助于在给定其必须运行的各种内部上下文组合的情况下产生正确的答案。随机“dropout”在许多基准任务上带来了巨大的改进，并为语音和物体识别创造了新的记录。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Random "dropout" gives big improvements on many benchmark tasks and sets new records for speech and object recognition.
+> **English** — Random "dropout" gives big improvements on many benchmark tasks and sets new records for speech and object recognition.
+>
+> **中文** — 随机“dropout”在许多基准任务上带来了巨大的改进，并为语音和物体识别创造了新的记录。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

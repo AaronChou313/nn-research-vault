@@ -1,6 +1,11 @@
 # Revisiting Feature Prediction for Learning Visual Representations from Video
 
-> `vjepa` · 2024 · `wm` · `major` · 本轮调研补充节点
+> `vjepa` · 2024 · `wm` · `major`
+
+## 标题对照
+
+- **English** — Revisiting Feature Prediction for Learning Visual Representations from Video
+- **中文** — 重新审视特征预测以从视频中学习视觉表示
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> The models are trained on 2 million videos collected from public datasets and are evaluated on downstream image and video tasks.
+> **English** — The models are trained on 2 million videos collected from public datasets and are evaluated on downstream image and video tasks.
+>
+> **中文** — 这些模型使用从公共数据集中收集的 200 万个视频进行训练，并针对下游图像和视频任务进行评估。
 
-> Our results show that learning by predicting video features leads to versatile visual representations that perform well on both motion and appearance-based tasks, without adaption of the model's parameters; e.g., using a frozen backbone.
+> **English** — Our results show that learning by predicting video features leads to versatile visual representations that perform well on both motion and appearance-based tasks, without adaption of the model's parameters; e.g., using a frozen backbone.
+>
+> **中文** — 我们的结果表明，通过预测视频特征进行学习可以产生多种视觉表示，在基于运动和外观的任务上表现良好，而无需调整模型参数；例如，使用冷冻的骨干。
 
 ### 论文摘要（英文原文）
 
 > This paper explores feature prediction as a stand-alone objective for unsupervised learning from video and introduces V-JEPA, a collection of vision models trained solely using a feature prediction objective, without the use of pretrained image encoders, text, negative examples, reconstruction, or other sources of supervision. The models are trained on 2 million videos collected from public datasets and are evaluated on downstream image and video tasks. Our results show that learning by predicting video features leads to versatile visual representations that perform well on both motion and appearance-based tasks, without adaption of the model's parameters; e.g., using a frozen backbone. Our largest model, a ViT-H/16 trained only on videos, obtains 81.9% on Kinetics-400, 72.2% on Something-Something-v2, and 77.9% on ImageNet1K.
 
+### 论文摘要（中文翻译）
+
+> 本文探讨了特征预测作为视频无监督学习的独立目标，并介绍了 V-JEPA，这是一组仅使用特征预测目标训练的视觉模型集合，不使用预训练的图像编码器、文本、负例、重建或其他监督源。这些模型使用从公共数据集中收集的 200 万个视频进行训练，并针对下游图像和视频任务进行评估。我们的结果表明，通过预测视频特征进行学习可以产生多种视觉表示，在基于运动和外观的任务上表现良好，而无需调整模型参数；例如，使用冷冻的骨干。我们最大的模型，仅在视频上训练的 ViT-H/16，在 Kinetics-400 上获得 81.9%，在 Something-Something-v2 上获得 72.2%，在 ImageNet1K 上获得 77.9%。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Our results show that learning by predicting video features leads to versatile visual representations that perform well on both motion and appearance-based tasks, without adaption of the model's parameters; e.g., using a frozen backbone.
+> **English** — Our results show that learning by predicting video features leads to versatile visual representations that perform well on both motion and appearance-based tasks, without adaption of the model's parameters; e.g., using a frozen backbone.
+>
+> **中文** — 我们的结果表明，通过预测视频特征进行学习可以产生多种视觉表示，在基于运动和外观的任务上表现良好，而无需调整模型参数；例如，使用冷冻的骨干。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

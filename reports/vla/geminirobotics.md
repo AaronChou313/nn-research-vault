@@ -1,6 +1,11 @@
 # Gemini Robotics Brings AI into the Physical World
 
-> `geminirobotics` · 2025 · `vla` · `system` · 原始脉络节点
+> `geminirobotics` · 2025 · `vla` · `system`
+
+## 标题对照
+
+- **English** — Gemini Robotics Brings AI into the Physical World
+- **中文** — Gemini Robotics 将人工智能带入物理世界
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

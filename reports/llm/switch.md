@@ -1,6 +1,11 @@
 # Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity
 
-> `switch` · 2021 · `llm` · `major` · 本轮调研补充节点
+> `switch` · 2021 · `llm` · `major`
+
+## 标题对照
+
+- **English** — Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity
+- **中文** — 开关变压器：通过简单高效的稀疏性扩展到万亿参数模型
 
 ## 一句话定位
 
@@ -18,23 +23,37 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Mixture of Experts (MoE) defies this and instead selects different parameters for each incoming example.
+> **English** — Mixture of Experts (MoE) defies this and instead selects different parameters for each incoming example.
+>
+> **中文** — 专家混合 (MoE) 违背了这一点，而是为每个传入的示例选择不同的参数。
 
-> The result is a sparsely-activated model -- with outrageous numbers of parameters -- but a constant computational cost.
+> **English** — The result is a sparsely-activated model -- with outrageous numbers of parameters -- but a constant computational cost.
+>
+> **中文** — 结果是一个稀疏激活的模型——参数数量惊人——但计算成本恒定。
 
 ### 论文摘要（英文原文）
 
 > In deep learning, models typically reuse the same parameters for all inputs. Mixture of Experts (MoE) defies this and instead selects different parameters for each incoming example. The result is a sparsely-activated model -- with outrageous numbers of parameters -- but a constant computational cost. However, despite several notable successes of MoE, widespread adoption has been hindered by complexity, communication costs and training instability -- we address these with the Switch Transformer. We simplify the MoE routing algorithm and design intuitive improved models with reduced communication and computational costs. Our proposed training techniques help wrangle the instabilities and we show large sparse models may be trained, for the first time, with lower precision (bfloat16) formats. We design models based off T5-Base and T5-Large to obtain up to 7x increases in pre-training speed with the same computational resources. These improvements extend into multilingual settings where we measure gains over the mT5-Base version across all 101 languages. Finally, we advance the current scale of language models by pre-training up to trillion parameter models on the "Colossal Clean Crawled Corpus" and achieve a 4x speedup over the T5-XXL model.
 
+### 论文摘要（中文翻译）
+
+> 在深度学习中，模型通常对所有输入重用相同的参数。专家混合 (MoE) 违背了这一点，而是为每个传入的示例选择不同的参数。结果是一个稀疏激活的模型——参数数量惊人——但计算成本恒定。然而，尽管 MoE 取得了一些显着的成功，但复杂性、通信成本和培训不稳定阻碍了广泛采用 - 我们通过 Switch Transformer 解决这些问题。我们简化了 MoE 路由算法，并设计了直观的改进模型，降低了通信和计算成本。我们提出的训练技术有助于解决不稳定性问题，并且我们首次展示了大型稀疏模型可以使用较低精度（bfloat16）格式进行训练。我们基于 T5-Base 和 T5-Large 设计模型，以在相同的计算资源下获得高达 7 倍的预训练速度提升。这些改进扩展到多语言设置，我们在所有 101 种语言中衡量 mT5-Base 版本的增益。最后，我们通过在“Colossal Clean Crawled Corpus”上预训练多达万亿参数的模型来推进当前语言模型的规模，并实现比 T5-XXL 模型 4 倍的加速。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We simplify the MoE routing algorithm and design intuitive improved models with reduced communication and computational costs.
+> **English** — We simplify the MoE routing algorithm and design intuitive improved models with reduced communication and computational costs.
+>
+> **中文** — 我们简化了 MoE 路由算法，并设计了直观的改进模型，降低了通信和计算成本。
 
-> Our proposed training techniques help wrangle the instabilities and we show large sparse models may be trained, for the first time, with lower precision (bfloat16) formats.
+> **English** — Our proposed training techniques help wrangle the instabilities and we show large sparse models may be trained, for the first time, with lower precision (bfloat16) formats.
+>
+> **中文** — 我们提出的训练技术有助于解决不稳定性问题，并且我们首次展示了大型稀疏模型可以使用较低精度（bfloat16）格式进行训练。
 
-> These improvements extend into multilingual settings where we measure gains over the mT5-Base version across all 101 languages.
+> **English** — These improvements extend into multilingual settings where we measure gains over the mT5-Base version across all 101 languages.
+>
+> **中文** — 这些改进扩展到多语言设置，我们在所有 101 种语言中衡量 mT5-Base 版本的增益。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

@@ -1,6 +1,11 @@
 # Gradient-Based Learning Applied to Document Recognition
 
-> `lenet` · 1998 · `nn` · `milestone` · 原始脉络节点
+> `lenet` · 1998 · `nn` · `milestone`
+
+## 标题对照
+
+- **English** — Gradient-Based Learning Applied to Document Recognition
+- **中文** — 基于梯度的学习应用于文档识别
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

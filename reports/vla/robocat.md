@@ -1,6 +1,11 @@
 # RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation
 
-> `robocat` · 2023 · `vla` · `major` · 本轮调研补充节点
+> `robocat` · 2023 · `vla` · `major`
+
+## 标题对照
+
+- **English** — RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation
+- **中文** — RoboCat：一种自我改进的机器人操作多面手
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Inspired by recent advances in foundation models for vision and language, we propose a multi-embodiment, multi-task generalist agent for robotic manipulation.
+> **English** — Inspired by recent advances in foundation models for vision and language, we propose a multi-embodiment, multi-task generalist agent for robotic manipulation.
+>
+> **中文** — 受视觉和语言基础模型最新进展的启发，我们提出了一种用于机器人操作的多实施例、多任务通用智能体。
 
 ### 论文摘要（英文原文）
 
 > The ability to leverage heterogeneous robotic experience from different robots and tasks to quickly master novel skills and embodiments has the potential to transform robot learning. Inspired by recent advances in foundation models for vision and language, we propose a multi-embodiment, multi-task generalist agent for robotic manipulation. This agent, named RoboCat, is a visual goal-conditioned decision transformer capable of consuming action-labelled visual experience. This data spans a large repertoire of motor control skills from simulated and real robotic arms with varying sets of observations and actions. With RoboCat, we demonstrate the ability to generalise to new tasks and robots, both zero-shot as well as through adaptation using only 100-1000 examples for the target task. We also show how a trained model itself can be used to generate data for subsequent training iterations, thus providing a basic building block for an autonomous improvement loop. We investigate the agent's capabilities, with large-scale evaluations both in simulation and on three different real robot embodiments. We find that as we grow and diversify its training data, RoboCat not only shows signs of cross-task transfer, but also becomes more efficient at adapting to new tasks.
 
+### 论文摘要（中文翻译）
+
+> 利用来自不同机器人和任务的异构机器人经验来快速掌握新颖的技能和实施例的能力有可能改变机器人的学习。受视觉和语言基础模型最新进展的启发，我们提出了一种用于机器人操作的多实施例、多任务通用智能体。该代理名为 RoboCat，是一种视觉目标条件决策转换器，能够消耗带有动作标记的视觉体验。这些数据涵盖了来自模拟和真实机器人手臂的大量运动控制技能，以及不同的观察和动作集。通过 RoboCat，我们展示了泛化到新任务和机器人的能力，既可以是零样本，也可以通过仅使用 100-1000 个目标任务示例进行适应。我们还展示了如何使用经过训练的模型本身来生成用于后续训练迭代的数据，从而为自主改进循环提供基本构建块。我们通过模拟和三个不同的真实机器人实施例进行大规模评估来研究代理的能力。我们发现，随着训练数据的增长和多样化，RoboCat 不仅表现出跨任务迁移的迹象，而且在适应新任务方面也变得更加高效。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> With RoboCat, we demonstrate the ability to generalise to new tasks and robots, both zero-shot as well as through adaptation using only 100-1000 examples for the target task.
+> **English** — With RoboCat, we demonstrate the ability to generalise to new tasks and robots, both zero-shot as well as through adaptation using only 100-1000 examples for the target task.
+>
+> **中文** — 通过 RoboCat，我们展示了泛化到新任务和机器人的能力，既可以是零样本，也可以通过仅使用 100-1000 个目标任务示例进行适应。
 
-> We also show how a trained model itself can be used to generate data for subsequent training iterations, thus providing a basic building block for an autonomous improvement loop.
+> **English** — We also show how a trained model itself can be used to generate data for subsequent training iterations, thus providing a basic building block for an autonomous improvement loop.
+>
+> **中文** — 我们还展示了如何使用经过训练的模型本身来生成用于后续训练迭代的数据，从而为自主改进循环提供基本构建块。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

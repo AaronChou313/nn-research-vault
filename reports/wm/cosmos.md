@@ -1,6 +1,11 @@
 # Cosmos World Foundation Model Platform for Physical AI
 
-> `cosmos` · 2025 · `wm` · `major` · 原始脉络节点
+> `cosmos` · 2025 · `wm` · `major`
+
+## 标题对照
+
+- **English** — Cosmos World Foundation Model Platform for Physical AI
+- **中文** — 物理人工智能的 Cosmos World 基础模型平台
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In this paper, we present the Cosmos World Foundation Model Platform to help developers build customized world models for their Physical AI setups.
+> **English** — In this paper, we present the Cosmos World Foundation Model Platform to help developers build customized world models for their Physical AI setups.
+>
+> **中文** — 在本文中，我们提出了 Cosmos World 基础模型平台，以帮助开发人员为其物理 AI 设置构建定制的世界模型。
 
-> To help Physical AI builders solve the most critical problems of our society, we make Cosmos open-source and our models open-weight with permissive licenses available via https://github.com/nvidia-cosmos/cosmos-predict1.
+> **English** — To help Physical AI builders solve the most critical problems of our society, we make Cosmos open-source and our models open-weight with permissive licenses available via https://github.com/nvidia-cosmos/cosmos-predict1.
+>
+> **中文** — 为了帮助物理人工智能构建者解决我们社会最关键的问题，我们将 Cosmos 开源，并将我们的模型开放权重，并通过 https://github.com/nvidia-cosmos/cosmos-predict1 提供许可。
 
 ### 论文摘要（英文原文）
 
 > Physical AI needs to be trained digitally first. It needs a digital twin of itself, the policy model, and a digital twin of the world, the world model. In this paper, we present the Cosmos World Foundation Model Platform to help developers build customized world models for their Physical AI setups. We position a world foundation model as a general-purpose world model that can be fine-tuned into customized world models for downstream applications. Our platform covers a video curation pipeline, pre-trained world foundation models, examples of post-training of pre-trained world foundation models, and video tokenizers. To help Physical AI builders solve the most critical problems of our society, we make Cosmos open-source and our models open-weight with permissive licenses available via https://github.com/nvidia-cosmos/cosmos-predict1.
 
+### 论文摘要（中文翻译）
+
+> 物理人工智能首先需要进行数字化训练。它需要自身的数字孪生，即政策模型，以及世界的数字孪生，即世界模型。在本文中，我们提出了 Cosmos World 基础模型平台，以帮助开发人员为其物理 AI 设置构建定制的世界模型。我们将世界基础模型定位为通用世界模型，可以微调为下游应用程序的定制世界模型。我们的平台涵盖视频管理管道、预训练的世界基础模型、预训练的世界基础模型的后训练示例以及视频标记器。为了帮助物理人工智能构建者解决我们社会最关键的问题，我们将 Cosmos 开源，并将我们的模型开放权重，并通过 https://github.com/nvidia-cosmos/cosmos-predict1 提供许可。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Our platform covers a video curation pipeline, pre-trained world foundation models, examples of post-training of pre-trained world foundation models, and video tokenizers.
+> **English** — Our platform covers a video curation pipeline, pre-trained world foundation models, examples of post-training of pre-trained world foundation models, and video tokenizers.
+>
+> **中文** — 我们的平台涵盖视频管理管道、预训练的世界基础模型、预训练的世界基础模型的后训练示例以及视频标记器。
 
-> To help Physical AI builders solve the most critical problems of our society, we make Cosmos open-source and our models open-weight with permissive licenses available via https://github.com/nvidia-cosmos/cosmos-predict1.
+> **English** — To help Physical AI builders solve the most critical problems of our society, we make Cosmos open-source and our models open-weight with permissive licenses available via https://github.com/nvidia-cosmos/cosmos-predict1.
+>
+> **中文** — 为了帮助物理人工智能构建者解决我们社会最关键的问题，我们将 Cosmos 开源，并将我们的模型开放权重，并通过 https://github.com/nvidia-cosmos/cosmos-predict1 提供许可。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

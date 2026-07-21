@@ -1,6 +1,11 @@
 # LLaMA: Open and Efficient Foundation Language Models
 
-> `llama` · 2023 · `llm` · `major` · 原始脉络节点
+> `llama` · 2023 · `llm` · `major`
+
+## 标题对照
+
+- **English** — LLaMA: Open and Efficient Foundation Language Models
+- **中文** — LLaMA：开放高效的基础语言模型
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce LLaMA, a collection of foundation language models ranging from 7B to 65B parameters.
+> **English** — We introduce LLaMA, a collection of foundation language models ranging from 7B to 65B parameters.
+>
+> **中文** — 我们介绍 LLaMA，这是一个基础语言模型的集合，参数范围从 7B 到 65B。
 
-> We train our models on trillions of tokens, and show that it is possible to train state-of-the-art models using publicly available datasets exclusively, without resorting to proprietary and inaccessible datasets.
+> **English** — We train our models on trillions of tokens, and show that it is possible to train state-of-the-art models using publicly available datasets exclusively, without resorting to proprietary and inaccessible datasets.
+>
+> **中文** — 我们在数万亿个代币上训练我们的模型，并表明可以专门使用公开可用的数据集来训练最先进的模型，而无需诉诸专有的和无法访问的数据集。
 
-> We release all our models to the research community.
+> **English** — We release all our models to the research community.
+>
+> **中文** — 我们向研究界发布了所有模型。
 
 ### 论文摘要（英文原文）
 
 > We introduce LLaMA, a collection of foundation language models ranging from 7B to 65B parameters. We train our models on trillions of tokens, and show that it is possible to train state-of-the-art models using publicly available datasets exclusively, without resorting to proprietary and inaccessible datasets. In particular, LLaMA-13B outperforms GPT-3 (175B) on most benchmarks, and LLaMA-65B is competitive with the best models, Chinchilla-70B and PaLM-540B. We release all our models to the research community.
 
+### 论文摘要（中文翻译）
+
+> 我们介绍 LLaMA，这是一个基础语言模型的集合，参数范围从 7B 到 65B。我们在数万亿个代币上训练我们的模型，并表明可以专门使用公开可用的数据集来训练最先进的模型，而无需诉诸专有的和无法访问的数据集。特别是，LLaMA-13B 在大多数基准测试中都优于 GPT-3 (175B)，而 LLaMA-65B 可以与最好的模型 Chinchilla-70B 和 PaLM-540B 竞争。我们向研究界发布了所有模型。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> In particular, LLaMA-13B outperforms GPT-3 (175B) on most benchmarks, and LLaMA-65B is competitive with the best models, Chinchilla-70B and PaLM-540B.
+> **English** — In particular, LLaMA-13B outperforms GPT-3 (175B) on most benchmarks, and LLaMA-65B is competitive with the best models, Chinchilla-70B and PaLM-540B.
+>
+> **中文** — 特别是，LLaMA-13B 在大多数基准测试中都优于 GPT-3 (175B)，而 LLaMA-65B 可以与最好的模型 Chinchilla-70B 和 PaLM-540B 竞争。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

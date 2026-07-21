@@ -1,6 +1,11 @@
 # Model-Based Reinforcement Learning for Atari
 
-> `simple` · 2019 · `wm` · `major` · 本轮调研补充节点
+> `simple` · 2019 · `wm` · `major`
+
+## 标题对照
+
+- **English** — Model-Based Reinforcement Learning for Atari
+- **中文** — Atari 基于模型的强化学习
 
 ## 一句话定位
 
@@ -18,17 +23,25 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We describe Simulated Policy Learning (SimPLe), a complete model-based deep RL algorithm based on video prediction models and present a comparison of several model architectures, including a novel architecture that yields the best results in our setting.
+> **English** — We describe Simulated Policy Learning (SimPLe), a complete model-based deep RL algorithm based on video prediction models and present a comparison of several model architectures, including a novel architecture that yields the best results in our setting.
+>
+> **中文** — 我们描述了模拟策略学习 (SimPLe)，这是一种基于视频预测模型的完整的基于模型的深度 RL 算法，并比较了几种模型架构，包括在我们的设置中产生最佳结果的新颖架构。
 
 ### 论文摘要（英文原文）
 
 > Model-free reinforcement learning (RL) can be used to learn effective policies for complex tasks, such as Atari games, even from image observations. However, this typically requires very large amounts of interaction -- substantially more, in fact, than a human would need to learn the same games. How can people learn so quickly? Part of the answer may be that people can learn how the game works and predict which actions will lead to desirable outcomes. In this paper, we explore how video prediction models can similarly enable agents to solve Atari games with fewer interactions than model-free methods. We describe Simulated Policy Learning (SimPLe), a complete model-based deep RL algorithm based on video prediction models and present a comparison of several model architectures, including a novel architecture that yields the best results in our setting. Our experiments evaluate SimPLe on a range of Atari games in low data regime of 100k interactions between the agent and the environment, which corresponds to two hours of real-time play. In most games SimPLe outperforms state-of-the-art model-free algorithms, in some games by over an order of magnitude.
 
+### 论文摘要（中文翻译）
+
+> 无模型强化学习 (RL) 可用于学习复杂任务的有效策略，例如 Atari 游戏，甚至可以通过图像观察来学习。然而，这通常需要大量的交互——事实上，比人类学习相同游戏所需的交互要多得多。人们怎么能学得这么快呢？部分答案可能是人们可以了解游戏的运作方式并预测哪些行动会带来理想的结果。在本文中，我们探讨了视频预测模型如何同样使代理能够以比无模型方法更少的交互来解决 Atari 游戏。我们描述了模拟策略学习 (SimPLe)，这是一种基于视频预测模型的完整的基于模型的深度 RL 算法，并比较了几种模型架构，包括在我们的设置中产生最佳结果的新颖架构。我们的实验在代理与环境之间进行 10 万次交互（相当于两个小时的实时游戏）的低数据状态下，在一系列 Atari 游戏上评估了 SimPLe。在大多数游戏中，SimPLe 的性能优于最先进的无模型算法，在某些游戏中超出一个数量级。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> In most games SimPLe outperforms state-of-the-art model-free algorithms, in some games by over an order of magnitude.
+> **English** — In most games SimPLe outperforms state-of-the-art model-free algorithms, in some games by over an order of magnitude.
+>
+> **中文** — 在大多数游戏中，SimPLe 的性能优于最先进的无模型算法，在某些游戏中超出一个数量级。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

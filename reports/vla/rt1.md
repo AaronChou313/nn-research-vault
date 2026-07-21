@@ -1,6 +1,11 @@
 # RT-1: Robotics Transformer for Real-World Control at Scale
 
-> `rt1` · 2022 · `vla` · `major` · 原始脉络节点
+> `rt1` · 2022 · `vla` · `major`
+
+## 标题对照
+
+- **English** — RT-1: Robotics Transformer for Real-World Control at Scale
+- **中文** — RT-1：用于大规模现实世界控制的机器人变压器
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In this paper, we present a model class, dubbed Robotics Transformer, that exhibits promising scalable model properties.
+> **English** — In this paper, we present a model class, dubbed Robotics Transformer, that exhibits promising scalable model properties.
+>
+> **中文** — 在本文中，我们提出了一个名为 Robotics Transformer 的模型类，它展现了有前途的可扩展模型属性。
 
-> We verify our conclusions in a study of different model classes and their ability to generalize as a function of the data size, model size, and data diversity based on a large-scale data collection on real robots performing real-world tasks.
+> **English** — We verify our conclusions in a study of different model classes and their ability to generalize as a function of the data size, model size, and data diversity based on a large-scale data collection on real robots performing real-world tasks.
+>
+> **中文** — 我们通过对不同模型类别的研究以及它们作为数据大小、模型大小和数据多样性的函数的概括能力来验证我们的结论，这些能力基于执行现实世界任务的真实机器人的大规模数据收集。
 
 ### 论文摘要（英文原文）
 
 > By transferring knowledge from large, diverse, task-agnostic datasets, modern machine learning models can solve specific downstream tasks either zero-shot or with small task-specific datasets to a high level of performance. While this capability has been demonstrated in other fields such as computer vision, natural language processing or speech recognition, it remains to be shown in robotics, where the generalization capabilities of the models are particularly critical due to the difficulty of collecting real-world robotic data. We argue that one of the keys to the success of such general robotic models lies with open-ended task-agnostic training, combined with high-capacity architectures that can absorb all of the diverse, robotic data. In this paper, we present a model class, dubbed Robotics Transformer, that exhibits promising scalable model properties. We verify our conclusions in a study of different model classes and their ability to generalize as a function of the data size, model size, and data diversity based on a large-scale data collection on real robots performing real-world tasks. The project's website and videos can be found at robotics-transformer1.github.io
 
+### 论文摘要（中文翻译）
+
+> 通过从大型、多样化、与任务无关的数据集中转移知识，现代机器学习模型可以零样本或使用小型特定于任务的数据集来解决特定的下游任务，从而达到高水平的性能。虽然这种能力已经在计算机视觉、自然语言处理或语音识别等其他领域得到了证明，但它仍有待在机器人技术中得到证明，由于收集现实世界的机器人数据的困难，模型的泛化能力尤其重要。我们认为，此类通用机器人模型成功的关键之一在于开放式任务无关训练，与可以吸收所有多样化机器人数据的高容量架构相结合。在本文中，我们提出了一个名为 Robotics Transformer 的模型类，它展现了有前途的可扩展模型属性。我们通过对不同模型类别的研究以及它们作为数据大小、模型大小和数据多样性的函数的概括能力来验证我们的结论，这些能力基于执行现实世界任务的真实机器人的大规模数据收集。该项目的网站和视频可以在 robots-transformer1.github.io 上找到
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We verify our conclusions in a study of different model classes and their ability to generalize as a function of the data size, model size, and data diversity based on a large-scale data collection on real robots performing real-world tasks.
+> **English** — We verify our conclusions in a study of different model classes and their ability to generalize as a function of the data size, model size, and data diversity based on a large-scale data collection on real robots performing real-world tasks.
+>
+> **中文** — 我们通过对不同模型类别的研究以及它们作为数据大小、模型大小和数据多样性的函数的概括能力来验证我们的结论，这些能力基于执行现实世界任务的真实机器人的大规模数据收集。
 
-> The project's website and videos can be found at robotics-transformer1.github.io
+> **English** — The project's website and videos can be found at robotics-transformer1.github.io
+>
+> **中文** — 该项目的网站和视频可以在 robots-transformer1.github.io 上找到
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

@@ -1,6 +1,11 @@
 # The Llama 3 Herd of Models
 
-> `llama3` · 2024 · `llm` · `major` · 本轮调研补充节点
+> `llama3` · 2024 · `llm` · `major`
+
+## 标题对照
+
+- **English** — The Llama 3 Herd of Models
+- **中文** — Llama 3 模型群
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> This paper presents a new set of foundation models, called Llama 3.
+> **English** — This paper presents a new set of foundation models, called Llama 3.
+>
+> **中文** — 本文提出了一组新的基础模型，称为 Llama 3。
 
-> It is a herd of language models that natively support multilinguality, coding, reasoning, and tool usage.
+> **English** — It is a herd of language models that natively support multilinguality, coding, reasoning, and tool usage.
+>
+> **中文** — 它是一组原生支持多语言、编码、推理和工具使用的语言模型。
 
 ### 论文摘要（英文原文）
 
 > Modern artificial intelligence (AI) systems are powered by foundation models. This paper presents a new set of foundation models, called Llama 3. It is a herd of language models that natively support multilinguality, coding, reasoning, and tool usage. Our largest model is a dense Transformer with 405B parameters and a context window of up to 128K tokens. This paper presents an extensive empirical evaluation of Llama 3. We find that Llama 3 delivers comparable quality to leading language models such as GPT-4 on a plethora of tasks. We publicly release Llama 3, including pre-trained and post-trained versions of the 405B parameter language model and our Llama Guard 3 model for input and output safety. The paper also presents the results of experiments in which we integrate image, video, and speech capabilities into Llama 3 via a compositional approach. We observe this approach performs competitively with the state-of-the-art on image, video, and speech recognition tasks. The resulting models are not yet being broadly released as they are still under development.
 
+### 论文摘要（中文翻译）
+
+> 现代人工智能 (AI) 系统由基础模型提供支持。本文提出了一组新的基础模型，称为 Llama 3。它是一组原生支持多语言、编码、推理和工具使用的语言模型。我们最大的模型是一个密集的 Transformer，具有 405B 个参数和最多 128K 个令牌的上下文窗口。本文对 Llama 3 进行了广泛的实证评估。我们发现 Llama 3 在大量任务上的质量与 GPT-4 等领先语言模型相当。我们公开发布了 Llama 3，包括 405B 参数语言模型的预训练和后训练版本以及用于输入和输出安全的 Llama Guard 3 模型。本文还介绍了我们通过组合方法将图像、视频和语音功能集成到 Llama 3 中的实验结果。我们观察到这种方法在图像、视频和语音识别任务上的表现与最先进的方法具有竞争力。由此产生的模型尚未广泛发布，因为它们仍在开发中。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We observe this approach performs competitively with the state-of-the-art on image, video, and speech recognition tasks.
+> **English** — We observe this approach performs competitively with the state-of-the-art on image, video, and speech recognition tasks.
+>
+> **中文** — 我们观察到这种方法在图像、视频和语音识别任务上的表现与最先进的方法具有竞争力。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

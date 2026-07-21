@@ -1,6 +1,11 @@
 # Room-Across-Room: Multilingual Vision-and-Language Navigation with Dense Spatiotemporal Grounding
 
-> `rxr` · 2020 · `vln` · `benchmark` · 原始脉络节点
+> `rxr` · 2020 · `vln` · `benchmark`
+
+## 标题对照
+
+- **English** — Room-Across-Room: Multilingual Vision-and-Language Navigation with Dense Spatiotemporal Grounding
+- **中文** — 房间跨房间：具有密集时空基础的多语言视觉和语言导航
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce Room-Across-Room (RxR), a new Vision-and-Language Navigation (VLN) dataset.
+> **English** — We introduce Room-Across-Room (RxR), a new Vision-and-Language Navigation (VLN) dataset.
+>
+> **中文** — 我们引入了 Room-Across-Room (RxR)，一个新的视觉和语言导航 (VLN) 数据集。
 
 ### 论文摘要（英文原文）
 
 > We introduce Room-Across-Room (RxR), a new Vision-and-Language Navigation (VLN) dataset. RxR is multilingual (English, Hindi, and Telugu) and larger (more paths and instructions) than other VLN datasets. It emphasizes the role of language in VLN by addressing known biases in paths and eliciting more references to visible entities. Furthermore, each word in an instruction is time-aligned to the virtual poses of instruction creators and validators. We establish baseline scores for monolingual and multilingual settings and multitask learning when including Room-to-Room annotations. We also provide results for a model that learns from synchronized pose traces by focusing only on portions of the panorama attended to in human demonstrations. The size, scope and detail of RxR dramatically expands the frontier for research on embodied language agents in simulated, photo-realistic environments.
 
+### 论文摘要（中文翻译）
+
+> 我们引入了 Room-Across-Room (RxR)，一个新的视觉和语言导航 (VLN) 数据集。 RxR 是多语言的（英语、印地语和泰卢固语），并且比其他 VLN 数据集更大（更多路径和指令）。它通过解决路径中已知的偏差并引出更多对可见实体的引用来强调语言在 VLN 中的作用。此外，指令中的每个单词都与指令创建者和验证者的虚拟姿势在时间上对齐。当包括房间到房间注释时，我们为单语言和多语言设置以及多任务学习建立基线分数。我们还提供了一个模型的结果，该模型通过仅关注人类演示中关注的全景部分来从同步姿势轨迹中学习。 RxR 的大小、范围和细节极大地扩展了模拟、逼真环境中的具体语言代理的研究前沿。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We also provide results for a model that learns from synchronized pose traces by focusing only on portions of the panorama attended to in human demonstrations.
+> **English** — We also provide results for a model that learns from synchronized pose traces by focusing only on portions of the panorama attended to in human demonstrations.
+>
+> **中文** — 我们还提供了一个模型的结果，该模型通过仅关注人类演示中关注的全景部分来从同步姿势轨迹中学习。
 
-> The size, scope and detail of RxR dramatically expands the frontier for research on embodied language agents in simulated, photo-realistic environments.
+> **English** — The size, scope and detail of RxR dramatically expands the frontier for research on embodied language agents in simulated, photo-realistic environments.
+>
+> **中文** — RxR 的大小、范围和细节极大地扩展了模拟、逼真环境中的具体语言代理的研究前沿。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

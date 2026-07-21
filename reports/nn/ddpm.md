@@ -1,6 +1,11 @@
 # Denoising Diffusion Probabilistic Models
 
-> `ddpm` · 2020 · `nn` · `milestone` · 本轮调研补充节点
+> `ddpm` · 2020 · `nn` · `milestone`
+
+## 标题对照
+
+- **English** — Denoising Diffusion Probabilistic Models
+- **中文** — 去噪扩散概率模型
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We present high quality image synthesis results using diffusion probabilistic models, a class of latent variable models inspired by considerations from nonequilibrium thermodynamics.
+> **English** — We present high quality image synthesis results using diffusion probabilistic models, a class of latent variable models inspired by considerations from nonequilibrium thermodynamics.
+>
+> **中文** — 我们使用扩散概率模型提供高质量的图像合成结果，这是一类受非平衡热力学考虑启发的潜在变量模型。
 
-> Our best results are obtained by training on a weighted variational bound designed according to a novel connection between diffusion probabilistic models and denoising score matching with Langevin dynamics, and our models naturally admit a progressive lossy decompression scheme that can be interpreted as a generalization of autoregressive decoding.
+> **English** — Our best results are obtained by training on a weighted variational bound designed according to a novel connection between diffusion probabilistic models and denoising score matching with Langevin dynamics, and our models naturally admit a progressive lossy decompression scheme that can be interpreted as a generalization of autoregressive decoding.
+>
+> **中文** — 我们的最佳结果是通过根据扩散概率模型和朗之万动力学的去噪分数匹配之间的新颖联系设计的加权变分界进行训练来获得的，并且我们的模型自然地承认渐进式有损解压缩方案，可以将其解释为自回归解码的推广。
 
 ### 论文摘要（英文原文）
 
 > We present high quality image synthesis results using diffusion probabilistic models, a class of latent variable models inspired by considerations from nonequilibrium thermodynamics. Our best results are obtained by training on a weighted variational bound designed according to a novel connection between diffusion probabilistic models and denoising score matching with Langevin dynamics, and our models naturally admit a progressive lossy decompression scheme that can be interpreted as a generalization of autoregressive decoding. On the unconditional CIFAR10 dataset, we obtain an Inception score of 9.46 and a state-of-the-art FID score of 3.17. On 256x256 LSUN, we obtain sample quality similar to ProgressiveGAN. Our implementation is available at https://github.com/hojonathanho/diffusion
 
+### 论文摘要（中文翻译）
+
+> 我们使用扩散概率模型提供高质量的图像合成结果，这是一类受非平衡热力学考虑启发的潜在变量模型。我们的最佳结果是通过根据扩散概率模型和朗之万动力学的去噪分数匹配之间的新颖联系设计的加权变分界进行训练来获得的，并且我们的模型自然地承认渐进式有损解压缩方案，可以将其解释为自回归解码的推广。在无条件 CIFAR10 数据集上，我们获得了 9.46 的 Inception 分数和 3.17 的最先进的 FID 分数。在 256x256 LSUN 上，我们获得了与 ProgressiveGAN 类似的样本质量。我们的实现可以在 https://github.com/hojonathanho/diffusion 上找到
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> On 256x256 LSUN, we obtain sample quality similar to ProgressiveGAN.
+> **English** — On 256x256 LSUN, we obtain sample quality similar to ProgressiveGAN.
+>
+> **中文** — 在 256x256 LSUN 上，我们获得了与 ProgressiveGAN 类似的样本质量。
 
-> Our implementation is available at https://github.com/hojonathanho/diffusion
+> **English** — Our implementation is available at https://github.com/hojonathanho/diffusion
+>
+> **中文** — 我们的实现可以在 https://github.com/hojonathanho/diffusion 上找到
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

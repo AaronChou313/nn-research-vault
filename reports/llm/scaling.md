@@ -1,6 +1,11 @@
 # Scaling Laws for Neural Language Models
 
-> `scaling` · 2020 · `llm` · `milestone` · 原始脉络节点
+> `scaling` · 2020 · `llm` · `milestone`
+
+## 标题对照
+
+- **English** — Scaling Laws for Neural Language Models
+- **中文** — 神经语言模型的缩放定律
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude.
+> **English** — The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude.
+>
+> **中文** — 损失与模型大小、数据集大小和用于训练的计算量呈幂律关系，某些趋势跨越七个数量级以上。
 
-> Other architectural details such as network width or depth have minimal effects within a wide range.
+> **English** — Other architectural details such as network width or depth have minimal effects within a wide range.
+>
+> **中文** — 其他架构细节（例如网络宽度或深度）在大范围内影响最小。
 
 ### 论文摘要（英文原文）
 
 > We study empirical scaling laws for language model performance on the cross-entropy loss. The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude. Other architectural details such as network width or depth have minimal effects within a wide range. Simple equations govern the dependence of overfitting on model/dataset size and the dependence of training speed on model size. These relationships allow us to determine the optimal allocation of a fixed compute budget. Larger models are significantly more sample-efficient, such that optimally compute-efficient training involves training very large models on a relatively modest amount of data and stopping significantly before convergence.
 
+### 论文摘要（中文翻译）
+
+> 我们研究语言模型在交叉熵损失方面的性能的经验缩放定律。损失与模型大小、数据集大小和用于训练的计算量呈幂律关系，某些趋势跨越七个数量级以上。其他架构细节（例如网络宽度或深度）在大范围内影响最小。简单的方程控制过度拟合对模型/数据集大小的依赖性以及训练速度对模型大小的依赖性。这些关系使我们能够确定固定计算预算的最佳分配。较大的模型的样本效率明显更高，因此最佳计算效率训练涉及在相对适量的数据上训练非常大的模型，并在收敛之前显着停止。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> These relationships allow us to determine the optimal allocation of a fixed compute budget.
+> **English** — These relationships allow us to determine the optimal allocation of a fixed compute budget.
+>
+> **中文** — 这些关系使我们能够确定固定计算预算的最佳分配。
 
-> Larger models are significantly more sample-efficient, such that optimally compute-efficient training involves training very large models on a relatively modest amount of data and stopping significantly before convergence.
+> **English** — Larger models are significantly more sample-efficient, such that optimally compute-efficient training involves training very large models on a relatively modest amount of data and stopping significantly before convergence.
+>
+> **中文** — 较大的模型的样本效率明显更高，因此最佳计算效率训练涉及在相对适量的数据上训练非常大的模型，并在收敛之前显着停止。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

@@ -1,6 +1,11 @@
 # Unsupervised Learning for Physical Interaction through Video Prediction
 
-> `videopred` · 2016 · `wm` · `major` · 原始脉络节点
+> `videopred` · 2016 · `wm` · `major`
+
+## 标题对照
+
+- **English** — Unsupervised Learning for Physical Interaction through Video Prediction
+- **中文** — 通过视频预测进行物理交互的无监督学习
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Because our model explicitly predicts motion, it is partially invariant to object appearance, enabling it to generalize to previously unseen objects.
+> **English** — Because our model explicitly predicts motion, it is partially invariant to object appearance, enabling it to generalize to previously unseen objects.
+>
+> **中文** — 因为我们的模型明确地预测运动，所以它对对象外观部分不变，使其能够泛化到以前未见过的对象。
 
-> In this dataset, accurate prediction of videos conditioned on the robot's future actions amounts to learning a "visual imagination" of different futures based on different courses of action.
+> **English** — In this dataset, accurate prediction of videos conditioned on the robot's future actions amounts to learning a "visual imagination" of different futures based on different courses of action.
+>
+> **中文** — 在这个数据集中，根据机器人未来动作准确预测视频相当于学习基于不同动作过程的不同未来的“视觉想象”。
 
 ### 论文摘要（英文原文）
 
 > A core challenge for an agent learning to interact with the world is to predict how its actions affect objects in its environment. Many existing methods for learning the dynamics of physical interactions require labeled object information. However, to scale real-world interaction learning to a variety of scenes and objects, acquiring labeled data becomes increasingly impractical. To learn about physical object motion without labels, we develop an action-conditioned video prediction model that explicitly models pixel motion, by predicting a distribution over pixel motion from previous frames. Because our model explicitly predicts motion, it is partially invariant to object appearance, enabling it to generalize to previously unseen objects. To explore video prediction for real-world interactive agents, we also introduce a dataset of 59,000 robot interactions involving pushing motions, including a test set with novel objects. In this dataset, accurate prediction of videos conditioned on the robot's future actions amounts to learning a "visual imagination" of different futures based on different courses of action. Our experiments show that our proposed method produces more accurate video predictions both quantitatively and qualitatively, when compared to prior methods.
 
+### 论文摘要（中文翻译）
+
+> 学习与世界交互的智能体面临的核心挑战是预测其行为如何影响环境中的对象。许多现有的学习物理交互动态的方法需要标记的对象信息。然而，要将现实世界的交互学习扩展到各种场景和对象，获取标记数据变得越来越不切实际。为了了解没有标签的物理对象运动，我们开发了一种动作条件视频预测模型，通过预测先前帧的像素运动分布来显式模拟像素运动。因为我们的模型明确地预测运动，所以它对对象外观部分不变，使其能够泛化到以前未见过的对象。为了探索现实世界交互代理的视频预测，我们还引入了包含 59,000 个涉及推动动作的机器人交互的数据集，其中包括一个包含新物体的测试集。在这个数据集中，根据机器人未来动作准确预测视频相当于学习基于不同动作过程的不同未来的“视觉想象”。我们的实验表明，与之前的方法相比，我们提出的方法在数量和质量上都能产生更准确的视频预测。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> In this dataset, accurate prediction of videos conditioned on the robot's future actions amounts to learning a "visual imagination" of different futures based on different courses of action.
+> **English** — In this dataset, accurate prediction of videos conditioned on the robot's future actions amounts to learning a "visual imagination" of different futures based on different courses of action.
+>
+> **中文** — 在这个数据集中，根据机器人未来动作准确预测视频相当于学习基于不同动作过程的不同未来的“视觉想象”。
 
-> Our experiments show that our proposed method produces more accurate video predictions both quantitatively and qualitatively, when compared to prior methods.
+> **English** — Our experiments show that our proposed method produces more accurate video predictions both quantitatively and qualitatively, when compared to prior methods.
+>
+> **中文** — 我们的实验表明，与之前的方法相比，我们提出的方法在数量和质量上都能产生更准确的视频预测。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

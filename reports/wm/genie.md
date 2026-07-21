@@ -1,6 +1,11 @@
 # Genie: Generative Interactive Environments
 
-> `genie` · 2024 · `wm` · `major` · 原始脉络节点
+> `genie` · 2024 · `wm` · `major`
+
+## 标题对照
+
+- **English** — Genie: Generative Interactive Environments
+- **中文** — Genie：生成交互环境
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce Genie, the first generative interactive environment trained in an unsupervised manner from unlabelled Internet videos.
+> **English** — We introduce Genie, the first generative interactive environment trained in an unsupervised manner from unlabelled Internet videos.
+>
+> **中文** — 我们介绍 Genie，这是第一个通过无标签的互联网视频以无监督方式训练的生成交互环境。
 
 ### 论文摘要（英文原文）
 
 > We introduce Genie, the first generative interactive environment trained in an unsupervised manner from unlabelled Internet videos. The model can be prompted to generate an endless variety of action-controllable virtual worlds described through text, synthetic images, photographs, and even sketches. At 11B parameters, Genie can be considered a foundation world model. It is comprised of a spatiotemporal video tokenizer, an autoregressive dynamics model, and a simple and scalable latent action model. Genie enables users to act in the generated environments on a frame-by-frame basis despite training without any ground-truth action labels or other domain-specific requirements typically found in the world model literature. Further the resulting learned latent action space facilitates training agents to imitate behaviors from unseen videos, opening the path for training generalist agents of the future.
 
+### 论文摘要（中文翻译）
+
+> 我们介绍 Genie，这是第一个通过无标签的互联网视频以无监督方式训练的生成交互环境。该模型可以被提示生成无数种通过文本、合成图像、照片甚至草图描述的动作可控的虚拟世界。在 11B 参数下，Genie 可以被视为基础世界模型。它由时空视频分词器、自回归动力学模型和简单且可扩展的潜在动作模型组成。尽管在没有任何真实动作标签或世界模型文献中常见的其他特定领域要求的情况下进行训练，Genie 仍使用户能够在生成的环境中逐帧进行操作。此外，由此产生的学习潜在动作空间有助于训练智能体模仿未见过的视频中的行为，为未来训练多面手智能体开辟道路。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Genie enables users to act in the generated environments on a frame-by-frame basis despite training without any ground-truth action labels or other domain-specific requirements typically found in the world model literature.
+> **English** — Genie enables users to act in the generated environments on a frame-by-frame basis despite training without any ground-truth action labels or other domain-specific requirements typically found in the world model literature.
+>
+> **中文** — 尽管在没有任何真实动作标签或世界模型文献中常见的其他特定领域要求的情况下进行训练，Genie 仍使用户能够在生成的环境中逐帧进行操作。
 
-> Further the resulting learned latent action space facilitates training agents to imitate behaviors from unseen videos, opening the path for training generalist agents of the future.
+> **English** — Further the resulting learned latent action space facilitates training agents to imitate behaviors from unseen videos, opening the path for training generalist agents of the future.
+>
+> **中文** — 此外，由此产生的学习潜在动作空间有助于训练智能体模仿未见过的视频中的行为，为未来训练多面手智能体开辟道路。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

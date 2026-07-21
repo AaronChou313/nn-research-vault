@@ -1,6 +1,11 @@
 # Neural Machine Translation by Jointly Learning to Align and Translate
 
-> `attention` · 2015 · `llm` · `milestone` · 原始脉络节点
+> `attention` · 2015 · `llm` · `milestone`
+
+## 标题对照
+
+- **English** — Neural Machine Translation by Jointly Learning to Align and Translate
+- **中文** — 通过联合学习对齐和翻译进行神经机器翻译
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> The models proposed recently for neural machine translation often belong to a family of encoder-decoders and consists of an encoder that encodes a source sentence into a fixed-length vector from which a decoder generates a translation.
+> **English** — The models proposed recently for neural machine translation often belong to a family of encoder-decoders and consists of an encoder that encodes a source sentence into a fixed-length vector from which a decoder generates a translation.
+>
+> **中文** — 最近提出的神经机器翻译模型通常属于编码器-解码器系列，由一个编码器组成，该编码器将源句子编码为固定长度的向量，解码器根据该向量生成翻译。
 
 ### 论文摘要（英文原文）
 
 > Neural machine translation is a recently proposed approach to machine translation. Unlike the traditional statistical machine translation, the neural machine translation aims at building a single neural network that can be jointly tuned to maximize the translation performance. The models proposed recently for neural machine translation often belong to a family of encoder-decoders and consists of an encoder that encodes a source sentence into a fixed-length vector from which a decoder generates a translation. In this paper, we conjecture that the use of a fixed-length vector is a bottleneck in improving the performance of this basic encoder-decoder architecture, and propose to extend this by allowing a model to automatically (soft-)search for parts of a source sentence that are relevant to predicting a target word, without having to form these parts as a hard segment explicitly. With this new approach, we achieve a translation performance comparable to the existing state-of-the-art phrase-based system on the task of English-to-French translation. Furthermore, qualitative analysis reveals that the (soft-)alignments found by the model agree well with our intuition.
 
+### 论文摘要（中文翻译）
+
+> 神经机器翻译是最近提出的一种机器翻译方法。与传统的统计机器翻译不同，神经机器翻译旨在构建一个可以联合调整的单一神经网络，以最大限度地提高翻译性能。最近提出的神经机器翻译模型通常属于编码器-解码器系列，由一个编码器组成，该编码器将源句子编码为固定长度的向量，解码器根据该向量生成翻译。在本文中，我们推测固定长度向量的使用是提高这种基本编码器-解码器架构性能的瓶颈，并建议通过允许模型自动（软）搜索源句子中与预测目标单词相关的部分来扩展这一点，而不必将这些部分显式地形成为硬段。通过这种新方法，我们在英法翻译任务中实现了与现有最​​先进的基于短语的系统相当的翻译性能。此外，定性分析表明，模型发现的（软）对齐与我们的直觉非常吻合。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> In this paper, we conjecture that the use of a fixed-length vector is a bottleneck in improving the performance of this basic encoder-decoder architecture, and propose to extend this by allowing a model to automatically (soft-)search for parts of a source sentence that are relevant to predicting a target word, without having to form these parts as a hard segment explicitly.
+> **English** — In this paper, we conjecture that the use of a fixed-length vector is a bottleneck in improving the performance of this basic encoder-decoder architecture, and propose to extend this by allowing a model to automatically (soft-)search for parts of a source sentence that are relevant to predicting a target word, without having to form these parts as a hard segment explicitly.
+>
+> **中文** — 在本文中，我们推测固定长度向量的使用是提高这种基本编码器-解码器架构性能的瓶颈，并建议通过允许模型自动（软）搜索源句子中与预测目标单词相关的部分来扩展这一点，而不必将这些部分显式地形成为硬段。
 
-> With this new approach, we achieve a translation performance comparable to the existing state-of-the-art phrase-based system on the task of English-to-French translation.
+> **English** — With this new approach, we achieve a translation performance comparable to the existing state-of-the-art phrase-based system on the task of English-to-French translation.
+>
+> **中文** — 通过这种新方法，我们在英法翻译任务中实现了与现有最​​先进的基于短语的系统相当的翻译性能。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

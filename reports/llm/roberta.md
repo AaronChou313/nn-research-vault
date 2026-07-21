@@ -1,6 +1,11 @@
 # RoBERTa: A Robustly Optimized BERT Pretraining Approach
 
-> `roberta` · 2019 · `llm` · `improvement` · 本轮调研补充节点
+> `roberta` · 2019 · `llm` · `improvement`
+
+## 标题对照
+
+- **English** — RoBERTa: A Robustly Optimized BERT Pretraining Approach
+- **中文** — RoBERTa：一种稳健优化的 BERT 预训练方法
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We present a replication study of BERT pretraining (Devlin et al., 2019) that carefully measures the impact of many key hyperparameters and training data size.
+> **English** — We present a replication study of BERT pretraining (Devlin et al., 2019) that carefully measures the impact of many key hyperparameters and training data size.
+>
+> **中文** — 我们提出了 BERT 预训练的复制研究（Devlin 等人，2019），该研究仔细测量了许多关键超参数和训练数据大小的影响。
 
-> We release our models and code.
+> **English** — We release our models and code.
+>
+> **中文** — 我们发布我们的模型和代码。
 
 ### 论文摘要（英文原文）
 
 > Language model pretraining has led to significant performance gains but careful comparison between different approaches is challenging. Training is computationally expensive, often done on private datasets of different sizes, and, as we will show, hyperparameter choices have significant impact on the final results. We present a replication study of BERT pretraining (Devlin et al., 2019) that carefully measures the impact of many key hyperparameters and training data size. We find that BERT was significantly undertrained, and can match or exceed the performance of every model published after it. Our best model achieves state-of-the-art results on GLUE, RACE and SQuAD. These results highlight the importance of previously overlooked design choices, and raise questions about the source of recently reported improvements. We release our models and code.
 
+### 论文摘要（中文翻译）
+
+> 语言模型预训练带来了显着的性能提升，但不同方法之间的仔细比较具有挑战性。训练的计算成本很高，通常在不同大小的私有数据集上进行，并且正如我们将展示的，超参数的选择对最终结果有重大影响。我们提出了 BERT 预训练的复制研究（Devlin 等人，2019），该研究仔细测量了许多关键超参数和训练数据大小的影响。我们发现 BERT 的训练明显不足，但可以匹配或超过其之后发布的每个模型的性能。我们最好的模型在 GLUE、RACE 和 SQuAD 上取得了最先进的结果。这些结果凸显了以前被忽视的设计选择的重要性，并对最近报告的改进的来源提出了疑问。我们发布我们的模型和代码。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Our best model achieves state-of-the-art results on GLUE, RACE and SQuAD.
+> **English** — Our best model achieves state-of-the-art results on GLUE, RACE and SQuAD.
+>
+> **中文** — 我们最好的模型在 GLUE、RACE 和 SQuAD 上取得了最先进的结果。
 
-> These results highlight the importance of previously overlooked design choices, and raise questions about the source of recently reported improvements.
+> **English** — These results highlight the importance of previously overlooked design choices, and raise questions about the source of recently reported improvements.
+>
+> **中文** — 这些结果凸显了以前被忽视的设计选择的重要性，并对最近报告的改进的来源提出了疑问。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

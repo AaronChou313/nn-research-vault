@@ -1,6 +1,11 @@
 # GR00T N1: An Open Foundation Model for Generalist Humanoid Robots
 
-> `groot` · 2025 · `vla` · `major` · 原始脉络节点
+> `groot` · 2025 · `vla` · `major`
+
+## 标题对照
+
+- **English** — GR00T N1: An Open Foundation Model for Generalist Humanoid Robots
+- **中文** — GR00T N1：通用人形机器人的开放基础模型
 
 ## 一句话定位
 
@@ -18,23 +23,37 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> To this end, we introduce GR00T N1, an open foundation model for humanoid robots.
+> **English** — To this end, we introduce GR00T N1, an open foundation model for humanoid robots.
+>
+> **中文** — 为此，我们推出了 GR00T N1，一种人形机器人的开放基础模型。
 
-> We train GR00T N1 with a heterogeneous mixture of real-robot trajectories, human videos, and synthetically generated datasets.
+> **English** — We train GR00T N1 with a heterogeneous mixture of real-robot trajectories, human videos, and synthetically generated datasets.
+>
+> **中文** — 我们使用真实机器人轨迹、人类视频和综合生成的数据集的异构混合物来训练 GR00T N1。
 
-> Furthermore, we deploy our model on the Fourier GR-1 humanoid robot for language-conditioned bimanual manipulation tasks, achieving strong performance with high data efficiency.
+> **English** — Furthermore, we deploy our model on the Fourier GR-1 humanoid robot for language-conditioned bimanual manipulation tasks, achieving strong performance with high data efficiency.
+>
+> **中文** — 此外，我们将我们的模型部署在 Fourier GR-1 人形机器人上，用于语言调节的双手操作任务，实现了强大的性能和高数据效率。
 
 ### 论文摘要（英文原文）
 
 > General-purpose robots need a versatile body and an intelligent mind. Recent advancements in humanoid robots have shown great promise as a hardware platform for building generalist autonomy in the human world. A robot foundation model, trained on massive and diverse data sources, is essential for enabling the robots to reason about novel situations, robustly handle real-world variability, and rapidly learn new tasks. To this end, we introduce GR00T N1, an open foundation model for humanoid robots. GR00T N1 is a Vision-Language-Action (VLA) model with a dual-system architecture. The vision-language module (System 2) interprets the environment through vision and language instructions. The subsequent diffusion transformer module (System 1) generates fluid motor actions in real time. Both modules are tightly coupled and jointly trained end-to-end. We train GR00T N1 with a heterogeneous mixture of real-robot trajectories, human videos, and synthetically generated datasets. We show that our generalist robot model GR00T N1 outperforms the state-of-the-art imitation learning baselines on standard simulation benchmarks across multiple robot embodiments. Furthermore, we deploy our model on the Fourier GR-1 humanoid robot for language-conditioned bimanual manipulation tasks, achieving strong performance with high data efficiency.
 
+### 论文摘要（中文翻译）
+
+> 通用机器人需要多才多艺的身体和聪明的头脑。人形机器人的最新进展显示出作为在人类世界中构建通用自治的硬件平台的巨大前景。在海量且多样化的数据源上进行训练的机器人基础模型对于使机器人能够推理新情况、稳健地处理现实世界的变化以及快速学习新任务至关重要。为此，我们推出了 GR00T N1，一种人形机器人的开放基础模型。 GR00T N1是一款双系统架构的视觉-语言-动作（VLA）模型。视觉语言模块（系统2）通过视觉和语言指令解释环境。随后的扩散变压器模块（系统 1）实时生成流体马达动作。两个模块紧密耦合并进行端到端联合训练。我们使用真实机器人轨迹、人类视频和综合生成的数据集的异构混合物来训练 GR00T N1。我们证明，我们的通用机器人模型 GR00T N1 在多个机器人实施例的标准仿真基准上优于最先进的模仿学习基线。此外，我们将我们的模型部署在 Fourier GR-1 人形机器人上，用于语言调节的双手操作任务，实现了强大的性能和高数据效率。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We show that our generalist robot model GR00T N1 outperforms the state-of-the-art imitation learning baselines on standard simulation benchmarks across multiple robot embodiments.
+> **English** — We show that our generalist robot model GR00T N1 outperforms the state-of-the-art imitation learning baselines on standard simulation benchmarks across multiple robot embodiments.
+>
+> **中文** — 我们证明，我们的通用机器人模型 GR00T N1 在多个机器人实施例的标准仿真基准上优于最先进的模仿学习基线。
 
-> Furthermore, we deploy our model on the Fourier GR-1 humanoid robot for language-conditioned bimanual manipulation tasks, achieving strong performance with high data efficiency.
+> **English** — Furthermore, we deploy our model on the Fourier GR-1 humanoid robot for language-conditioned bimanual manipulation tasks, achieving strong performance with high data efficiency.
+>
+> **中文** — 此外，我们将我们的模型部署在 Fourier GR-1 人形机器人上，用于语言调节的双手操作任务，实现了强大的性能和高数据效率。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

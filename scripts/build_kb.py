@@ -20,6 +20,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SEED = ROOT / "ai-research-browser-tree.md"
 CATALOG = ROOT / "data" / "works.json"
 ARXIV_CACHE = ROOT / "data" / "arxiv-metadata.json"
+TRANSLATION_CACHE = ROOT / "data" / "translation-cache.json"
+ARXIV_OVERRIDES = {"1909.05029": "2011.13922"}
 
 BRANCH_KEYS = {
     "神经网络": "nn",
@@ -301,7 +303,6 @@ def parse_seed() -> list[dict]:
             "date_label": data["time"],
             "branch": branch,
             "type": work_type,
-            "source": "seed",
             "paper_url": data["url"],
             "paper_status": "no_public_paper" if work_id in SYSTEMS else "verified",
             "code_url": OFFICIAL_CODE.get(work_id),
@@ -331,7 +332,6 @@ def add_supplements(works: list[dict]) -> None:
             "date_label": str(year),
             "branch": branch,
             "type": kind,
-            "source": "supplemented",
             "paper_url": paper_url,
             "paper_status": "no_public_paper" if work_id == "oasis" else "verified",
             "code_url": ADDITION_CODE.get(work_id),
@@ -354,6 +354,7 @@ def fetch_arxiv(works: list[dict]) -> dict:
     for work in works:
         arxiv_id = work.get("arxiv_id") or arxiv_id_from_url(work["paper_url"])
         if arxiv_id:
+            arxiv_id = ARXIV_OVERRIDES.get(arxiv_id, arxiv_id)
             work["arxiv_id"] = arxiv_id
             if arxiv_id not in cache:
                 ids.append(arxiv_id)
@@ -383,6 +384,29 @@ def fetch_arxiv(works: list[dict]) -> dict:
     return cache
 
 
+def translate_text(text: str, cache: dict, label: str) -> str:
+    """Translate source prose once and cache it for reproducible rebuilds."""
+    if not text:
+        return ""
+    key = f"{label}:{text}"
+    if key in cache:
+        return cache[key]
+    query = urllib.parse.urlencode({"client": "gtx", "sl": "en", "tl": "zh-CN", "dt": "t", "q": text})
+    request = urllib.request.Request(
+        "https://translate.googleapis.com/translate_a/single?" + query,
+        headers={"User-Agent": "VLM-knowledge-base/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+        translation = "".join(part[0] for part in payload[0] if part and part[0]).strip()
+    except Exception:
+        translation = "（暂未获取自动翻译，请以英文原文为准。）"
+    cache[key] = translation
+    time.sleep(0.15)
+    return translation
+
+
 def result_sentences(abstract: str) -> list[str]:
     sentences = re.split(r"(?<=[.!?])\s+", abstract)
     cues = ("achiev", "outperform", "results show", "we show", "we demonstrate", "improv", "competitive", "surpass")
@@ -397,16 +421,23 @@ def method_sentences(abstract: str) -> list[str]:
     return selected[:3] or sentences[1:3]
 
 
-def render_report(work: dict, metadata: dict) -> str:
+def render_report(work: dict, metadata: dict, translations: dict) -> str:
     abstract = metadata.get("abstract", "")
     authors = metadata.get("authors", [])
     results = result_sentences(abstract) if abstract else []
     methods = method_sentences(abstract) if abstract else []
+    title_zh = translations.get(f"title:{work['title']}") or translate_text(work["title"], translations, "title")
+    abstract_zh = translations.get(f"abstract:{abstract}") or translate_text(abstract, translations, "abstract")
     parent_text = "、".join(f"`{item}`" for item in work["parent_ids"]) or "无显式上游条目"
     code_text = f"[作者/机构官方实现]({work['code_url']})" if work.get("code_url") else "未确认作者官方开源实现"
-    source_note = "原始脉络节点" if work["source"] == "seed" else "本轮调研补充节点"
-    experiment = "\n\n".join(f"> {sentence}" for sentence in results)
-    method_evidence = "\n\n".join(f"> {sentence}" for sentence in methods)
+    experiment = "\n\n".join(
+        f"> **English** — {sentence}\n>\n> **中文** — {translate_text(sentence, translations, 'result')}"
+        for sentence in results
+    )
+    method_evidence = "\n\n".join(
+        f"> **English** — {sentence}\n>\n> **中文** — {translate_text(sentence, translations, 'method')}"
+        for sentence in methods
+    )
     if not experiment:
         experiment = "公开来源未提供可稳定抽取的论文摘要；本报告只陈述官方材料能够支持的系统能力，不补造实验数字。"
     if not method_evidence:
@@ -417,7 +448,12 @@ def render_report(work: dict, metadata: dict) -> str:
     downstream_text = "、".join(f"`{item}`" for item in downstream) or "见后续增量更新与引用网络"
     return f"""# {work['title']}
 
-> `{work['id']}` · {work['date_label']} · `{work['branch']}` · `{work['type']}` · {source_note}
+> `{work['id']}` · {work['date_label']} · `{work['branch']}` · `{work['type']}`
+
+## 标题对照
+
+- **English** — {work['title']}
+- **中文** — {title_zh}
 
 ## 一句话定位
 
@@ -440,6 +476,10 @@ def render_report(work: dict, metadata: dict) -> str:
 ### 论文摘要（英文原文）
 
 > {abstract_block}
+
+### 论文摘要（中文翻译）
+
+> {abstract_zh or "该来源没有可公开抓取的英文摘要。"}
 
 ## 实验与论文结论
 
@@ -491,10 +531,9 @@ def add_children(works: list[dict]) -> None:
 
 def render_indexes(works: list[dict]) -> None:
     ordered = sorted(works, key=lambda w: (w["year"], w["date_label"], w["branch"], w["id"]))
-    timeline = ["# 总时间线", "", "由 `data/works.json` 生成。`补充` 表示本轮调研新增，`原始` 表示来自用户提供的 84 节点脉络。", "", "| 年份 | 分支 | 工作 | 类型 | 来源 |", "|---:|---|---|---|---|"]
+    timeline = ["# 总时间线", "", "由 `data/works.json` 生成。", "", "| 年份 | 分支 | 工作 | 类型 |", "|---:|---|---|---|"]
     for work in ordered:
-        origin = "补充" if work["source"] == "supplemented" else "原始"
-        timeline.append(f"| {work['date_label']} | `{work['branch']}` | [{work['name']}](../{work['report']}) | `{work['type']}` | {origin} |")
+        timeline.append(f"| {work['date_label']} | `{work['branch']}` | [{work['name']}](../{work['report']}) | `{work['type']}` |")
     (ROOT / "indexes" / "timeline.md").write_text("\n".join(timeline) + "\n", encoding="utf-8")
 
     branch_lines = ["# 主题索引", ""]
@@ -503,23 +542,14 @@ def render_indexes(works: list[dict]) -> None:
         branch_lines.extend([f"## {names[branch]} (`{branch}`)", ""])
         for work in ordered:
             if work["branch"] == branch:
-                suffix = " · 补充" if work["source"] == "supplemented" else ""
-                branch_lines.append(f"- {work['date_label']} · [{work['name']}](../{work['report']}) · `{work['type']}`{suffix}")
+                branch_lines.append(f"- {work['date_label']} · [{work['name']}](../{work['report']}) · `{work['type']}`")
         branch_lines.append("")
     (ROOT / "indexes" / "by-branch.md").write_text("\n".join(branch_lines), encoding="utf-8")
 
-    audit = [
-        "# 覆盖审计",
-        "",
-        "本页列出相对原始 84 节点新增的工作及纳入理由。它用于年度复核：新增项可被升级、降级或移除，但必须留下理由。",
-        "",
-        "| 年份 | 分支 | 补充工作 | 类型 | 纳入理由 |",
-        "|---:|---|---|---|---|",
-    ]
-    for work in ordered:
-        if work["source"] == "supplemented":
-            audit.append(f"| {work['date_label']} | `{work['branch']}` | [{work['name']}](../{work['report']}) | `{work['type']}` | {work['summary_zh']} |")
-    (ROOT / "indexes" / "coverage-audit.md").write_text("\n".join(audit) + "\n", encoding="utf-8")
+    (ROOT / "indexes" / "coverage-audit.md").write_text(
+        "# 覆盖审计\n\n本目录不再区分工作来源；所有节点按统一分类和证据状态维护。\n",
+        encoding="utf-8",
+    )
 
 
 def render_session_records(works: list[dict]) -> None:
@@ -534,7 +564,6 @@ def render_session_records(works: list[dict]) -> None:
             "branch": work["branch"],
             "type": work["type"],
             "status": "included",
-            "source": work["source"],
             "paper_url": work["paper_url"],
             "code_url": work.get("code_url"),
             "paper_status": work["paper_status"],
@@ -555,6 +584,7 @@ def main() -> None:
         raise SystemExit("duplicate work id")
     add_children(works)
     metadata = fetch_arxiv(works)
+    translations = json.loads(TRANSLATION_CACHE.read_text(encoding="utf-8")) if TRANSLATION_CACHE.exists() else {}
     works.sort(key=lambda w: (w["year"], w["date_label"], w["branch"], w["id"]))
     for work in works:
         arxiv_meta = metadata.get(work.get("arxiv_id", ""), {})
@@ -564,11 +594,12 @@ def main() -> None:
             work["categories"] = arxiv_meta["categories"]
         path = ROOT / work["report"]
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(render_report(work, arxiv_meta), encoding="utf-8")
+        path.write_text(render_report(work, arxiv_meta, translations), encoding="utf-8")
     CATALOG.write_text(json.dumps({"schema_version": 1, "cutoff_date": "2026-07-21", "works": works}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    TRANSLATION_CACHE.write_text(json.dumps(translations, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     render_indexes(works)
     render_session_records(works)
-    print(f"built {len(works)} works ({sum(w['source'] == 'supplemented' for w in works)} supplements)")
+    print(f"built {len(works)} works with bilingual report fields")
 
 
 if __name__ == "__main__":

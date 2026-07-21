@@ -1,6 +1,11 @@
 # InternVL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks
 
-> `internvl` · 2024 · `vlm` · `major` · 本轮调研补充节点
+> `internvl` · 2024 · `vlm` · `major`
+
+## 标题对照
+
+- **English** — InternVL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks
+- **中文** — InternVL：扩大视觉基础模型并调整通用视觉语言任务
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> However, the progress in vision and vision-language foundation models, which are also critical elements of multi-modal AGI, has not kept pace with LLMs.
+> **English** — However, the progress in vision and vision-language foundation models, which are also critical elements of multi-modal AGI, has not kept pace with LLMs.
+>
+> **中文** — 然而，视觉和视觉语言基础模型（也是多模态 AGI 的关键要素）的进展并没有跟上法学硕士的步伐。
 
-> In this work, we design a large-scale vision-language foundation model (InternVL), which scales up the vision foundation model to 6 billion parameters and progressively aligns it with the LLM, using web-scale image-text data from various sources.
+> **English** — In this work, we design a large-scale vision-language foundation model (InternVL), which scales up the vision foundation model to 6 billion parameters and progressively aligns it with the LLM, using web-scale image-text data from various sources.
+>
+> **中文** — 在这项工作中，我们设计了一个大规模视觉语言基础模型（InternVL），该模型使用来自各种来源的网络规模图像文本数据，将视觉基础模型扩展到 60 亿个参数，并逐步与 LLM 保持一致。
 
 ### 论文摘要（英文原文）
 
 > The exponential growth of large language models (LLMs) has opened up numerous possibilities for multimodal AGI systems. However, the progress in vision and vision-language foundation models, which are also critical elements of multi-modal AGI, has not kept pace with LLMs. In this work, we design a large-scale vision-language foundation model (InternVL), which scales up the vision foundation model to 6 billion parameters and progressively aligns it with the LLM, using web-scale image-text data from various sources. This model can be broadly applied to and achieve state-of-the-art performance on 32 generic visual-linguistic benchmarks including visual perception tasks such as image-level or pixel-level recognition, vision-language tasks such as zero-shot image/video classification, zero-shot image/video-text retrieval, and link with LLMs to create multi-modal dialogue systems. It has powerful visual capabilities and can be a good alternative to the ViT-22B. We hope that our research could contribute to the development of multi-modal large models. Code and models are available at https://github.com/OpenGVLab/InternVL.
 
+### 论文摘要（中文翻译）
+
+> 大型语言模型 (LLM) 的指数级增长为多模式 AGI 系统开辟了无数可能性。然而，视觉和视觉语言基础模型（也是多模态 AGI 的关键要素）的进展并没有跟上法学硕士的步伐。在这项工作中，我们设计了一个大规模视觉语言基础模型（InternVL），该模型使用来自各种来源的网络规模图像文本数据，将视觉基础模型扩展到 60 亿个参数，并逐步与 LLM 保持一致。该模型可以广泛应用于 32 个通用视觉语言基准，并在这些基准上实现最先进的性能，包括图像级或像素级识别等视觉感知任务、零样本图像/视频分类、零样本图像/视频文本检索等视觉语言任务，以及与法学硕士链接以创建多模态对话系统。它具有强大的视觉功能，可以成为ViT-22B的良好替代品。我们希望我们的研究能够为多模态大型模型的开发做出贡献。代码和模型可在 https://github.com/OpenGVLab/InternVL 获取。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> This model can be broadly applied to and achieve state-of-the-art performance on 32 generic visual-linguistic benchmarks including visual perception tasks such as image-level or pixel-level recognition, vision-language tasks such as zero-shot image/video classification, zero-shot image/video-text retrieval, and link with LLMs to create multi-modal dialogue systems.
+> **English** — This model can be broadly applied to and achieve state-of-the-art performance on 32 generic visual-linguistic benchmarks including visual perception tasks such as image-level or pixel-level recognition, vision-language tasks such as zero-shot image/video classification, zero-shot image/video-text retrieval, and link with LLMs to create multi-modal dialogue systems.
+>
+> **中文** — 该模型可以广泛应用于 32 个通用视觉语言基准，并在这些基准上实现最先进的性能，包括图像级或像素级识别等视觉感知任务、零样本图像/视频分类、零样本图像/视频文本检索等视觉语言任务，以及与法学硕士链接以创建多模态对话系统。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

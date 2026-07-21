@@ -16,7 +16,7 @@
 - 渠道：AnySearch 学术垂直检索、arXiv API、论文官方页、GitHub。
 - 查询组：EnvDrop、IRIS、V-JEPA、Oasis；随后核验 Adam、U-Net、LayerNorm、Deep RL from Human Preferences、MAE、Constitutional AI、V-JEPA 2。
 - 方法：标题与 arXiv ID 一一核对；抓取作者、摘要、首次公开日期和类别；代码仓库必须能确认作者/机构归属。
-- 结果：补充项见 `indexes/coverage-audit.md`。无法确认的 RoboCat、BC-Z、GameNGen 第三方实现没有标成官方代码。
+- 结果：纳入项见 `indexes/coverage-audit.md`。无法确认的 RoboCat、BC-Z、GameNGen 第三方实现没有标成官方代码。
 
 ## 外链核验
 

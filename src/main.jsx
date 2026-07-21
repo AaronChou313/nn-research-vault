@@ -56,6 +56,8 @@ function App() {
   const [activeBranches, setActiveBranches] = useState(() => new Set(Object.keys(BRANCHES)))
   const [activeTypes, setActiveTypes] = useState(() => new Set(TYPE_ORDER))
   const [sort, setSort] = useState('asc')
+  const [catalogView, setCatalogView] = useState('timeline')
+  const [overview, setOverview] = useState(false)
   const [filtersOpen, setFiltersOpen] = useState(false)
   const [sidebarOpen, setSidebarOpen] = useState(true)
   const [mobileTreeOpen, setMobileTreeOpen] = useState(true)
@@ -200,12 +202,17 @@ function App() {
                   {sort === 'asc' ? <ArrowDownAZ size={14} /> : <ArrowUpRight size={14} />} {sort === 'asc' ? '早 → 晚' : '晚 → 早'}
                 </button>
               </div>
+              <div className="catalog-tabs" role="tablist" aria-label="目录视图">
+                <button className={catalogView === 'timeline' ? 'is-active' : ''} onClick={() => setCatalogView('timeline')} role="tab" aria-selected={catalogView === 'timeline'}>时间线目录</button>
+                <button className={catalogView === 'tree' ? 'is-active' : ''} onClick={() => setCatalogView('tree')} role="tab" aria-selected={catalogView === 'tree'}>树状目录</button>
+                <button className={`overview-toggle ${overview ? 'is-active' : ''}`} onClick={() => setOverview((value) => !value)} role="switch" aria-checked={overview}><span className="toggle-track"><span /></span>概述</button>
+              </div>
               {filtersOpen && <FilterPanel activeBranches={activeBranches} activeTypes={activeTypes} toggleBranch={(branch) => toggleSet(setActiveBranches, branch)} toggleType={(type) => toggleSet(setActiveTypes, type)} reset={resetFilters} />}
               <div className="legend" aria-label="研究分支图例">
                 {Object.entries(BRANCHES).map(([key, branch]) => <button key={key} className={`legend-item ${activeBranches.has(key) ? '' : 'is-muted'}`} onClick={() => toggleSet(setActiveBranches, key)}><span className={`legend-swatch ${branch.color}`} />{branch.short}</button>)}
               </div>
               <div className="tree-summary"><span><strong>{stats.visible}</strong> 项显示</span><span><strong>{stats.branches}</strong> 条分支</span><span><strong>{stats.reports}</strong> 篇有来源</span></div>
-              <Timeline years={years} selectedId={selectedId} chooseWork={chooseWork} />
+              {catalogView === 'timeline' ? <Timeline years={years} selectedId={selectedId} chooseWork={chooseWork} overview={overview} /> : <BranchTree works={visibleWorks} selectedId={selectedId} chooseWork={chooseWork} sort={sort} overview={overview} />}
             </>
           )}
         </aside>
@@ -229,7 +236,7 @@ function FilterPanel({ activeBranches, activeTypes, toggleBranch, toggleType, re
   </div>
 }
 
-function Timeline({ years, selectedId, chooseWork }) {
+function Timeline({ years, selectedId, chooseWork, overview }) {
   const currentRef = useRef(null)
   useEffect(() => {
     currentRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
@@ -240,17 +247,29 @@ function Timeline({ years, selectedId, chooseWork }) {
       <div className="year-label"><span>{year}</span><span className="year-count">{yearWorks.length}</span></div>
       <div className="year-track">
         <div className="year-line" />
-        {yearWorks.map((work) => <WorkNode key={work.id} work={work} selected={work.id === selectedId} chooseWork={chooseWork} nodeRef={work.id === selectedId ? currentRef : null} />)}
+        {yearWorks.map((work) => <WorkNode key={work.id} work={work} selected={work.id === selectedId} chooseWork={chooseWork} nodeRef={work.id === selectedId ? currentRef : null} overview={overview} />)}
       </div>
     </div>)}
   </div>
 }
 
-function WorkNode({ work, selected, chooseWork, nodeRef }) {
+function BranchTree({ works, selectedId, chooseWork, sort, overview }) {
+  return <div className="branch-tree" role="tree" aria-label="按研究分支排列的树状目录">
+    {Object.entries(BRANCHES).map(([key, branch]) => {
+      const branchWorks = works.filter((work) => work.branch === key).sort((a, b) => sort === 'asc' ? a.year - b.year || a.id.localeCompare(b.id) : b.year - a.year || b.id.localeCompare(a.id))
+      return <section className={`branch-column ${branch.color}`} key={key}>
+        <div className="branch-column-head"><span className="legend-swatch" /> <strong>{branch.label}</strong><small>{branchWorks.length}</small></div>
+        {branchWorks.length === 0 ? <div className="branch-empty">已筛除</div> : <div className="branch-column-track">{branchWorks.map((work) => <WorkNode key={work.id} work={work} selected={work.id === selectedId} chooseWork={chooseWork} overview={overview} treeMode /> )}</div>}
+      </section>
+    })}
+  </div>
+}
+
+function WorkNode({ work, selected, chooseWork, nodeRef, overview, treeMode = false }) {
   const branch = BRANCHES[work.branch]
-  return <button ref={nodeRef} className={`work-node ${selected ? 'is-selected' : ''}`} onClick={() => chooseWork(work.id)} role="treeitem" aria-selected={selected}>
+  return <button ref={nodeRef} className={`work-node ${treeMode ? 'tree-work-node' : ''} ${selected ? 'is-selected' : ''}`} onClick={() => chooseWork(work.id)} role="treeitem" aria-selected={selected}>
     <span className={`node-dot ${branch.color}`}><CircleDot size={10} /></span>
-    <span className="node-copy"><span className="node-title">{work.name}</span><span className="node-meta"><span className={`branch-code ${branch.color}`}>{branch.short}</span><span>{TYPE_LABELS[work.type]}</span></span></span>
+    <span className="node-copy"><span className="node-title">{work.name}</span><span className="node-meta"><span className={`branch-code ${branch.color}`}>{branch.short}</span><span>{TYPE_LABELS[work.type]}</span><span>{work.year}</span></span>{overview && <span className="node-overview">{work.summary_zh}</span>}</span>
     {selected && <ChevronRight className="node-arrow" size={15} />}
   </button>
 }
@@ -259,7 +278,7 @@ function ReportView({ work, report }) {
   const branch = BRANCHES[work.branch]
   const html = report ? DOMPurify.sanitize(marked.parse(report)) : ''
   return <article className="report-content">
-    <div className="report-topline"><span className={`branch-pill ${branch.color}`}><span className="legend-swatch" />{branch.label}</span><span className="report-source">{work.source === 'supplemented' ? '本轮补充' : '原始脉络'}</span><span className="report-status">{TYPE_LABELS[work.type]}</span></div>
+    <div className="report-topline"><span className={`branch-pill ${branch.color}`}><span className="legend-swatch" />{branch.label}</span><span className="report-status">{TYPE_LABELS[work.type]}</span></div>
     <div className="report-heading">
       <div className="report-year">{work.date_label}</div>
       <h2>{work.title}</h2>

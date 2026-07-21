@@ -1,6 +1,11 @@
 # Genie 3: A New Frontier for World Models
 
-> `genie3` · 2025 · `wm` · `system` · 原始脉络节点
+> `genie3` · 2025 · `wm` · `system`
+
+## 标题对照
+
+- **English** — Genie 3: A New Frontier for World Models
+- **中文** — Genie 3：世界模特的新领域
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

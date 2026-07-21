@@ -1,6 +1,11 @@
 # Self-Consistency Improves Chain of Thought Reasoning in Language Models
 
-> `selfconsistency` · 2022 · `llm` · `improvement` · 本轮调研补充节点
+> `selfconsistency` · 2022 · `llm` · `improvement`
+
+## 标题对照
+
+- **English** — Self-Consistency Improves Chain of Thought Reasoning in Language Models
+- **中文** — 自洽改善了语言模型中的思维推理链
 
 ## 一句话定位
 
@@ -18,17 +23,25 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In this paper, we propose a new decoding strategy, self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting.
+> **English** — In this paper, we propose a new decoding strategy, self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting.
+>
+> **中文** — 在本文中，我们提出了一种新的解码策略——自一致性，以取代思想链提示中使用的朴素贪婪解码。
 
 ### 论文摘要（英文原文）
 
 > Chain-of-thought prompting combined with pre-trained large language models has achieved encouraging results on complex reasoning tasks. In this paper, we propose a new decoding strategy, self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting. It first samples a diverse set of reasoning paths instead of only taking the greedy one, and then selects the most consistent answer by marginalizing out the sampled reasoning paths. Self-consistency leverages the intuition that a complex reasoning problem typically admits multiple different ways of thinking leading to its unique correct answer. Our extensive empirical evaluation shows that self-consistency boosts the performance of chain-of-thought prompting with a striking margin on a range of popular arithmetic and commonsense reasoning benchmarks, including GSM8K (+17.9%), SVAMP (+11.0%), AQuA (+12.2%), StrategyQA (+6.4%) and ARC-challenge (+3.9%).
 
+### 论文摘要（中文翻译）
+
+> 思维链提示与预训练的大型语言模型相结合，在复杂的推理任务上取得了令人鼓舞的结果。在本文中，我们提出了一种新的解码策略——自一致性，以取代思想链提示中使用的朴素贪婪解码。它首先对一组不同的推理路径进行采样，而不是只采用贪婪的推理路径，然后通过边缘化采样的推理路径来选择最一致的答案。自我一致性利用了一种直觉，即复杂的推理问题通常会采用多种不同的思维方式来得出其独特的正确答案。我们广泛的实证评估表明，自我一致性提高了思想链提示的性能，在一系列流行的算术和常识推理基准上具有显着的优势，包括 GSM8K (+17.9%)、SVAMP (+11.0%)、AQuA (+12.2%)、StrategyQA (+6.4%) 和 ARC-challenge (+3.9%)。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Chain-of-thought prompting combined with pre-trained large language models has achieved encouraging results on complex reasoning tasks.
+> **English** — Chain-of-thought prompting combined with pre-trained large language models has achieved encouraging results on complex reasoning tasks.
+>
+> **中文** — 思维链提示与预训练的大型语言模型相结合，在复杂的推理任务上取得了令人鼓舞的结果。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

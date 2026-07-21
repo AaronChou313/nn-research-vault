@@ -1,6 +1,11 @@
 # ETPNav: Evolving Topological Planning for Vision-Language Navigation in Continuous Environments
 
-> `etpnav` · 2023 · `vln` · `major` · 本轮调研补充节点
+> `etpnav` · 2023 · `vln` · `major`
+
+## 标题对照
+
+- **English** — ETPNav: Evolving Topological Planning for Vision-Language Navigation in Continuous Environments
+- **中文** — ETPNav：连续环境中视觉语言导航的演化拓扑规划
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In this paper, we propose to address a more practical yet challenging counterpart setting - vision-language navigation in continuous environments (VLN-CE).
+> **English** — In this paper, we propose to address a more practical yet challenging counterpart setting - vision-language navigation in continuous environments (VLN-CE).
+>
+> **中文** — 在本文中，我们建议解决一个更实用但更具挑战性的对应设置 - 连续环境中的视觉语言导航（VLN-CE）。
 
-> To develop a robust VLN-CE agent, we propose a new navigation framework, ETPNav, which focuses on two critical skills: 1) the capability to abstract environments and generate long-range navigation plans, and 2) the ability of obstacle-avoiding control in continuous environments.
+> **English** — To develop a robust VLN-CE agent, we propose a new navigation framework, ETPNav, which focuses on two critical skills: 1) the capability to abstract environments and generate long-range navigation plans, and 2) the ability of obstacle-avoiding control in continuous environments.
+>
+> **中文** — 为了开发强大的 VLN-CE 代理，我们提出了一种新的导航框架 ETPNav，该框架侧重于两项关键技能：1）抽象环境并生成远程导航计划的能力，2）连续环境中避障控制的能力。
 
-> Concurrently, ETPNav utilizes a transformer-based cross-modal planner to generate navigation plans based on topological maps and instructions.
+> **English** — Concurrently, ETPNav utilizes a transformer-based cross-modal planner to generate navigation plans based on topological maps and instructions.
+>
+> **中文** — 同时，ETPNav 利用基于变压器的跨模式规划器根据拓扑图和指令生成导航计划。
 
 ### 论文摘要（英文原文）
 
 > Vision-language navigation is a task that requires an agent to follow instructions to navigate in environments. It becomes increasingly crucial in the field of embodied AI, with potential applications in autonomous navigation, search and rescue, and human-robot interaction. In this paper, we propose to address a more practical yet challenging counterpart setting - vision-language navigation in continuous environments (VLN-CE). To develop a robust VLN-CE agent, we propose a new navigation framework, ETPNav, which focuses on two critical skills: 1) the capability to abstract environments and generate long-range navigation plans, and 2) the ability of obstacle-avoiding control in continuous environments. ETPNav performs online topological mapping of environments by self-organizing predicted waypoints along a traversed path, without prior environmental experience. It privileges the agent to break down the navigation procedure into high-level planning and low-level control. Concurrently, ETPNav utilizes a transformer-based cross-modal planner to generate navigation plans based on topological maps and instructions. The plan is then performed through an obstacle-avoiding controller that leverages a trial-and-error heuristic to prevent navigation from getting stuck in obstacles. Experimental results demonstrate the effectiveness of the proposed method. ETPNav yields more than 10% and 20% improvements over prior state-of-the-art on R2R-CE and RxR-CE datasets, respectively. Our code is available at https://github.com/MarSaKi/ETPNav.
 
+### 论文摘要（中文翻译）
+
+> 视觉语言导航是一项要求代理按照指令在环境中导航的任务。它在嵌入式人工智能领域变得越来越重要，在自主导航、搜索和救援以及人机交互方面具有潜在的应用前景。在本文中，我们建议解决一个更实用但更具挑战性的对应设置 - 连续环境中的视觉语言导航（VLN-CE）。为了开发强大的 VLN-CE 代理，我们提出了一种新的导航框架 ETPNav，该框架侧重于两项关键技能：1）抽象环境并生成远程导航计划的能力，2）连续环境中避障控制的能力。 ETPNav 通过沿着遍历的路径自组织预测航路点来执行环境的在线拓扑映射，无需事先的环境经验。它使代理能够将导航过程分解为高层规划和低层控制。同时，ETPNav 利用基于变压器的跨模式规划器根据拓扑图和指令生成导航计划。然后通过避障控制器执行该计划，该控制器利用试错启发式方法来防止导航卡在障碍物中。实验结果证明了该方法的有效性。 ETPNav 在 R2R-CE 和 RxR-CE 数据集上分别比之前最先进的技术提高了 10% 和 20% 以上。我们的代码可在 https://github.com/MarSaKi/ETPNav 获取。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> ETPNav yields more than 10% and 20% improvements over prior state-of-the-art on R2R-CE and RxR-CE datasets, respectively.
+> **English** — ETPNav yields more than 10% and 20% improvements over prior state-of-the-art on R2R-CE and RxR-CE datasets, respectively.
+>
+> **中文** — ETPNav 在 R2R-CE 和 RxR-CE 数据集上分别比之前最先进的技术提高了 10% 和 20% 以上。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

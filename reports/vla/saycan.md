@@ -1,6 +1,11 @@
 # Do As I Can, Not As I Say: Grounding Language in Robotic Affordances
 
-> `saycan` · 2022 · `vla` · `major` · 原始脉络节点
+> `saycan` · 2022 · `vla` · `major`
+
+## 标题对照
+
+- **English** — Do As I Can, Not As I Say: Grounding Language in Robotic Affordances
+- **中文** — 做我能做的，而不是照我说的：机器人可供性中的语言基础
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We propose to provide real-world grounding by means of pretrained skills, which are used to constrain the model to propose natural language actions that are both feasible and contextually appropriate.
+> **English** — We propose to provide real-world grounding by means of pretrained skills, which are used to constrain the model to propose natural language actions that are both feasible and contextually appropriate.
+>
+> **中文** — 我们建议通过预先训练的技能来提供现实世界的基础，这些技能用于约束模型以提出既可行又适合上下文的自然语言动作。
 
-> We evaluate our method on a number of real-world robotic tasks, where we show the need for real-world grounding and that this approach is capable of completing long-horizon, abstract, natural language instructions on a mobile manipulator.
+> **English** — We evaluate our method on a number of real-world robotic tasks, where we show the need for real-world grounding and that this approach is capable of completing long-horizon, abstract, natural language instructions on a mobile manipulator.
+>
+> **中文** — 我们在许多现实世界的机器人任务上评估了我们的方法，其中我们展示了现实世界接地的需要，并且这种方法能够在移动操纵器上完成长视野、抽象、自然语言指令。
 
 ### 论文摘要（英文原文）
 
 > Large language models can encode a wealth of semantic knowledge about the world. Such knowledge could be extremely useful to robots aiming to act upon high-level, temporally extended instructions expressed in natural language. However, a significant weakness of language models is that they lack real-world experience, which makes it difficult to leverage them for decision making within a given embodiment. For example, asking a language model to describe how to clean a spill might result in a reasonable narrative, but it may not be applicable to a particular agent, such as a robot, that needs to perform this task in a particular environment. We propose to provide real-world grounding by means of pretrained skills, which are used to constrain the model to propose natural language actions that are both feasible and contextually appropriate. The robot can act as the language model's "hands and eyes," while the language model supplies high-level semantic knowledge about the task. We show how low-level skills can be combined with large language models so that the language model provides high-level knowledge about the procedures for performing complex and temporally-extended instructions, while value functions associated with these skills provide the grounding necessary to connect this knowledge to a particular physical environment. We evaluate our method on a number of real-world robotic tasks, where we show the need for real-world grounding and that this approach is capable of completing long-horizon, abstract, natural language instructions on a mobile manipulator. The project's website and the video can be found at https://say-can.github.io/.
 
+### 论文摘要（中文翻译）
+
+> 大型语言模型可以编码有关世界的丰富语义知识。这些知识对于旨在执行以自然语言表达的高级、时间扩展指令的机器人来说非常有用。然而，语言模型的一个显着弱点是它们缺乏现实世界的经验，这使得很难在给定的实施例中利用它们进行决策。例如，要求语言模型描述如何清理溢出物可能会产生合理的叙述，但它可能不适用于需要在特定环境中执行此任务的特定代理，例如机器人。我们建议通过预先训练的技能来提供现实世界的基础，这些技能用于约束模型以提出既可行又适合上下文的自然语言动作。机器人可以充当语​​言模型的“手和眼睛”，而语言模型则提供有关任务的高级语义知识。我们展示了如何将低级技能与大型语言模型相结合，以便语言模型提供有关执行复杂和临时扩展指令的过程的高级知识，而与这些技能相关的价值函数提供了将这些知识连接到特定物理环境所需的基础。我们在许多现实世界的机器人任务上评估了我们的方法，其中我们展示了现实世界接地的需要，并且这种方法能够在移动操纵器上完成长视野、抽象、自然语言指令。该项目的网站和视频可以在 https://say-can.github.io/ 找到。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We show how low-level skills can be combined with large language models so that the language model provides high-level knowledge about the procedures for performing complex and temporally-extended instructions, while value functions associated with these skills provide the grounding necessary to connect this knowledge to a particular physical environment.
+> **English** — We show how low-level skills can be combined with large language models so that the language model provides high-level knowledge about the procedures for performing complex and temporally-extended instructions, while value functions associated with these skills provide the grounding necessary to connect this knowledge to a particular physical environment.
+>
+> **中文** — 我们展示了如何将低级技能与大型语言模型相结合，以便语言模型提供有关执行复杂和临时扩展指令的过程的高级知识，而与这些技能相关的价值函数提供了将这些知识连接到特定物理环境所需的基础。
 
-> We evaluate our method on a number of real-world robotic tasks, where we show the need for real-world grounding and that this approach is capable of completing long-horizon, abstract, natural language instructions on a mobile manipulator.
+> **English** — We evaluate our method on a number of real-world robotic tasks, where we show the need for real-world grounding and that this approach is capable of completing long-horizon, abstract, natural language instructions on a mobile manipulator.
+>
+> **中文** — 我们在许多现实世界的机器人任务上评估了我们的方法，其中我们展示了现实世界接地的需要，并且这种方法能够在移动操纵器上完成长视野、抽象、自然语言指令。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

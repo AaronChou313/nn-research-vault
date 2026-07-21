@@ -1,6 +1,11 @@
 # Imagination-Augmented Agents for Deep Reinforcement Learning
 
-> `i2a` · 2017 · `wm` · `major` · 原始脉络节点
+> `i2a` · 2017 · `wm` · `major`
+
+## 标题对照
+
+- **English** — Imagination-Augmented Agents for Deep Reinforcement Learning
+- **中文** — 用于深度强化学习的想象力增强代理
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce Imagination-Augmented Agents (I2As), a novel architecture for deep reinforcement learning combining model-free and model-based aspects.
+> **English** — We introduce Imagination-Augmented Agents (I2As), a novel architecture for deep reinforcement learning combining model-free and model-based aspects.
+>
+> **中文** — 我们引入想象力增强代理（I2As），这是一种结合了无模型和基于模型方面的深度强化学习的新颖架构。
 
-> In contrast to most existing model-based reinforcement learning and planning methods, which prescribe how a model should be used to arrive at a policy, I2As learn to interpret predictions from a learned environment model to construct implicit plans in arbitrary ways, by using the predictions as additional context in deep policy networks.
+> **English** — In contrast to most existing model-based reinforcement learning and planning methods, which prescribe how a model should be used to arrive at a policy, I2As learn to interpret predictions from a learned environment model to construct implicit plans in arbitrary ways, by using the predictions as additional context in deep policy networks.
+>
+> **中文** — 与大多数现有的基于模型的强化学习和规划方法（规定如何使用模型来达成策略）相反，I2A 学习解释来自学习环境模型的预测，通过使用预测作为深层策略网络中的附加上下文，以任意方式构建隐式计划。
 
 ### 论文摘要（英文原文）
 
 > We introduce Imagination-Augmented Agents (I2As), a novel architecture for deep reinforcement learning combining model-free and model-based aspects. In contrast to most existing model-based reinforcement learning and planning methods, which prescribe how a model should be used to arrive at a policy, I2As learn to interpret predictions from a learned environment model to construct implicit plans in arbitrary ways, by using the predictions as additional context in deep policy networks. I2As show improved data efficiency, performance, and robustness to model misspecification compared to several baselines.
 
+### 论文摘要（中文翻译）
+
+> 我们引入想象力增强代理（I2As），这是一种结合了无模型和基于模型方面的深度强化学习的新颖架构。与大多数现有的基于模型的强化学习和规划方法（规定如何使用模型来达成策略）相反，I2A 学习解释来自学习环境模型的预测，通过使用预测作为深层策略网络中的附加上下文，以任意方式构建隐式计划。与几个基线相比，I2As 显示出更高的数据效率、性能和对模型错误指定的鲁棒性。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> I2As show improved data efficiency, performance, and robustness to model misspecification compared to several baselines.
+> **English** — I2As show improved data efficiency, performance, and robustness to model misspecification compared to several baselines.
+>
+> **中文** — 与几个基线相比，I2As 显示出更高的数据效率、性能和对模型错误指定的鲁棒性。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

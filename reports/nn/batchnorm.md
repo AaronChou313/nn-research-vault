@@ -1,6 +1,11 @@
 # Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift
 
-> `batchnorm` · 2015 · `nn` · `major` · 本轮调研补充节点
+> `batchnorm` · 2015 · `nn` · `major`
+
+## 标题对照
+
+- **English** — Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift
+- **中文** — 批量归一化：通过减少内部协变量偏移加速深度网络训练
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Our method draws its strength from making normalization a part of the model architecture and performing the normalization for each training mini-batch.
+> **English** — Our method draws its strength from making normalization a part of the model architecture and performing the normalization for each training mini-batch.
+>
+> **中文** — 我们的方法的优势在于将归一化作为模型架构的一部分，并对每个训练小批量执行归一化。
 
 ### 论文摘要（英文原文）
 
 > Training Deep Neural Networks is complicated by the fact that the distribution of each layer's inputs changes during training, as the parameters of the previous layers change. This slows down the training by requiring lower learning rates and careful parameter initialization, and makes it notoriously hard to train models with saturating nonlinearities. We refer to this phenomenon as internal covariate shift, and address the problem by normalizing layer inputs. Our method draws its strength from making normalization a part of the model architecture and performing the normalization for each training mini-batch. Batch Normalization allows us to use much higher learning rates and be less careful about initialization. It also acts as a regularizer, in some cases eliminating the need for Dropout. Applied to a state-of-the-art image classification model, Batch Normalization achieves the same accuracy with 14 times fewer training steps, and beats the original model by a significant margin. Using an ensemble of batch-normalized networks, we improve upon the best published result on ImageNet classification: reaching 4.9% top-5 validation error (and 4.8% test error), exceeding the accuracy of human raters.
 
+### 论文摘要（中文翻译）
+
+> 训练深度神经网络很复杂，因为在训练过程中，随着前一层参数的变化，每层输入的分布也会发生变化。由于需要较低的学习率和仔细的参数初始化，这会减慢训练速度，并且使得训练具有饱和非线性的模型变得非常困难。我们将这种现象称为内部协变量偏移，并通过标准化层输入来解决该问题。我们的方法的优势在于将归一化作为模型架构的一部分，并对每个训练小批量执行归一化。批量归一化允许我们使用更高的学习率并且对初始化不那么小心。它还充当正则化器，在某些情况下消除了 Dropout 的需要。批量归一化应用于最先进的图像分类模型，以减少 14 倍的训练步骤实现相同的精度，并大幅优于原始模型。使用批量归一化网络集合，我们改进了 ImageNet 分类的最佳已发表结果：达到 4.9% 的 top-5 验证误差（和 4.8% 的测试误差），超过了人类评分者的准确性。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Applied to a state-of-the-art image classification model, Batch Normalization achieves the same accuracy with 14 times fewer training steps, and beats the original model by a significant margin.
+> **English** — Applied to a state-of-the-art image classification model, Batch Normalization achieves the same accuracy with 14 times fewer training steps, and beats the original model by a significant margin.
+>
+> **中文** — 批量归一化应用于最先进的图像分类模型，以减少 14 倍的训练步骤实现相同的精度，并大幅优于原始模型。
 
-> Using an ensemble of batch-normalized networks, we improve upon the best published result on ImageNet classification: reaching 4.9% top-5 validation error (and 4.8% test error), exceeding the accuracy of human raters.
+> **English** — Using an ensemble of batch-normalized networks, we improve upon the best published result on ImageNet classification: reaching 4.9% top-5 validation error (and 4.8% test error), exceeding the accuracy of human raters.
+>
+> **中文** — 使用批量归一化网络集合，我们改进了 ImageNet 分类的最佳已发表结果：达到 4.9% 的 top-5 验证误差（和 4.8% 的测试误差），超过了人类评分者的准确性。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

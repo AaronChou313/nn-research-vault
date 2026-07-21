@@ -1,6 +1,11 @@
 # FAST: Efficient Action Tokenization for Vision-Language-Action Models
 
-> `fast` · 2025 · `vla` · `major` · 本轮调研补充节点
+> `fast` · 2025 · `vla` · `major`
+
+## 标题对照
+
+- **English** — FAST: Efficient Action Tokenization for Vision-Language-Action Models
+- **中文** — FAST：视觉-语言-动作模型的高效动作标记化
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We find that current approaches for robot action tokenization, based on simple per-dimension, per-timestep binning schemes, typically perform poorly when learning dexterous skills from high-frequency robot data.
+> **English** — We find that current approaches for robot action tokenization, based on simple per-dimension, per-timestep binning schemes, typically perform poorly when learning dexterous skills from high-frequency robot data.
+>
+> **中文** — 我们发现，当前基于简单的每维度、每时间步分箱方案的机器人动作标记化方法在从高频机器人数据中学习灵巧技能时通常表现不佳。
 
-> To address this challenge, we propose a new compression-based tokenization scheme for robot actions, based on the discrete cosine transform.
+> **English** — To address this challenge, we propose a new compression-based tokenization scheme for robot actions, based on the discrete cosine transform.
+>
+> **中文** — 为了应对这一挑战，我们提出了一种基于离散余弦变换的新的基于压缩的机器人动作标记化方案。
 
-> Based on FAST, we release FAST+, a universal robot action tokenizer, trained on 1M real robot action trajectories.
+> **English** — Based on FAST, we release FAST+, a universal robot action tokenizer, trained on 1M real robot action trajectories.
+>
+> **中文** — 基于 FAST，我们发布了 FAST+，一个通用机器人动作分词器，在 100 万条真实机器人动作轨迹上进行训练。
 
 ### 论文摘要（英文原文）
 
 > Autoregressive sequence models, such as Transformer-based vision-language action (VLA) policies, can be tremendously effective for capturing complex and generalizable robotic behaviors. However, such models require us to choose a tokenization of our continuous action signals, which determines how the discrete symbols predicted by the model map to continuous robot actions. We find that current approaches for robot action tokenization, based on simple per-dimension, per-timestep binning schemes, typically perform poorly when learning dexterous skills from high-frequency robot data. To address this challenge, we propose a new compression-based tokenization scheme for robot actions, based on the discrete cosine transform. Our tokenization approach, Frequency-space Action Sequence Tokenization (FAST), enables us to train autoregressive VLAs for highly dexterous and high-frequency tasks where standard discretization methods fail completely. Based on FAST, we release FAST+, a universal robot action tokenizer, trained on 1M real robot action trajectories. It can be used as a black-box tokenizer for a wide range of robot action sequences, with diverse action spaces and control frequencies. Finally, we show that, when combined with the pi0 VLA, our method can scale to training on 10k hours of robot data and match the performance of diffusion VLAs, while reducing training time by up to 5x.
 
+### 论文摘要（中文翻译）
+
+> 自回归序列模型，例如基于 Transformer 的视觉语言动作 (VLA) 策略，对于捕获复杂且可概括的机器人行为非常有效。然而，此类模型要求我们选择连续动作信号的标记化，这决定了模型预测的离散符号如何映射到连续的机器人动作。我们发现，当前基于简单的每维度、每时间步分箱方案的机器人动作标记化方法在从高频机器人数据中学习灵巧技能时通常表现不佳。为了应对这一挑战，我们提出了一种基于离散余弦变换的新的基于压缩的机器人动作标记化方案。我们的标记化方法，即频率空间动作序列标记化 (FAST)，使我们能够针对标准离散化方法完全失败的高度灵巧和高频任务训练自回归 VLA。基于FAST，我们发布了FAST+，一个通用机器人动作分词器，在100万条真实机器人动作轨迹上进行训练。它可以用作各种机器人动作序列的黑盒分词器，具有不同的动作空间和控制频率。最后，我们表明，当与 pi0 VLA 结合时，我们的方法可以扩展到对 10k 小时的机器人数据进行训练，并与扩散 VLA 的性能相匹配，同时将训练时间缩短多达 5 倍。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Finally, we show that, when combined with the pi0 VLA, our method can scale to training on 10k hours of robot data and match the performance of diffusion VLAs, while reducing training time by up to 5x.
+> **English** — Finally, we show that, when combined with the pi0 VLA, our method can scale to training on 10k hours of robot data and match the performance of diffusion VLAs, while reducing training time by up to 5x.
+>
+> **中文** — 最后，我们表明，当与 pi0 VLA 结合时，我们的方法可以扩展到对 10k 小时的机器人数据进行训练，并与扩散 VLA 的性能相匹配，同时将训练时间缩短多达 5 倍。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

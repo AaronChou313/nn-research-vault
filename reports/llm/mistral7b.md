@@ -1,6 +1,11 @@
 # Mistral 7B
 
-> `mistral7b` · 2023 · `llm` · `major` · 本轮调研补充节点
+> `mistral7b` · 2023 · `llm` · `major`
+
+## 标题对照
+
+- **English** — Mistral 7B
+- **中文** — 米斯特拉尔7B
 
 ## 一句话定位
 
@@ -18,23 +23,37 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce Mistral 7B v0.1, a 7-billion-parameter language model engineered for superior performance and efficiency.
+> **English** — We introduce Mistral 7B v0.1, a 7-billion-parameter language model engineered for superior performance and efficiency.
+>
+> **中文** — 我们推出 Mistral 7B v0.1，这是一个拥有 70 亿参数的语言模型，旨在实现卓越的性能和效率。
 
-> Our model leverages grouped-query attention (GQA) for faster inference, coupled with sliding window attention (SWA) to effectively handle sequences of arbitrary length with a reduced inference cost.
+> **English** — Our model leverages grouped-query attention (GQA) for faster inference, coupled with sliding window attention (SWA) to effectively handle sequences of arbitrary length with a reduced inference cost.
+>
+> **中文** — 我们的模型利用分组查询注意力（GQA）来实现更快的推理，并结合滑动窗口注意力（SWA）来有效地处理任意长度的序列，同时降低推理成本。
 
-> Our models are released under the Apache 2.0 license.
+> **English** — Our models are released under the Apache 2.0 license.
+>
+> **中文** — 我们的模型是在 Apache 2.0 许可证下发布的。
 
 ### 论文摘要（英文原文）
 
 > We introduce Mistral 7B v0.1, a 7-billion-parameter language model engineered for superior performance and efficiency. Mistral 7B outperforms Llama 2 13B across all evaluated benchmarks, and Llama 1 34B in reasoning, mathematics, and code generation. Our model leverages grouped-query attention (GQA) for faster inference, coupled with sliding window attention (SWA) to effectively handle sequences of arbitrary length with a reduced inference cost. We also provide a model fine-tuned to follow instructions, Mistral 7B -- Instruct, that surpasses the Llama 2 13B -- Chat model both on human and automated benchmarks. Our models are released under the Apache 2.0 license.
 
+### 论文摘要（中文翻译）
+
+> 我们推出 Mistral 7B v0.1，这是一个拥有 70 亿参数的语言模型，旨在实现卓越的性能和效率。 Mistral 7B 在所有评估基准中均优于 Llama 2 13B，在推理、数学和代码生成方面优于 Llama 1 34B。我们的模型利用分组查询注意力（GQA）来实现更快的推理，并结合滑动窗口注意力（SWA）来有效地处理任意长度的序列，同时降低推理成本。我们还提供了一个经过微调以遵循指令的模型 Mistral 7B - Instruct，该模型在人类和自动化基准测试上均超过了 Llama 2 13B - Chat 模型。我们的模型是在 Apache 2.0 许可证下发布的。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Mistral 7B outperforms Llama 2 13B across all evaluated benchmarks, and Llama 1 34B in reasoning, mathematics, and code generation.
+> **English** — Mistral 7B outperforms Llama 2 13B across all evaluated benchmarks, and Llama 1 34B in reasoning, mathematics, and code generation.
+>
+> **中文** — Mistral 7B 在所有评估基准中均优于 Llama 2 13B，在推理、数学和代码生成方面优于 Llama 1 34B。
 
-> We also provide a model fine-tuned to follow instructions, Mistral 7B -- Instruct, that surpasses the Llama 2 13B -- Chat model both on human and automated benchmarks.
+> **English** — We also provide a model fine-tuned to follow instructions, Mistral 7B -- Instruct, that surpasses the Llama 2 13B -- Chat model both on human and automated benchmarks.
+>
+> **中文** — 我们还提供了一个经过微调以遵循指令的模型 Mistral 7B - Instruct，该模型在人类和自动化基准测试上均超过了 Llama 2 13B - Chat 模型。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

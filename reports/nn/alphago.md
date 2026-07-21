@@ -1,6 +1,11 @@
 # Mastering the Game of Go with Deep Neural Networks and Tree Search
 
-> `alphago` · 2016 · `nn` · `milestone` · 本轮调研补充节点
+> `alphago` · 2016 · `nn` · `milestone`
+
+## 标题对照
+
+- **English** — Mastering the Game of Go with Deep Neural Networks and Tree Search
+- **中文** — 通过深度神经网络和树搜索掌握围棋游戏
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

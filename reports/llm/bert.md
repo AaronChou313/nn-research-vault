@@ -1,6 +1,11 @@
 # BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
 
-> `bert` · 2018 · `llm` · `milestone` · 原始脉络节点
+> `bert` · 2018 · `llm` · `milestone`
+
+## 标题对照
+
+- **English** — BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
+- **中文** — BERT：用于语言理解的深度双向变压器的预训练
 
 ## 一句话定位
 
@@ -18,17 +23,25 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers.
+> **English** — We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers.
+>
+> **中文** — 我们引入了一种名为 BERT 的新语言表示模型，它代表 Transformers 的双向编码器表示。
 
 ### 论文摘要（英文原文）
 
 > We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial task-specific architecture modifications. BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).
 
+### 论文摘要（中文翻译）
+
+> 我们引入了一种名为 BERT 的新语言表示模型，它代表 Transformers 的双向编码器表示。与最近的语言表示模型不同，BERT 旨在通过在所有层中联合调节左右上下文来预训练未标记文本的深度双向表示。因此，只需一个额外的输出层即可对预训练的 BERT 模型进行微调，从而为问答和语言推理等各种任务创建最先进的模型，而无需对特定于任务的架构进行大量修改。 BERT 概念简单，经验强大。它在 11 项自然语言处理任务上获得了最新的结果，包括将 GLUE 分数提高到 80.5%（绝对提高 7.7%）、MultiNLI 准确率提高到 86.7%（绝对提高 4.6%）、SQuAD v1.1 问答测试 F1 提高到 93.2（绝对提高 1.5 分）和 SQuAD v2.0 测试 F1 提高到 83.1（绝对提高 5.1 分）。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).
+> **English** — It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).
+>
+> **中文** — 它在 11 项自然语言处理任务上获得了最新的结果，包括将 GLUE 分数提高到 80.5%（绝对提高 7.7%）、MultiNLI 准确率提高到 86.7%（绝对提高 4.6%）、SQuAD v1.1 问答测试 F1 提高到 93.2（绝对提高 1.5 分）和 SQuAD v2.0 测试 F1 提高到 83.1（绝对提高 5.1 分）。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

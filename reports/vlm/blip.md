@@ -1,6 +1,11 @@
 # BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation
 
-> `blip` · 2022 · `vlm` · `major` · 原始脉络节点
+> `blip` · 2022 · `vlm` · `major`
+
+## 标题对照
+
+- **English** — BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation
+- **中文** — BLIP：用于统一视觉语言理解和生成的引导语言图像预训练
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In this paper, we propose BLIP, a new VLP framework which transfers flexibly to both vision-language understanding and generation tasks.
+> **English** — In this paper, we propose BLIP, a new VLP framework which transfers flexibly to both vision-language understanding and generation tasks.
+>
+> **中文** — 在本文中，我们提出了 BLIP，一种新的 VLP 框架，可以灵活地迁移到视觉语言理解和生成任务。
 
 ### 论文摘要（英文原文）
 
 > Vision-Language Pre-training (VLP) has advanced the performance for many vision-language tasks. However, most existing pre-trained models only excel in either understanding-based tasks or generation-based tasks. Furthermore, performance improvement has been largely achieved by scaling up the dataset with noisy image-text pairs collected from the web, which is a suboptimal source of supervision. In this paper, we propose BLIP, a new VLP framework which transfers flexibly to both vision-language understanding and generation tasks. BLIP effectively utilizes the noisy web data by bootstrapping the captions, where a captioner generates synthetic captions and a filter removes the noisy ones. We achieve state-of-the-art results on a wide range of vision-language tasks, such as image-text retrieval (+2.7% in average recall@1), image captioning (+2.8% in CIDEr), and VQA (+1.6% in VQA score). BLIP also demonstrates strong generalization ability when directly transferred to video-language tasks in a zero-shot manner. Code, models, and datasets are released at https://github.com/salesforce/BLIP.
 
+### 论文摘要（中文翻译）
+
+> 视觉语言预训练 (VLP) 提高了许多视觉语言任务的性能。然而，大多数现有的预训练模型仅擅长基于理解的任务或基于生成的任务。此外，性能的提高在很大程度上是通过使用从网络收集的噪声图像文本对扩展数据集来实现的，而网络是次优的监督源。在本文中，我们提出了 BLIP，一种新的 VLP 框架，可以灵活地迁移到视觉语言理解和生成任务。 BLIP 通过引导字幕来有效地利用嘈杂的网络数据，其中字幕生成器生成合成字幕，而过滤器则去除嘈杂的字幕。我们在各种视觉语言任务上取得了最先进的结果，例如图像文本检索（平均召回率+2.7%@1）、图像字幕（CIDEr 中+2.8%）和 VQA（VQA 得分+1.6%）。当以零样本方式直接转移到视频语言任务时，BLIP 还表现出很强的泛化能力。代码、模型和数据集发布于 https://github.com/salesforce/BLIP。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Furthermore, performance improvement has been largely achieved by scaling up the dataset with noisy image-text pairs collected from the web, which is a suboptimal source of supervision.
+> **English** — Furthermore, performance improvement has been largely achieved by scaling up the dataset with noisy image-text pairs collected from the web, which is a suboptimal source of supervision.
+>
+> **中文** — 此外，性能的提高在很大程度上是通过使用从网络收集的噪声图像文本对扩展数据集来实现的，而网络是次优的监督源。
 
-> We achieve state-of-the-art results on a wide range of vision-language tasks, such as image-text retrieval (+2.7% in average recall@1), image captioning (+2.8% in CIDEr), and VQA (+1.6% in VQA score).
+> **English** — We achieve state-of-the-art results on a wide range of vision-language tasks, such as image-text retrieval (+2.7% in average recall@1), image captioning (+2.8% in CIDEr), and VQA (+1.6% in VQA score).
+>
+> **中文** — 我们在各种视觉语言任务上取得了最先进的结果，例如图像文本检索（平均召回率+2.7%@1）、图像字幕（CIDEr 中+2.8%）和 VQA（VQA 得分+1.6%）。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

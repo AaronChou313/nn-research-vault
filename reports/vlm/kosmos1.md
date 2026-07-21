@@ -1,6 +1,11 @@
 # Language Is Not All You Need: Aligning Perception with Language Models
 
-> `kosmos1` · 2023 · `vlm` · `major` · 本轮调研补充节点
+> `kosmos1` · 2023 · `vlm` · `major`
+
+## 标题对照
+
+- **English** — Language Is Not All You Need: Aligning Perception with Language Models
+- **中文** — 语言并不是您所需要的一切：使感知与语言模型保持一致
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In this work, we introduce Kosmos-1, a Multimodal Large Language Model (MLLM) that can perceive general modalities, learn in context (i.e., few-shot), and follow instructions (i.e., zero-shot).
+> **English** — In this work, we introduce Kosmos-1, a Multimodal Large Language Model (MLLM) that can perceive general modalities, learn in context (i.e., few-shot), and follow instructions (i.e., zero-shot).
+>
+> **中文** — 在这项工作中，我们介绍了 Kosmos-1，一种多模态大型语言模型 (MLLM)，它可以感知一般模态、在上下文中学习（即少样本）并遵循指令（即零样本）。
 
-> Specifically, we train Kosmos-1 from scratch on web-scale multimodal corpora, including arbitrarily interleaved text and images, image-caption pairs, and text data.
+> **English** — Specifically, we train Kosmos-1 from scratch on web-scale multimodal corpora, including arbitrarily interleaved text and images, image-caption pairs, and text data.
+>
+> **中文** — 具体来说，我们在网络规模的多模态语料库上从头开始训练 Kosmos-1，包括任意交错的文本和图像、图像标题对和文本数据。
 
-> In addition, we introduce a dataset of Raven IQ test, which diagnoses the nonverbal reasoning capability of MLLMs.
+> **English** — In addition, we introduce a dataset of Raven IQ test, which diagnoses the nonverbal reasoning capability of MLLMs.
+>
+> **中文** — 此外，我们还引入了 Raven IQ 测试数据集，用于诊断 MLLM 的非语言推理能力。
 
 ### 论文摘要（英文原文）
 
 > A big convergence of language, multimodal perception, action, and world modeling is a key step toward artificial general intelligence. In this work, we introduce Kosmos-1, a Multimodal Large Language Model (MLLM) that can perceive general modalities, learn in context (i.e., few-shot), and follow instructions (i.e., zero-shot). Specifically, we train Kosmos-1 from scratch on web-scale multimodal corpora, including arbitrarily interleaved text and images, image-caption pairs, and text data. We evaluate various settings, including zero-shot, few-shot, and multimodal chain-of-thought prompting, on a wide range of tasks without any gradient updates or finetuning. Experimental results show that Kosmos-1 achieves impressive performance on (i) language understanding, generation, and even OCR-free NLP (directly fed with document images), (ii) perception-language tasks, including multimodal dialogue, image captioning, visual question answering, and (iii) vision tasks, such as image recognition with descriptions (specifying classification via text instructions). We also show that MLLMs can benefit from cross-modal transfer, i.e., transfer knowledge from language to multimodal, and from multimodal to language. In addition, we introduce a dataset of Raven IQ test, which diagnoses the nonverbal reasoning capability of MLLMs.
 
+### 论文摘要（中文翻译）
+
+> 语言、多模态感知、行动和世界建模的大融合是迈向通用人工智能的关键一步。在这项工作中，我们介绍了 Kosmos-1，一种多模态大型语言模型 (MLLM)，它可以感知一般模态、在上下文中学习（即少样本）并遵循指令（即零样本）。具体来说，我们在网络规模的多模态语料库上从头开始训练 Kosmos-1，包括任意交错的文本和图像、图像标题对和文本数据。我们在没有任何梯度更新或微调的情况下，在广泛的任务中评估各种设置，包括零样本、少样本和多模式思维链提示。实验结果表明，Kosmos-1 在以下方面取得了令人印象深刻的性能：(i) 语言理解、生成，甚至无需 OCR 的 NLP（直接输入文档图像）；(ii) 感知语言任务，包括多模态对话、图像字幕、视觉问答；以及 (iii) 视觉任务，例如带有描述的图像识别（通过文本指令指定分类）。我们还表明，MLLM 可以从跨模式转移中受益，即将知识从语言转移到多模式，以及从多模式转移到语言。此外，我们还引入了 Raven IQ 测试数据集，用于诊断 MLLM 的非语言推理能力。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Experimental results show that Kosmos-1 achieves impressive performance on (i) language understanding, generation, and even OCR-free NLP (directly fed with document images), (ii) perception-language tasks, including multimodal dialogue, image captioning, visual question answering, and (iii) vision tasks, such as image recognition with descriptions (specifying classification via text instructions).
+> **English** — Experimental results show that Kosmos-1 achieves impressive performance on (i) language understanding, generation, and even OCR-free NLP (directly fed with document images), (ii) perception-language tasks, including multimodal dialogue, image captioning, visual question answering, and (iii) vision tasks, such as image recognition with descriptions (specifying classification via text instructions).
+>
+> **中文** — 实验结果表明，Kosmos-1 在以下方面取得了令人印象深刻的性能：(i) 语言理解、生成，甚至无需 OCR 的 NLP（直接输入文档图像）；(ii) 感知语言任务，包括多模态对话、图像字幕、视觉问答；以及 (iii) 视觉任务，例如带有描述的图像识别（通过文本指令指定分类）。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

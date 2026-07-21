@@ -1,6 +1,11 @@
 # Constitutional AI: Harmlessness from AI Feedback
 
-> `constitutionalai` · 2023 · `llm` · `major` · 本轮调研补充节点
+> `constitutionalai` · 2023 · `llm` · `major`
+
+## 标题对照
+
+- **English** — Constitutional AI: Harmlessness from AI Feedback
+- **中文** — 宪法人工智能：人工智能反馈的无害性
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We experiment with methods for training a harmless AI assistant through self-improvement, without any human labels identifying harmful outputs.
+> **English** — We experiment with methods for training a harmless AI assistant through self-improvement, without any human labels identifying harmful outputs.
+>
+> **中文** — 我们尝试通过自我改进来训练无害的人工智能助手，而无需任何识别有害输出的人类标签。
 
-> The only human oversight is provided through a list of rules or principles, and so we refer to the method as 'Constitutional AI'.
+> **English** — The only human oversight is provided through a list of rules or principles, and so we refer to the method as 'Constitutional AI'.
+>
+> **中文** — 唯一的人类监督是通过一系列规则或原则提供的，因此我们将该方法称为“宪法人工智能”。
 
 ### 论文摘要（英文原文）
 
 > As AI systems become more capable, we would like to enlist their help to supervise other AIs. We experiment with methods for training a harmless AI assistant through self-improvement, without any human labels identifying harmful outputs. The only human oversight is provided through a list of rules or principles, and so we refer to the method as 'Constitutional AI'. The process involves both a supervised learning and a reinforcement learning phase. In the supervised phase we sample from an initial model, then generate self-critiques and revisions, and then finetune the original model on revised responses. In the RL phase, we sample from the finetuned model, use a model to evaluate which of the two samples is better, and then train a preference model from this dataset of AI preferences. We then train with RL using the preference model as the reward signal, i.e. we use 'RL from AI Feedback' (RLAIF). As a result we are able to train a harmless but non-evasive AI assistant that engages with harmful queries by explaining its objections to them. Both the SL and RL methods can leverage chain-of-thought style reasoning to improve the human-judged performance and transparency of AI decision making. These methods make it possible to control AI behavior more precisely and with far fewer human labels.
 
+### 论文摘要（中文翻译）
+
+> 随着人工智能系统变得更加强大，我们希望获得它们的帮助来监督其他人工智能。我们尝试通过自我改进来训练无害的人工智能助手，而无需任何识别有害输出的人类标签。唯一的人类监督是通过一系列规则或原则提供的，因此我们将该方法称为“宪法人工智能”。该过程涉及监督学习和强化学习阶段。在监督阶段，我们从初始模型中进行采样，然后进行自我批评和修订，然后根据修订后的响应对原始模型进行微调。在 RL 阶段，我们从微调模型中进行采样，使用模型来评估两个样本中哪一个更好，然后从这个 AI 偏好数据集中训练偏好模型。然后，我们使用偏好模型作为奖励信号来进行 RL 训练，即我们使用“来自 AI 反馈的 RL”(RLAIF)。因此，我们能够训练一个无害但非回避的人工智能助手，通过向有害查询解释其反对意见来处理有害查询。 SL 和 RL 方法都可以利用思维链式推理来提高人工智能决策的人类判断性能和透明度。这些方法使得更精确地控制人工智能行为成为可能，并且使用更少的人类标签。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We experiment with methods for training a harmless AI assistant through self-improvement, without any human labels identifying harmful outputs.
+> **English** — We experiment with methods for training a harmless AI assistant through self-improvement, without any human labels identifying harmful outputs.
+>
+> **中文** — 我们尝试通过自我改进来训练无害的人工智能助手，而无需任何识别有害输出的人类标签。
 
-> Both the SL and RL methods can leverage chain-of-thought style reasoning to improve the human-judged performance and transparency of AI decision making.
+> **English** — Both the SL and RL methods can leverage chain-of-thought style reasoning to improve the human-judged performance and transparency of AI decision making.
+>
+> **中文** — SL 和 RL 方法都可以利用思维链式推理来提高人工智能决策的人类判断性能和透明度。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

@@ -1,6 +1,11 @@
 # A Generalist Agent
 
-> `gato` · 2022 · `vla` · `milestone` · 原始脉络节点
+> `gato` · 2022 · `vla` · `milestone`
+
+## 标题对照
+
+- **English** — A Generalist Agent
+- **中文** — 多面手代理
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> The same network with the same weights can play Atari, caption images, chat, stack blocks with a real robot arm and much more, deciding based on its context whether to output text, joint torques, button presses, or other tokens.
+> **English** — The same network with the same weights can play Atari, caption images, chat, stack blocks with a real robot arm and much more, deciding based on its context whether to output text, joint torques, button presses, or other tokens.
+>
+> **中文** — 具有相同权重的同一网络可以玩 Atari、字幕图像、聊天、用真正的机器人手臂堆叠块等等，并根据其上下文决定是否输出文本、关节扭矩、按钮按下或其他标记。
 
 ### 论文摘要（英文原文）
 
 > Inspired by progress in large-scale language modeling, we apply a similar approach towards building a single generalist agent beyond the realm of text outputs. The agent, which we refer to as Gato, works as a multi-modal, multi-task, multi-embodiment generalist policy. The same network with the same weights can play Atari, caption images, chat, stack blocks with a real robot arm and much more, deciding based on its context whether to output text, joint torques, button presses, or other tokens. In this report we describe the model and the data, and document the current capabilities of Gato.
 
+### 论文摘要（中文翻译）
+
+> 受到大规模语言建模进展的启发，我们应用类似的方法来构建超出文本输出领域的单一通用代理。该代理，我们称为 Gato，作为多模式、多任务、多实施例的通才策略。具有相同权重的同一网络可以玩 Atari、字幕图像、聊天、用真正的机器人手臂堆叠块等等，并根据其上下文决定是否输出文本、关节扭矩、按钮按下或其他标记。在本报告中，我们描述了模型和数据，并记录了 Gato 当前的功能。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> The same network with the same weights can play Atari, caption images, chat, stack blocks with a real robot arm and much more, deciding based on its context whether to output text, joint torques, button presses, or other tokens.
+> **English** — The same network with the same weights can play Atari, caption images, chat, stack blocks with a real robot arm and much more, deciding based on its context whether to output text, joint torques, button presses, or other tokens.
+>
+> **中文** — 具有相同权重的同一网络可以玩 Atari、字幕图像、聊天、用真正的机器人手臂堆叠块等等，并根据其上下文决定是否输出文本、关节扭矩、按钮按下或其他标记。
 
-> In this report we describe the model and the data, and document the current capabilities of Gato.
+> **English** — In this report we describe the model and the data, and document the current capabilities of Gato.
+>
+> **中文** — 在本报告中，我们描述了模型和数据，并记录了 Gato 当前的功能。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

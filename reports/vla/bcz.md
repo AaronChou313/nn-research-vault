@@ -1,6 +1,11 @@
 # BC-Z: Zero-Shot Task Generalization with Robotic Imitation Learning
 
-> `bcz` · 2022 · `vla` · `major` · 本轮调研补充节点
+> `bcz` · 2022 · `vla` · `major`
+
+## 标题对照
+
+- **English** — BC-Z: Zero-Shot Task Generalization with Robotic Imitation Learning
+- **中文** — BC-Z：通过机器人模仿学习进行零样本任务泛化
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We approach the challenge from an imitation learning perspective, aiming to study how scaling and broadening the data collected can facilitate such generalization.
+> **English** — We approach the challenge from an imitation learning perspective, aiming to study how scaling and broadening the data collected can facilitate such generalization.
+>
+> **中文** — 我们从模仿学习的角度来应对这一挑战，旨在研究如何扩展和扩大所收集的数据来促进这种泛化。
 
-> To that end, we develop an interactive and flexible imitation learning system that can learn from both demonstrations and interventions and can be conditioned on different forms of information that convey the task, including pre-trained embeddings of natural language or videos of humans performing the task.
+> **English** — To that end, we develop an interactive and flexible imitation learning system that can learn from both demonstrations and interventions and can be conditioned on different forms of information that convey the task, including pre-trained embeddings of natural language or videos of humans performing the task.
+>
+> **中文** — 为此，我们开发了一种交互式且灵活的模仿学习系统，该系统可以从演示和干预中学习，并且可以以传达任务的不同形式的信息为条件，包括预先训练的自然语言嵌入或人类执行任务的视频。
 
 ### 论文摘要（英文原文）
 
 > In this paper, we study the problem of enabling a vision-based robotic manipulation system to generalize to novel tasks, a long-standing challenge in robot learning. We approach the challenge from an imitation learning perspective, aiming to study how scaling and broadening the data collected can facilitate such generalization. To that end, we develop an interactive and flexible imitation learning system that can learn from both demonstrations and interventions and can be conditioned on different forms of information that convey the task, including pre-trained embeddings of natural language or videos of humans performing the task. When scaling data collection on a real robot to more than 100 distinct tasks, we find that this system can perform 24 unseen manipulation tasks with an average success rate of 44%, without any robot demonstrations for those tasks.
 
+### 论文摘要（中文翻译）
+
+> 在本文中，我们研究了使基于视觉的机器人操纵系统泛化到新任务的问题，这是机器人学习中长期存在的挑战。我们从模仿学习的角度来应对这一挑战，旨在研究如何扩展和扩大所收集的数据来促进这种泛化。为此，我们开发了一种交互式且灵活的模仿学习系统，该系统可以从演示和干预中学习，并且可以以传达任务的不同形式的信息为条件，包括预先训练的自然语言嵌入或人类执行任务的视频。当将真实机器人上的数据收集扩展到 100 多个不同的任务时，我们发现该系统可以执行 24 个看不见的操作任务，平均成功率为 44%，而无需任何机器人演示这些任务。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> To that end, we develop an interactive and flexible imitation learning system that can learn from both demonstrations and interventions and can be conditioned on different forms of information that convey the task, including pre-trained embeddings of natural language or videos of humans performing the task.
+> **English** — To that end, we develop an interactive and flexible imitation learning system that can learn from both demonstrations and interventions and can be conditioned on different forms of information that convey the task, including pre-trained embeddings of natural language or videos of humans performing the task.
+>
+> **中文** — 为此，我们开发了一种交互式且灵活的模仿学习系统，该系统可以从演示和干预中学习，并且可以以传达任务的不同形式的信息为条件，包括预先训练的自然语言嵌入或人类执行任务的视频。
 
-> When scaling data collection on a real robot to more than 100 distinct tasks, we find that this system can perform 24 unseen manipulation tasks with an average success rate of 44%, without any robot demonstrations for those tasks.
+> **English** — When scaling data collection on a real robot to more than 100 distinct tasks, we find that this system can perform 24 unseen manipulation tasks with an average success rate of 44%, without any robot demonstrations for those tasks.
+>
+> **中文** — 当将真实机器人上的数据收集扩展到 100 多个不同的任务时，我们发现该系统可以执行 24 个看不见的操作任务，平均成功率为 44%，而无需任何机器人演示这些任务。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

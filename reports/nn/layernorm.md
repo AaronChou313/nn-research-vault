@@ -1,6 +1,11 @@
 # Layer Normalization
 
-> `layernorm` · 2016 · `nn` · `milestone` · 本轮调研补充节点
+> `layernorm` · 2016 · `nn` · `milestone`
+
+## 标题对照
+
+- **English** — Layer Normalization
+- **中文** — 层归一化
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> One way to reduce the training time is to normalize the activities of the neurons.
+> **English** — One way to reduce the training time is to normalize the activities of the neurons.
+>
+> **中文** — 减少训练时间的一种方法是使神经元的活动正常化。
 
-> A recently introduced technique called batch normalization uses the distribution of the summed input to a neuron over a mini-batch of training cases to compute a mean and variance which are then used to normalize the summed input to that neuron on each training case.
+> **English** — A recently introduced technique called batch normalization uses the distribution of the summed input to a neuron over a mini-batch of training cases to compute a mean and variance which are then used to normalize the summed input to that neuron on each training case.
+>
+> **中文** — 最近引入的一种称为批量归一化的技术，使用小批量训练案例中神经元的输入总和的分布来计算均值和方差，然后使用它们对每个训练案例上该神经元的输入总和进行归一化。
 
 ### 论文摘要（英文原文）
 
 > Training state-of-the-art, deep neural networks is computationally expensive. One way to reduce the training time is to normalize the activities of the neurons. A recently introduced technique called batch normalization uses the distribution of the summed input to a neuron over a mini-batch of training cases to compute a mean and variance which are then used to normalize the summed input to that neuron on each training case. This significantly reduces the training time in feed-forward neural networks. However, the effect of batch normalization is dependent on the mini-batch size and it is not obvious how to apply it to recurrent neural networks. In this paper, we transpose batch normalization into layer normalization by computing the mean and variance used for normalization from all of the summed inputs to the neurons in a layer on a single training case. Like batch normalization, we also give each neuron its own adaptive bias and gain which are applied after the normalization but before the non-linearity. Unlike batch normalization, layer normalization performs exactly the same computation at training and test times. It is also straightforward to apply to recurrent neural networks by computing the normalization statistics separately at each time step. Layer normalization is very effective at stabilizing the hidden state dynamics in recurrent networks. Empirically, we show that layer normalization can substantially reduce the training time compared with previously published techniques.
 
+### 论文摘要（中文翻译）
+
+> 训练最先进的深度神经网络的计算成本很高。减少训练时间的一种方法是使神经元的活动正常化。最近引入的一种称为批量归一化的技术，使用小批量训练案例中神经元的输入总和的分布来计算均值和方差，然后使用它们对每个训练案例上该神经元的输入总和进行归一化。这显着减少了前馈神经网络的训练时间。然而，批量归一化的效果取决于小批量大小，如何将其应用于循环神经网络并不明显。在本文中，我们通过计算单个训练案例中层中神经元的所有总输入的均值和方差来将批量归一化转换为层归一化。与批量归一化一样，我们也为每个神经元提供自己的自适应偏差和增益，这些偏差和增益在归一化之后但在非线性之前应用。与批量归一化不同，层归一化在训练和测试时执行完全相同的计算。通过在每个时间步分别计算归一化统计数据，也可以直接应用于循环神经网络。层归一化对于稳定循环网络中的隐藏状态动态非常有效。根据经验，我们表明与之前发布的技术相比，层归一化可以大大减少训练时间。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Empirically, we show that layer normalization can substantially reduce the training time compared with previously published techniques.
+> **English** — Empirically, we show that layer normalization can substantially reduce the training time compared with previously published techniques.
+>
+> **中文** — 根据经验，我们表明与之前发布的技术相比，层归一化可以大大减少训练时间。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

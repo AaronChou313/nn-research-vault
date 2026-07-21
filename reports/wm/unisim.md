@@ -1,6 +1,11 @@
 # UniSim: A Neural Closed-Loop Sensor Simulator
 
-> `unisim` · 2023 · `wm` · `major` · 本轮调研补充节点
+> `unisim` · 2023 · `wm` · `major`
+
+## 标题对照
+
+- **English** — UniSim: A Neural Closed-Loop Sensor Simulator
+- **中文** — UniSim：神经闭环传感器模拟器
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Previously recorded driving logs provide a rich resource to build these new scenarios from, but for closed loop evaluation, we need to modify the sensor data based on the new scene configuration and the SDV's decisions, as actors might be added or removed and the trajectories of existing actors and the SDV will differ from the original log.
+> **English** — Previously recorded driving logs provide a rich resource to build these new scenarios from, but for closed loop evaluation, we need to modify the sensor data based on the new scene configuration and the SDV's decisions, as actors might be added or removed and the trajectories of existing actors and the SDV will differ from the original log.
+>
+> **中文** — 以前记录的驾驶日志提供了丰富的资源来构建这些新场景，但对于闭环评估，我们需要根据新场景配置和 SDV 的决策修改传感器数据，因为可能会添加或删除参与者，并且现有参与者和 SDV 的轨迹将与原始日志不同。
 
-> In this paper, we present UniSim, a neural sensor simulator that takes a single recorded log captured by a sensor-equipped vehicle and converts it into a realistic closed-loop multi-sensor simulation.
+> **English** — In this paper, we present UniSim, a neural sensor simulator that takes a single recorded log captured by a sensor-equipped vehicle and converts it into a realistic closed-loop multi-sensor simulation.
+>
+> **中文** — 在本文中，我们介绍了 UniSim，这是一种神经传感器模拟器，它采用配备传感器的车辆捕获的单个记录日志，并将其转换为现实的闭环多传感器模拟。
 
 ### 论文摘要（英文原文）
 
 > Rigorously testing autonomy systems is essential for making safe self-driving vehicles (SDV) a reality. It requires one to generate safety critical scenarios beyond what can be collected safely in the world, as many scenarios happen rarely on public roads. To accurately evaluate performance, we need to test the SDV on these scenarios in closed-loop, where the SDV and other actors interact with each other at each timestep. Previously recorded driving logs provide a rich resource to build these new scenarios from, but for closed loop evaluation, we need to modify the sensor data based on the new scene configuration and the SDV's decisions, as actors might be added or removed and the trajectories of existing actors and the SDV will differ from the original log. In this paper, we present UniSim, a neural sensor simulator that takes a single recorded log captured by a sensor-equipped vehicle and converts it into a realistic closed-loop multi-sensor simulation. UniSim builds neural feature grids to reconstruct both the static background and dynamic actors in the scene, and composites them together to simulate LiDAR and camera data at new viewpoints, with actors added or removed and at new placements. To better handle extrapolated views, we incorporate learnable priors for dynamic objects, and leverage a convolutional network to complete unseen regions. Our experiments show UniSim can simulate realistic sensor data with small domain gap on downstream tasks. With UniSim, we demonstrate closed-loop evaluation of an autonomy system on safety-critical scenarios as if it were in the real world.
 
+### 论文摘要（中文翻译）
+
+> 严格测试自主系统对于使安全的自动驾驶车辆 (SDV) 成为现实至关重要。它需要生成超出世界上可以安全收集的安全关键场景，因为许多场景很少发生在公共道路上。为了准确评估性能，我们需要在闭环中测试这些场景中的 SDV，其中 SDV 和其他参与者在每个时间步相互交互。以前记录的驾驶日志提供了丰富的资源来构建这些新场景，但对于闭环评估，我们需要根据新场景配置和 SDV 的决策修改传感器数据，因为可能会添加或删除参与者，并且现有参与者和 SDV 的轨迹将与原始日志不同。在本文中，我们介绍了 UniSim，这是一种神经传感器模拟器，它采用配备传感器的车辆捕获的单个记录日志，并将其转换为现实的闭环多传感器模拟。 UniSim 构建神经特征网格来重建场景中的静态背景和动态角色，并将它们组合在一起，以在新视点（添加或删除角色以及在新位置）模拟 LiDAR 和相机数据。为了更好地处理外推视图，我们结合了动态对象的可学习先验，并利用卷积网络来完成看不见的区域。我们的实验表明 UniSim 可以在下游任务上模拟具有小域间隙的真实传感器数据。借助 UniSim，我们演示了在安全关键场景下对自主系统进行闭环评估，就像在现实世界中一样。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> With UniSim, we demonstrate closed-loop evaluation of an autonomy system on safety-critical scenarios as if it were in the real world.
+> **English** — With UniSim, we demonstrate closed-loop evaluation of an autonomy system on safety-critical scenarios as if it were in the real world.
+>
+> **中文** — 借助 UniSim，我们演示了在安全关键场景下对自主系统进行闭环评估，就像在现实世界中一样。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

@@ -1,6 +1,11 @@
 # When to Trust Your Model: Model-Based Policy Optimization
 
-> `mbpo` · 2019 · `wm` · `milestone` · 本轮调研补充节点
+> `mbpo` · 2019 · `wm` · `milestone`
+
+## 标题对照
+
+- **English** — When to Trust Your Model: Model-Based Policy Optimization
+- **中文** — 何时信任您的模型：基于模型的策略优化
 
 ## 一句话定位
 
@@ -18,23 +23,37 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In this paper, we study the role of model usage in policy optimization both theoretically and empirically.
+> **English** — In this paper, we study the role of model usage in policy optimization both theoretically and empirically.
+>
+> **中文** — 在本文中，我们从理论上和实证上研究了模型使用在政策优化中的作用。
 
-> We first formulate and analyze a model-based reinforcement learning algorithm with a guarantee of monotonic improvement at each step.
+> **English** — We first formulate and analyze a model-based reinforcement learning algorithm with a guarantee of monotonic improvement at each step.
+>
+> **中文** — 我们首先制定并分析基于模型的强化学习算法，并保证每一步的单调改进。
 
 ### 论文摘要（英文原文）
 
 > Designing effective model-based reinforcement learning algorithms is difficult because the ease of data generation must be weighed against the bias of model-generated data. In this paper, we study the role of model usage in policy optimization both theoretically and empirically. We first formulate and analyze a model-based reinforcement learning algorithm with a guarantee of monotonic improvement at each step. In practice, this analysis is overly pessimistic and suggests that real off-policy data is always preferable to model-generated on-policy data, but we show that an empirical estimate of model generalization can be incorporated into such analysis to justify model usage. Motivated by this analysis, we then demonstrate that a simple procedure of using short model-generated rollouts branched from real data has the benefits of more complicated model-based algorithms without the usual pitfalls. In particular, this approach surpasses the sample efficiency of prior model-based methods, matches the asymptotic performance of the best model-free algorithms, and scales to horizons that cause other model-based methods to fail entirely.
 
+### 论文摘要（中文翻译）
+
+> 设计有效的基于模型的强化学习算法很困难，因为必须权衡数据生成的难易程度和模型生成数据的偏差。在本文中，我们从理论上和实证上研究了模型使用在政策优化中的作用。我们首先制定并分析基于模型的强化学习算法，并保证每一步的单调改进。在实践中，这种分析过于悲观，并且表明真实的离策略数据总是优于模型生成的在策略数据，但我们表明可以将模型泛化的经验估计纳入此类分析中，以证明模型使用的合理性。受此分析的启发，我们随后证明，使用从真实数据分支的短模型生成的推出的简单过程具有更复杂的基于模型的算法的优点，而没有常见的陷阱。特别是，这种方法超越了先前基于模型的方法的样本效率，与最佳无模型算法的渐近性能相匹配，并且扩展到导致其他基于模型的方法完全失败的范围。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We first formulate and analyze a model-based reinforcement learning algorithm with a guarantee of monotonic improvement at each step.
+> **English** — We first formulate and analyze a model-based reinforcement learning algorithm with a guarantee of monotonic improvement at each step.
+>
+> **中文** — 我们首先制定并分析基于模型的强化学习算法，并保证每一步的单调改进。
 
-> In practice, this analysis is overly pessimistic and suggests that real off-policy data is always preferable to model-generated on-policy data, but we show that an empirical estimate of model generalization can be incorporated into such analysis to justify model usage.
+> **English** — In practice, this analysis is overly pessimistic and suggests that real off-policy data is always preferable to model-generated on-policy data, but we show that an empirical estimate of model generalization can be incorporated into such analysis to justify model usage.
+>
+> **中文** — 在实践中，这种分析过于悲观，并且表明真实的离策略数据总是优于模型生成的在策略数据，但我们表明可以将模型泛化的经验估计纳入此类分析中，以证明模型使用的合理性。
 
-> In particular, this approach surpasses the sample efficiency of prior model-based methods, matches the asymptotic performance of the best model-free algorithms, and scales to horizons that cause other model-based methods to fail entirely.
+> **English** — In particular, this approach surpasses the sample efficiency of prior model-based methods, matches the asymptotic performance of the best model-free algorithms, and scales to horizons that cause other model-based methods to fail entirely.
+>
+> **中文** — 特别是，这种方法超越了先前基于模型的方法的样本效率，与最佳无模型算法的渐近性能相匹配，并且扩展到导致其他基于模型的方法完全失败的范围。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

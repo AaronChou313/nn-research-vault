@@ -1,6 +1,11 @@
 # Language Models are Few-Shot Learners
 
-> `gpt3` · 2020 · `llm` · `milestone` · 原始脉络节点
+> `gpt3` · 2020 · `llm` · `milestone`
+
+## 标题对照
+
+- **English** — Language Models are Few-Shot Learners
+- **中文** — 语言模型是小样本学习者
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting.
+> **English** — Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting.
+>
+> **中文** — 具体来说，我们训练了 GPT-3，这是一种具有 1750 亿个参数的自回归语言模型，比任何以前的非稀疏语言模型多 10 倍，并在少数样本设置中测试其性能。
 
 ### 论文摘要（英文原文）
 
 > Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-tuning datasets of thousands or tens of thousands of examples. By contrast, humans can generally perform a new language task from only a few examples or from simple instructions - something which current NLP systems still largely struggle to do. Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches. Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting. For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model. GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks, as well as several tasks that require on-the-fly reasoning or domain adaptation, such as unscrambling words, using a novel word in a sentence, or performing 3-digit arithmetic. At the same time, we also identify some datasets where GPT-3's few-shot learning still struggles, as well as some datasets where GPT-3 faces methodological issues related to training on large web corpora. Finally, we find that GPT-3 can generate samples of news articles which human evaluators have difficulty distinguishing from articles written by humans. We discuss broader societal impacts of this finding and of GPT-3 in general.
 
+### 论文摘要（中文翻译）
+
+> 最近的工作已经证明，通过对大量文本进行预训练，然后对特定任务进行微调，在许多 NLP 任务和基准测试中取得了巨大的成果。虽然在架构中通常与任务无关，但该方法仍然需要针对特定​​任务的数千或数万个示例的数据集进行微调。相比之下，人类通常只需几个例子或简单的指令就可以执行新的语言任务，而当前的 NLP 系统在很大程度上仍然难以做到这一点。在这里，我们表明，扩展语言模型极大地提高了与任务无关的、少量的性能，有时甚至达到了与先前最先进的微调方法的竞争力。具体来说，我们训练了 GPT-3，这是一种具有 1750 亿个参数的自回归语言模型，比任何以前的非稀疏语言模型多 10 倍，并在少数样本设置中测试其性能。对于所有任务，应用 GPT-3 时无需任何梯度更新或微调，任务和少量演示纯粹通过与模型的文本交互来指定。 GPT-3 在许多 NLP 数据集上实现了强大的性能，包括翻译、问答和完形填空任务，以及一些需要即时推理或领域适应的任务，例如解读单词、在句子中使用新词或执行 3 位算术。同时，我们还确定了一些 GPT-3 的少样本学习仍然存在问题的数据集，以及一些 GPT-3 面临与大型网络语料库训练相关的方法问题的数据集。最后，我们发现 GPT-3 可以生成人类评估者难以区分的新闻文章样本和人类撰写的文章。我们总体上讨论了这一发现和 GPT-3 的更广泛的社会影响。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches.
+> **English** — Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches.
+>
+> **中文** — 在这里，我们表明，扩展语言模型极大地提高了与任务无关的、少量的性能，有时甚至达到了与先前最先进的微调方法的竞争力。
 
-> GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks, as well as several tasks that require on-the-fly reasoning or domain adaptation, such as unscrambling words, using a novel word in a sentence, or performing 3-digit arithmetic.
+> **English** — GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks, as well as several tasks that require on-the-fly reasoning or domain adaptation, such as unscrambling words, using a novel word in a sentence, or performing 3-digit arithmetic.
+>
+> **中文** — GPT-3 在许多 NLP 数据集上实现了强大的性能，包括翻译、问答和完形填空任务，以及一些需要即时推理或领域适应的任务，例如解读单词、在句子中使用新词或执行 3 位算术。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

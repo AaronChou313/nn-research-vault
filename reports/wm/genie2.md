@@ -1,6 +1,11 @@
 # Genie 2: A Large-scale Foundation World Model
 
-> `genie2` · 2024 · `wm` · `system` · 原始脉络节点
+> `genie2` · 2024 · `wm` · `system`
+
+## 标题对照
+
+- **English** — Genie 2: A Large-scale Foundation World Model
+- **中文** — Genie 2：大型基础世界模型
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

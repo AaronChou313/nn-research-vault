@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "data" / "works.json"
 REQUIRED = {
     "id", "name", "title", "year", "date_label", "branch", "type",
-    "source", "paper_url", "paper_status", "summary_zh", "parent_ids",
+    "paper_url", "paper_status", "summary_zh", "parent_ids",
     "child_ids", "report",
 }
 BRANCHES = {"nn", "llm", "vlm", "vln", "vla", "wm"}
@@ -52,8 +52,6 @@ def main() -> int:
             errors.append(f"{work_id}: invalid type")
         if work.get("paper_status") not in STATUSES:
             errors.append(f"{work_id}: invalid paper_status")
-        if work.get("source") not in {"seed", "supplemented"}:
-            errors.append(f"{work_id}: invalid source")
         if not str(work.get("paper_url", "")).startswith(("https://", "http://")):
             errors.append(f"{work_id}: invalid paper URL")
         if work.get("code_url") and not work["code_url"].startswith("https://github.com/"):
@@ -82,7 +80,7 @@ def main() -> int:
         if str(report.resolve()) not in report_paths:
             warnings.append(f"orphan report: {report.relative_to(ROOT)}")
 
-    print(f"works={len(works)} seed={sum(w['source']=='seed' for w in works)} supplemented={sum(w['source']=='supplemented' for w in works)}")
+    print(f"works={len(works)} bilingual_catalog=true")
     print(f"errors={len(errors)} warnings={len(warnings)}")
     for item in errors:
         print(f"ERROR {item}")

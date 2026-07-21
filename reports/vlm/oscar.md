@@ -1,6 +1,11 @@
 # Oscar: Object-Semantics Aligned Pre-training for Vision-Language Tasks
 
-> `oscar` · 2020 · `vlm` · `improvement` · 本轮调研补充节点
+> `oscar` · 2020 · `vlm` · `improvement`
+
+## 标题对照
+
+- **English** — Oscar: Object-Semantics Aligned Pre-training for Vision-Language Tasks
+- **中文** — Oscar：针对视觉语言任务的对象语义对齐预训练
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> While existing methods simply concatenate image region features and text features as input to the model to be pre-trained and use self-attention to learn image-text semantic alignments in a brute force manner, in this paper, we propose a new learning method Oscar (Object-Semantics Aligned Pre-training), which uses object tags detected in images as anchor points to significantly ease the learning of alignments.
+> **English** — While existing methods simply concatenate image region features and text features as input to the model to be pre-trained and use self-attention to learn image-text semantic alignments in a brute force manner, in this paper, we propose a new learning method Oscar (Object-Semantics Aligned Pre-training), which uses object tags detected in images as anchor points to significantly ease the learning of alignments.
+>
+> **中文** — 虽然现有方法简单地将图像区域特征和文本特征连接作为模型的输入进行预训练，并使用自注意力以强力方式学习图像文本语义对齐，但在本文中，我们提出了一种新的学习方法 Oscar（对象语义对齐预训练），它使用图像中检测到的对象标签作为锚点来显着简化对齐的学习。
 
-> Our method is motivated by the observation that the salient objects in an image can be accurately detected, and are often mentioned in the paired text.
+> **English** — Our method is motivated by the observation that the salient objects in an image can be accurately detected, and are often mentioned in the paired text.
+>
+> **中文** — 我们的方法的动机是观察到图像中的显着对象可以被准确地检测到，并且经常在配对文本中提到。
 
 ### 论文摘要（英文原文）
 
 > Large-scale pre-training methods of learning cross-modal representations on image-text pairs are becoming popular for vision-language tasks. While existing methods simply concatenate image region features and text features as input to the model to be pre-trained and use self-attention to learn image-text semantic alignments in a brute force manner, in this paper, we propose a new learning method Oscar (Object-Semantics Aligned Pre-training), which uses object tags detected in images as anchor points to significantly ease the learning of alignments. Our method is motivated by the observation that the salient objects in an image can be accurately detected, and are often mentioned in the paired text. We pre-train an Oscar model on the public corpus of 6.5 million text-image pairs, and fine-tune it on downstream tasks, creating new state-of-the-arts on six well-established vision-language understanding and generation tasks.
 
+### 论文摘要（中文翻译）
+
+> 学习图像-文本对的跨模态表示的大规模预训练方法在视觉-语言任务中变得越来越流行。虽然现有方法简单地将图像区域特征和文本特征连接作为模型的输入进行预训练，并使用自注意力以强力方式学习图像文本语义对齐，但在本文中，我们提出了一种新的学习方法 Oscar（对象语义对齐预训练），它使用图像中检测到的对象标签作为锚点来显着简化对齐的学习。我们的方法的动机是观察到图像中的显着对象可以被准确地检测到，并且经常在配对文本中提到。我们在 650 万个文本图像对的公共语料库上预训练了 Oscar 模型，并在下游任务上对其进行了微调，从而在六种成熟的视觉语言理解和生成任务上创造了新的最先进技术。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Our method is motivated by the observation that the salient objects in an image can be accurately detected, and are often mentioned in the paired text.
+> **English** — Our method is motivated by the observation that the salient objects in an image can be accurately detected, and are often mentioned in the paired text.
+>
+> **中文** — 我们的方法的动机是观察到图像中的显着对象可以被准确地检测到，并且经常在配对文本中提到。
 
-> We pre-train an Oscar model on the public corpus of 6.5 million text-image pairs, and fine-tune it on downstream tasks, creating new state-of-the-arts on six well-established vision-language understanding and generation tasks.
+> **English** — We pre-train an Oscar model on the public corpus of 6.5 million text-image pairs, and fine-tune it on downstream tasks, creating new state-of-the-arts on six well-established vision-language understanding and generation tasks.
+>
+> **中文** — 我们在 650 万个文本图像对的公共语料库上预训练了 Oscar 模型，并在下游任务上对其进行了微调，从而在六种成熟的视觉语言理解和生成任务上创造了新的最先进技术。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

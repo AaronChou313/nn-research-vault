@@ -1,6 +1,11 @@
 # Deep Reinforcement Learning in a Handful of Trials using Probabilistic Dynamics Models
 
-> `pets` · 2018 · `wm` · `major` · 本轮调研补充节点
+> `pets` · 2018 · `wm` · `major`
+
+## 标题对照
+
+- **English** — Deep Reinforcement Learning in a Handful of Trials using Probabilistic Dynamics Models
+- **中文** — 使用概率动力学模型进行的几次试验中的深度强化学习
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We propose a new algorithm called probabilistic ensembles with trajectory sampling (PETS) that combines uncertainty-aware deep network dynamics models with sampling-based uncertainty propagation.
+> **English** — We propose a new algorithm called probabilistic ensembles with trajectory sampling (PETS) that combines uncertainty-aware deep network dynamics models with sampling-based uncertainty propagation.
+>
+> **中文** — 我们提出了一种称为轨迹采样概率集成（PETS）的新算法，它将不确定性感知的深度网络动力学模型与基于采样的不确定性传播相结合。
 
 ### 论文摘要（英文原文）
 
 > Model-based reinforcement learning (RL) algorithms can attain excellent sample efficiency, but often lag behind the best model-free algorithms in terms of asymptotic performance. This is especially true with high-capacity parametric function approximators, such as deep networks. In this paper, we study how to bridge this gap, by employing uncertainty-aware dynamics models. We propose a new algorithm called probabilistic ensembles with trajectory sampling (PETS) that combines uncertainty-aware deep network dynamics models with sampling-based uncertainty propagation. Our comparison to state-of-the-art model-based and model-free deep RL algorithms shows that our approach matches the asymptotic performance of model-free algorithms on several challenging benchmark tasks, while requiring significantly fewer samples (e.g., 8 and 125 times fewer samples than Soft Actor Critic and Proximal Policy Optimization respectively on the half-cheetah task).
 
+### 论文摘要（中文翻译）
+
+> 基于模型的强化学习（RL）算法可以获得出色的样本效率，但在渐近性能方面往往落后于最好的无模型算法。对于高容量参数函数逼近器（例如深度网络）尤其如此。在本文中，我们研究如何通过采用不确定性感知动力学模型来弥补这一差距。我们提出了一种称为轨迹采样概率集成（PETS）的新算法，它将不确定性感知的深度网络动力学模型与基于采样的不确定性传播相结合。我们与最先进的基于模型和无模型深度强化学习算法的比较表明，我们的方法在几个具有挑战性的基准任务上与无模型算法的渐近性能相匹配，同时需要的样本明显更少（例如，在半猎豹任务上，样本分别比 Soft Actor Critic 和 Proximal Policy Optimization 少 8 倍和 125 倍）。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We propose a new algorithm called probabilistic ensembles with trajectory sampling (PETS) that combines uncertainty-aware deep network dynamics models with sampling-based uncertainty propagation.
+> **English** — We propose a new algorithm called probabilistic ensembles with trajectory sampling (PETS) that combines uncertainty-aware deep network dynamics models with sampling-based uncertainty propagation.
+>
+> **中文** — 我们提出了一种称为轨迹采样概率集成（PETS）的新算法，它将不确定性感知的深度网络动力学模型与基于采样的不确定性传播相结合。
 
-> Our comparison to state-of-the-art model-based and model-free deep RL algorithms shows that our approach matches the asymptotic performance of model-free algorithms on several challenging benchmark tasks, while requiring significantly fewer samples (e.g., 8 and 125 times fewer samples than Soft Actor Critic and Proximal Policy Optimization respectively on the half-cheetah task).
+> **English** — Our comparison to state-of-the-art model-based and model-free deep RL algorithms shows that our approach matches the asymptotic performance of model-free algorithms on several challenging benchmark tasks, while requiring significantly fewer samples (e.g., 8 and 125 times fewer samples than Soft Actor Critic and Proximal Policy Optimization respectively on the half-cheetah task).
+>
+> **中文** — 我们与最先进的基于模型和无模型深度强化学习算法的比较表明，我们的方法在几个具有挑战性的基准任务上与无模型算法的渐近性能相匹配，同时需要的样本明显更少（例如，在半猎豹任务上，样本分别比 Soft Actor Critic 和 Proximal Policy Optimization 少 8 倍和 125 倍）。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

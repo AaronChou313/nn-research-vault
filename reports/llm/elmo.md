@@ -1,6 +1,11 @@
 # Deep Contextualized Word Representations
 
-> `elmo` · 2018 · `llm` · `major` · 本轮调研补充节点
+> `elmo` · 2018 · `llm` · `major`
+
+## 标题对照
+
+- **English** — Deep Contextualized Word Representations
+- **中文** — 深度语境化的词表示
 
 ## 一句话定位
 
@@ -18,17 +23,25 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce a new type of deep contextualized word representation that models both (1) complex characteristics of word use (e.g., syntax and semantics), and (2) how these uses vary across linguistic contexts (i.e., to model polysemy).
+> **English** — We introduce a new type of deep contextualized word representation that models both (1) complex characteristics of word use (e.g., syntax and semantics), and (2) how these uses vary across linguistic contexts (i.e., to model polysemy).
+>
+> **中文** — 我们引入了一种新型的深度语境化单词表示，它可以模拟（1）单词使用的复杂特征（例如语法和语义），以及（2）这些使用在语言环境中如何变化（即，对一词多义进行建模）。
 
 ### 论文摘要（英文原文）
 
 > We introduce a new type of deep contextualized word representation that models both (1) complex characteristics of word use (e.g., syntax and semantics), and (2) how these uses vary across linguistic contexts (i.e., to model polysemy). Our word vectors are learned functions of the internal states of a deep bidirectional language model (biLM), which is pre-trained on a large text corpus. We show that these representations can be easily added to existing models and significantly improve the state of the art across six challenging NLP problems, including question answering, textual entailment and sentiment analysis. We also present an analysis showing that exposing the deep internals of the pre-trained network is crucial, allowing downstream models to mix different types of semi-supervision signals.
 
+### 论文摘要（中文翻译）
+
+> 我们引入了一种新型的深度语境化单词表示，它可以模拟（1）单词使用的复杂特征（例如语法和语义），以及（2）这些使用在语言环境中如何变化（即，对一词多义进行建模）。我们的词向量是深度双向语言模型（biLM）内部状态的学习函数，该模型是在大型文本语料库上进行预训练的。我们表明，这些表示可以轻松添加到现有模型中，并显着提高六个具有挑战性的 NLP 问题的最新技术，包括问答、文本蕴涵和情感分析。我们还提出了一项分析，表明暴露预训练网络的深层内部结构至关重要，允许下游模型混合不同类型的半监督信号。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We show that these representations can be easily added to existing models and significantly improve the state of the art across six challenging NLP problems, including question answering, textual entailment and sentiment analysis.
+> **English** — We show that these representations can be easily added to existing models and significantly improve the state of the art across six challenging NLP problems, including question answering, textual entailment and sentiment analysis.
+>
+> **中文** — 我们表明，这些表示可以轻松添加到现有模型中，并显着提高六个具有挑战性的 NLP 问题的最新技术，包括问答、文本蕴涵和情感分析。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

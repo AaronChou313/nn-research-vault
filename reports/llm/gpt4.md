@@ -1,6 +1,11 @@
 # GPT-4 Technical Report
 
-> `gpt4` · 2023 · `llm` · `major` · 原始脉络节点
+> `gpt4` · 2023 · `llm` · `major`
+
+## 标题对照
+
+- **English** — GPT-4 Technical Report
+- **中文** — GPT-4 技术报告
 
 ## 一句话定位
 
@@ -18,17 +23,25 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> This allowed us to accurately predict some aspects of GPT-4's performance based on models trained with no more than 1/1,000th the compute of GPT-4.
+> **English** — This allowed us to accurately predict some aspects of GPT-4's performance based on models trained with no more than 1/1,000th the compute of GPT-4.
+>
+> **中文** — 这使我们能够基于使用不超过 GPT-4 1/1,000 计算量训练的模型来准确预测 GPT-4 性能的某些方面。
 
 ### 论文摘要（英文原文）
 
 > We report the development of GPT-4, a large-scale, multimodal model which can accept image and text inputs and produce text outputs. While less capable than humans in many real-world scenarios, GPT-4 exhibits human-level performance on various professional and academic benchmarks, including passing a simulated bar exam with a score around the top 10% of test takers. GPT-4 is a Transformer-based model pre-trained to predict the next token in a document. The post-training alignment process results in improved performance on measures of factuality and adherence to desired behavior. A core component of this project was developing infrastructure and optimization methods that behave predictably across a wide range of scales. This allowed us to accurately predict some aspects of GPT-4's performance based on models trained with no more than 1/1,000th the compute of GPT-4.
 
+### 论文摘要（中文翻译）
+
+> 我们报告了 GPT-4 的开发，这是一种大规模、多模式模型，可以接受图像和文本输入并生成文本输出。虽然在许多现实场景中，GPT-4 的能力不如人类，但它在各种专业和学术基准上展现了人类水平的表现，包括通过模拟律师考试，分数在考生中排名前 10%。 GPT-4 是一个基于 Transformer 的模型，经过预先训练，用于预测文档中的下一个标记。培训后的调整过程可以提高事实性衡量标准和对期望行为的遵守程度。该项目的核心组成部分是开发基础设施和优化方法，使其在广泛的尺度上表现可预测。这使我们能够基于使用不超过 GPT-4 1/1,000 计算量训练的模型来准确预测 GPT-4 性能的某些方面。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> The post-training alignment process results in improved performance on measures of factuality and adherence to desired behavior.
+> **English** — The post-training alignment process results in improved performance on measures of factuality and adherence to desired behavior.
+>
+> **中文** — 培训后的调整过程可以提高事实性衡量标准和对期望行为的遵守程度。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

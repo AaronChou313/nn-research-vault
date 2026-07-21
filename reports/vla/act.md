@@ -1,6 +1,11 @@
 # Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware
 
-> `act` · 2023 · `vla` · `major` · 本轮调研补充节点
+> `act` · 2023 · `vla` · `major`
+
+## 标题对照
+
+- **English** — Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware
+- **中文** — 使用低成本硬件学习细粒度双手操作
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We present a low-cost system that performs end-to-end imitation learning directly from real demonstrations, collected with a custom teleoperation interface.
+> **English** — We present a low-cost system that performs end-to-end imitation learning directly from real demonstrations, collected with a custom teleoperation interface.
+>
+> **中文** — 我们提出了一种低成本系统，可以直接从通过自定义远程操作界面收集的真实演示中执行端到端模仿学习。
 
 ### 论文摘要（英文原文）
 
 > Fine manipulation tasks, such as threading cable ties or slotting a battery, are notoriously difficult for robots because they require precision, careful coordination of contact forces, and closed-loop visual feedback. Performing these tasks typically requires high-end robots, accurate sensors, or careful calibration, which can be expensive and difficult to set up. Can learning enable low-cost and imprecise hardware to perform these fine manipulation tasks? We present a low-cost system that performs end-to-end imitation learning directly from real demonstrations, collected with a custom teleoperation interface. Imitation learning, however, presents its own challenges, particularly in high-precision domains: errors in the policy can compound over time, and human demonstrations can be non-stationary. To address these challenges, we develop a simple yet novel algorithm, Action Chunking with Transformers (ACT), which learns a generative model over action sequences. ACT allows the robot to learn 6 difficult tasks in the real world, such as opening a translucent condiment cup and slotting a battery with 80-90% success, with only 10 minutes worth of demonstrations. Project website: https://tonyzhaozh.github.io/aloha/
 
+### 论文摘要（中文翻译）
+
+> 对于机器人来说，诸如穿扎带或插入电池等精细操作任务是众所周知的困难，因为它们需要精确度、接触力的仔细协调以及闭环视觉反馈。执行这些任务通常需要高端机器人、精确的传感器或仔细的校准，这些可能既昂贵又难以设置。学习能否使低成本且不精确的硬件来执行这些精细的操作任务？我们提出了一种低成本系统，可以直接从通过自定义远程操作界面收集的真实演示中执行端到端模仿学习。然而，模仿学习也面临着自身的挑战，特别是在高精度领域：政策中的错误可能会随着时间的推移而加剧，而且人类的示范可能是不稳定的。为了应对这些挑战，我们开发了一种简单而新颖的算法，即 Action Chunking with Transformers (ACT)，它学习动作序列的生成模型。 ACT 使机器人能够在现实世界中学习 6 项困难任务，例如打开半透明调味品杯和插入电池，成功率高达 80-90%，仅需要 10 分钟的演示。项目网站：https://tonyzhaozh.github.io/aloha/
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> ACT allows the robot to learn 6 difficult tasks in the real world, such as opening a translucent condiment cup and slotting a battery with 80-90% success, with only 10 minutes worth of demonstrations.
+> **English** — ACT allows the robot to learn 6 difficult tasks in the real world, such as opening a translucent condiment cup and slotting a battery with 80-90% success, with only 10 minutes worth of demonstrations.
+>
+> **中文** — ACT 使机器人能够在现实世界中学习 6 项困难任务，例如打开半透明调味品杯和插入电池，成功率高达 80-90%，仅需要 10 分钟的演示。
 
-> Project website: https://tonyzhaozh.github.io/aloha/
+> **English** — Project website: https://tonyzhaozh.github.io/aloha/
+>
+> **中文** — 项目网站：https://tonyzhaozh.github.io/aloha/
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

@@ -1,6 +1,11 @@
 # Speaker-Follower Models for Vision-and-Language Navigation
 
-> `speaker` · 2018 · `vln` · `improvement` · 原始脉络节点
+> `speaker` · 2018 · `vln` · `improvement`
+
+## 标题对照
+
+- **English** — Speaker-Follower Models for Vision-and-Language Navigation
+- **中文** — 用于视觉和语言导航的说话者跟随者模型
 
 ## 一句话定位
 
@@ -18,17 +23,25 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Natural language instructions typically identify only a few high-level decisions and landmarks rather than complete low-level motor behaviors; much of the missing information must be inferred based on perceptual context.
+> **English** — Natural language instructions typically identify only a few high-level decisions and landmarks rather than complete low-level motor behaviors; much of the missing information must be inferred based on perceptual context.
+>
+> **中文** — 自然语言指令通常仅识别一些高级决策和标志，而不是完整的低级运动行为；许多缺失的信息必须根据感知上下文来推断。
 
 ### 论文摘要（英文原文）
 
 > Navigation guided by natural language instructions presents a challenging reasoning problem for instruction followers. Natural language instructions typically identify only a few high-level decisions and landmarks rather than complete low-level motor behaviors; much of the missing information must be inferred based on perceptual context. In machine learning settings, this is doubly challenging: it is difficult to collect enough annotated data to enable learning of this reasoning process from scratch, and also difficult to implement the reasoning process using generic sequence models. Here we describe an approach to vision-and-language navigation that addresses both these issues with an embedded speaker model. We use this speaker model to (1) synthesize new instructions for data augmentation and to (2) implement pragmatic reasoning, which evaluates how well candidate action sequences explain an instruction. Both steps are supported by a panoramic action space that reflects the granularity of human-generated instructions. Experiments show that all three components of this approach---speaker-driven data augmentation, pragmatic reasoning and panoramic action space---dramatically improve the performance of a baseline instruction follower, more than doubling the success rate over the best existing approach on a standard benchmark.
 
+### 论文摘要（中文翻译）
+
+> 由自然语言指令引导的导航给指令遵循者带来了具有挑战性的推理问题。自然语言指令通常仅识别一些高级决策和标志，而不是完整的低级运动行为；许多缺失的信息必须根据感知上下文来推断。在机器学习环境中，这是双重挑战：很难收集足够的注释数据来从头开始学习这个推理过程，也很难使用通用序列模型来实现推理过程。在这里，我们描述了一种视觉和语言导航的方法，该方法通过嵌入式扬声器模型解决了这两个问题。 We use this speaker model to (1) synthesize new instructions for data augmentation and to (2) implement pragmatic reasoning, which evaluates how well candidate action sequences explain an instruction.这两个步骤都由全景动作空间支持，该空间反映了人类生成指令的粒度。实验表明，该方法的所有三个组成部分——说话者驱动的数据增强、实用推理和全景动作空间——都极大地提高了基线指令跟随器的性能，在标准基准上比现有最佳方法的成功率提高了一倍多。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Experiments show that all three components of this approach---speaker-driven data augmentation, pragmatic reasoning and panoramic action space---dramatically improve the performance of a baseline instruction follower, more than doubling the success rate over the best existing approach on a standard benchmark.
+> **English** — Experiments show that all three components of this approach---speaker-driven data augmentation, pragmatic reasoning and panoramic action space---dramatically improve the performance of a baseline instruction follower, more than doubling the success rate over the best existing approach on a standard benchmark.
+>
+> **中文** — 实验表明，该方法的所有三个组成部分——说话者驱动的数据增强、实用推理和全景动作空间——都极大地提高了基线指令跟随器的性能，在标准基准上比现有最佳方法的成功率提高了一倍多。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

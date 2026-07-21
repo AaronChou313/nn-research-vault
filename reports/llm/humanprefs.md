@@ -1,6 +1,11 @@
 # Deep Reinforcement Learning from Human Preferences
 
-> `humanprefs` · 2017 · `llm` · `milestone` · 本轮调研补充节点
+> `humanprefs` · 2017 · `llm` · `milestone`
+
+## 标题对照
+
+- **English** — Deep Reinforcement Learning from Human Preferences
+- **中文** — 根据人类偏好进行深度强化学习
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In this work, we explore goals defined in terms of (non-expert) human preferences between pairs of trajectory segments.
+> **English** — In this work, we explore goals defined in terms of (non-expert) human preferences between pairs of trajectory segments.
+>
+> **中文** — 在这项工作中，我们探索根据（非专家）人类偏好在轨迹段对之间定义的目标。
 
-> We show that this approach can effectively solve complex RL tasks without access to the reward function, including Atari games and simulated robot locomotion, while providing feedback on less than one percent of our agent's interactions with the environment.
+> **English** — We show that this approach can effectively solve complex RL tasks without access to the reward function, including Atari games and simulated robot locomotion, while providing feedback on less than one percent of our agent's interactions with the environment.
+>
+> **中文** — 我们证明，这种方法可以有效地解决复杂的 RL 任务，而无需访问奖励函数，包括 Atari 游戏和模拟机器人运动，同时为我们的代理与环境交互的不到百分之一的部分提供反馈。
 
 ### 论文摘要（英文原文）
 
 > For sophisticated reinforcement learning (RL) systems to interact usefully with real-world environments, we need to communicate complex goals to these systems. In this work, we explore goals defined in terms of (non-expert) human preferences between pairs of trajectory segments. We show that this approach can effectively solve complex RL tasks without access to the reward function, including Atari games and simulated robot locomotion, while providing feedback on less than one percent of our agent's interactions with the environment. This reduces the cost of human oversight far enough that it can be practically applied to state-of-the-art RL systems. To demonstrate the flexibility of our approach, we show that we can successfully train complex novel behaviors with about an hour of human time. These behaviors and environments are considerably more complex than any that have been previously learned from human feedback.
 
+### 论文摘要（中文翻译）
+
+> 为了使复杂的强化学习 (RL) 系统能够与现实世界环境进行有效交互，我们需要向这些系统传达复杂的目标。在这项工作中，我们探索根据（非专家）人类偏好在轨迹段对之间定义的目标。我们证明，这种方法可以有效地解决复杂的 RL 任务，而无需访问奖励函数，包括 Atari 游戏和模拟机器人运动，同时为我们的代理与环境交互的不到百分之一的部分提供反馈。这大大降低了人类监督的成本，以至于可以实际应用于最先进的强化学习系统。为了证明我们方法的灵活性，我们证明我们可以用大约一个小时的人类时间成功训练复杂的新颖行为。这些行为和环境比以前从人类反馈中了解到的任何行为和环境都要复杂得多。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We show that this approach can effectively solve complex RL tasks without access to the reward function, including Atari games and simulated robot locomotion, while providing feedback on less than one percent of our agent's interactions with the environment.
+> **English** — We show that this approach can effectively solve complex RL tasks without access to the reward function, including Atari games and simulated robot locomotion, while providing feedback on less than one percent of our agent's interactions with the environment.
+>
+> **中文** — 我们证明，这种方法可以有效地解决复杂的 RL 任务，而无需访问奖励函数，包括 Atari 游戏和模拟机器人运动，同时为我们的代理与环境交互的不到百分之一的部分提供反馈。
 
-> To demonstrate the flexibility of our approach, we show that we can successfully train complex novel behaviors with about an hour of human time.
+> **English** — To demonstrate the flexibility of our approach, we show that we can successfully train complex novel behaviors with about an hour of human time.
+>
+> **中文** — 为了证明我们方法的灵活性，我们证明我们可以用大约一个小时的人类时间成功训练复杂的新颖行为。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

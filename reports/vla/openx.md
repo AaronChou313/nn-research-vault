@@ -1,6 +1,11 @@
 # Open X-Embodiment: Robotic Learning Datasets and RT-X Models
 
-> `openx` · 2023.10 · `vla` · `benchmark` · 原始脉络节点
+> `openx` · 2023.10 · `vla` · `benchmark`
+
+## 标题对照
+
+- **English** — Open X-Embodiment: Robotic Learning Datasets and RT-X Models
+- **中文** — Open X-Embodiment：机器人学习数据集和 RT-X 模型
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In domains from NLP to Computer Vision, this has led to a consolidation of pretrained models, with general pretrained backbones serving as a starting point for many applications.
+> **English** — In domains from NLP to Computer Vision, this has led to a consolidation of pretrained models, with general pretrained backbones serving as a starting point for many applications.
+>
+> **中文** — 在从 NLP 到计算机视觉的领域，这导致了预训练模型的整合，通用预训练主干网成为许多应用程序的起点。
 
-> Can such a consolidation happen in robotics?
+> **English** — Can such a consolidation happen in robotics?
+>
+> **中文** — 机器人技术领域能否实现这样的整合？
 
 ### 论文摘要（英文原文）
 
 > Large, high-capacity models trained on diverse datasets have shown remarkable successes on efficiently tackling downstream applications. In domains from NLP to Computer Vision, this has led to a consolidation of pretrained models, with general pretrained backbones serving as a starting point for many applications. Can such a consolidation happen in robotics? Conventionally, robotic learning methods train a separate model for every application, every robot, and even every environment. Can we instead train generalist X-robot policy that can be adapted efficiently to new robots, tasks, and environments? In this paper, we provide datasets in standardized data formats and models to make it possible to explore this possibility in the context of robotic manipulation, alongside experimental results that provide an example of effective X-robot policies. We assemble a dataset from 22 different robots collected through a collaboration between 21 institutions, demonstrating 527 skills (160266 tasks). We show that a high-capacity model trained on this data, which we call RT-X, exhibits positive transfer and improves the capabilities of multiple robots by leveraging experience from other platforms. More details can be found on the project website https://robotics-transformer-x.github.io.
 
+### 论文摘要（中文翻译）
+
+> 在不同数据集上训练的大型高容量模型在有效处理下游应用程序方面取得了显着的成功。在从 NLP 到计算机视觉的领域，这导致了预训练模型的整合，通用预训练主干网成为许多应用程序的起点。机器人技术领域能否实现这样的整合？传统上，机器人学习方法为每个应用程序、每个机器人甚至每个环境训练一个单独的模型。我们是否可以训练能够有效适应新机器人、任务和环境的通用 X 机器人策略？在本文中，我们提供了标准化数据格式和模型的数据集，以便在机器人操作的背景下探索这种可能性，同时实验结果提供了有效的 X 机器人策略的示例。我们通过 21 个机构之间的合作收集了 22 个不同机器人的数据集，展示了 527 项技能（160266 项任务）。我们证明，基于这些数据训练的高容量模型（我们称之为 RT-X）表现出正迁移，并通过利用其他平台的经验来提高多个机器人的能力。更多详细信息可以在项目网站 https://robotics-transformer-x.github.io 上找到。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We show that a high-capacity model trained on this data, which we call RT-X, exhibits positive transfer and improves the capabilities of multiple robots by leveraging experience from other platforms.
+> **English** — We show that a high-capacity model trained on this data, which we call RT-X, exhibits positive transfer and improves the capabilities of multiple robots by leveraging experience from other platforms.
+>
+> **中文** — 我们证明，基于这些数据训练的高容量模型（我们称之为 RT-X）表现出正迁移，并通过利用其他平台的经验来提高多个机器人的能力。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

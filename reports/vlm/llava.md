@@ -1,6 +1,11 @@
 # Visual Instruction Tuning
 
-> `llava` · 2023 · `vlm` · `milestone` · 原始脉络节点
+> `llava` · 2023 · `vlm` · `milestone`
+
+## 标题对照
+
+- **English** — Visual Instruction Tuning
+- **中文** — 视觉指令调整
 
 ## 一句话定位
 
@@ -18,23 +23,37 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In this paper, we present the first attempt to use language-only GPT-4 to generate multimodal language-image instruction-following data.
+> **English** — In this paper, we present the first attempt to use language-only GPT-4 to generate multimodal language-image instruction-following data.
+>
+> **中文** — 在本文中，我们首次尝试使用纯语言 GPT-4 生成多模态语言图像指令跟踪数据。
 
-> By instruction tuning on such generated data, we introduce LLaVA: Large Language and Vision Assistant, an end-to-end trained large multimodal model that connects a vision encoder and LLM for general-purpose visual and language understanding.Our early experiments show that LLaVA demonstrates impressive multimodel chat abilities, sometimes exhibiting the behaviors of multimodal GPT-4 on unseen images/instructions, and yields a 85.1% relative score compared with GPT-4 on a synthetic multimodal instruction-following dataset.
+> **English** — By instruction tuning on such generated data, we introduce LLaVA: Large Language and Vision Assistant, an end-to-end trained large multimodal model that connects a vision encoder and LLM for general-purpose visual and language understanding.Our early experiments show that LLaVA demonstrates impressive multimodel chat abilities, sometimes exhibiting the behaviors of multimodal GPT-4 on unseen images/instructions, and yields a 85.1% relative score compared with GPT-4 on a synthetic multimodal instruction-following dataset.
+>
+> **中文** — 通过对此类生成数据进行指令调整，我们引入了 LLaVA：大型语言和视觉助手，这是一种端到端训练的大型多模态模型，可连接视觉编码器和 LLM 以实现通用视觉和语言理解。我们的早期实验表明，LLaVA 表现出令人印象深刻的多模型聊天能力，有时在未见过的图像/指令上表现出多模态 GPT-4 的行为，并且与合成多模态指令跟踪数据集上的 GPT-4 相比，相对得分为 85.1%。
 
-> We make GPT-4 generated visual instruction tuning data, our model and code base publicly available.
+> **English** — We make GPT-4 generated visual instruction tuning data, our model and code base publicly available.
+>
+> **中文** — 我们公开 GPT-4 生成的视觉指令调整数据、我们的模型和代码库。
 
 ### 论文摘要（英文原文）
 
 > Instruction tuning large language models (LLMs) using machine-generated instruction-following data has improved zero-shot capabilities on new tasks, but the idea is less explored in the multimodal field. In this paper, we present the first attempt to use language-only GPT-4 to generate multimodal language-image instruction-following data. By instruction tuning on such generated data, we introduce LLaVA: Large Language and Vision Assistant, an end-to-end trained large multimodal model that connects a vision encoder and LLM for general-purpose visual and language understanding.Our early experiments show that LLaVA demonstrates impressive multimodel chat abilities, sometimes exhibiting the behaviors of multimodal GPT-4 on unseen images/instructions, and yields a 85.1% relative score compared with GPT-4 on a synthetic multimodal instruction-following dataset. When fine-tuned on Science QA, the synergy of LLaVA and GPT-4 achieves a new state-of-the-art accuracy of 92.53%. We make GPT-4 generated visual instruction tuning data, our model and code base publicly available.
 
+### 论文摘要（中文翻译）
+
+> 使用机器生成的指令跟踪数据进行指令调优大型语言模型（LLM）提高了新任务的零样本能力，但这一想法在多模态领域的探索较少。在本文中，我们首次尝试使用纯语言 GPT-4 生成多模态语言图像指令跟踪数据。通过对此类生成数据进行指令调整，我们引入了 LLaVA：大型语言和视觉助手，这是一种端到端训练的大型多模态模型，可连接视觉编码器和 LLM 以实现通用视觉和语言理解。我们的早期实验表明，LLaVA 表现出令人印象深刻的多模型聊天能力，有时在未见过的图像/指令上表现出多模态 GPT-4 的行为，并且与合成多模态指令跟踪数据集上的 GPT-4 相比，相对得分为 85.1%。在 Science QA 上进行微调后，LLaVA 和 GPT-4 的协同作用达到了 92.53% 的最新准确率。我们公开 GPT-4 生成的视觉指令调整数据、我们的模型和代码库。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Instruction tuning large language models (LLMs) using machine-generated instruction-following data has improved zero-shot capabilities on new tasks, but the idea is less explored in the multimodal field.
+> **English** — Instruction tuning large language models (LLMs) using machine-generated instruction-following data has improved zero-shot capabilities on new tasks, but the idea is less explored in the multimodal field.
+>
+> **中文** — 使用机器生成的指令跟踪数据进行指令调优大型语言模型（LLM）提高了新任务的零样本能力，但这一想法在多模态领域的探索较少。
 
-> When fine-tuned on Science QA, the synergy of LLaVA and GPT-4 achieves a new state-of-the-art accuracy of 92.53%.
+> **English** — When fine-tuned on Science QA, the synergy of LLaVA and GPT-4 achieves a new state-of-the-art accuracy of 92.53%.
+>
+> **中文** — 在 Science QA 上进行微调后，LLaVA 和 GPT-4 的协同作用达到了 92.53% 的最新准确率。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

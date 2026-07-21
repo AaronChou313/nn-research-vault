@@ -1,6 +1,11 @@
 # Flamingo: a Visual Language Model for Few-Shot Learning
 
-> `flamingo` · 2022 · `vlm` · `milestone` · 原始脉络节点
+> `flamingo` · 2022 · `vlm` · `milestone`
+
+## 标题对照
+
+- **English** — Flamingo: a Visual Language Model for Few-Shot Learning
+- **中文** — Flamingo：用于少样本学习的视觉语言模型
 
 ## 一句话定位
 
@@ -18,23 +23,37 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce Flamingo, a family of Visual Language Models (VLM) with this ability.
+> **English** — We introduce Flamingo, a family of Visual Language Models (VLM) with this ability.
+>
+> **中文** — 我们介绍 Flamingo，它是具有此功能的视觉语言模型 (VLM) 系列。
 
-> We propose key architectural innovations to: (i) bridge powerful pretrained vision-only and language-only models, (ii) handle sequences of arbitrarily interleaved visual and textual data, and (iii) seamlessly ingest images or videos as inputs.
+> **English** — We propose key architectural innovations to: (i) bridge powerful pretrained vision-only and language-only models, (ii) handle sequences of arbitrarily interleaved visual and textual data, and (iii) seamlessly ingest images or videos as inputs.
+>
+> **中文** — 我们提出了关键的架构创新：（i）桥接强大的预训练纯视觉和纯语言模型，（ii）处理任意交错的视觉和文本数据序列，以及（iii）无缝摄取图像或视频作为输入。
 
-> We perform a thorough evaluation of our models, exploring and measuring their ability to rapidly adapt to a variety of image and video tasks.
+> **English** — We perform a thorough evaluation of our models, exploring and measuring their ability to rapidly adapt to a variety of image and video tasks.
+>
+> **中文** — 我们对我们的模型进行了彻底的评估，探索和测量它们快速适应各种图像和视频任务的能力。
 
 ### 论文摘要（英文原文）
 
 > Building models that can be rapidly adapted to novel tasks using only a handful of annotated examples is an open challenge for multimodal machine learning research. We introduce Flamingo, a family of Visual Language Models (VLM) with this ability. We propose key architectural innovations to: (i) bridge powerful pretrained vision-only and language-only models, (ii) handle sequences of arbitrarily interleaved visual and textual data, and (iii) seamlessly ingest images or videos as inputs. Thanks to their flexibility, Flamingo models can be trained on large-scale multimodal web corpora containing arbitrarily interleaved text and images, which is key to endow them with in-context few-shot learning capabilities. We perform a thorough evaluation of our models, exploring and measuring their ability to rapidly adapt to a variety of image and video tasks. These include open-ended tasks such as visual question-answering, where the model is prompted with a question which it has to answer; captioning tasks, which evaluate the ability to describe a scene or an event; and close-ended tasks such as multiple-choice visual question-answering. For tasks lying anywhere on this spectrum, a single Flamingo model can achieve a new state of the art with few-shot learning, simply by prompting the model with task-specific examples. On numerous benchmarks, Flamingo outperforms models fine-tuned on thousands of times more task-specific data.
 
+### 论文摘要（中文翻译）
+
+> 仅使用少量带注释的示例来构建可以快速适应新任务的模型对于多模态机器学习研究来说是一个公开的挑战。我们介绍 Flamingo，它是具有此功能的视觉语言模型 (VLM) 系列。我们提出了关键的架构创新：（i）桥接强大的预训练纯视觉和纯语言模型，（ii）处理任意交错的视觉和文本数据序列，以及（iii）无缝摄取图像或视频作为输入。由于其灵活性，Flamingo 模型可以在包含任意交错的文本和图像的大规模多模态网络语料库上进行训练，这是赋予它们上下文中的小样本学习能力的关键。我们对我们的模型进行了彻底的评估，探索和测量它们快速适应各种图像和视频任务的能力。其中包括开放式任务，例如视觉问答，其中模型会被提示必须回答的问题；字幕任务，评估描述场景或事件的能力；以及封闭式任务，例如多项选择视觉问答。对于此范围内任何位置的任务，单个 Flamingo 模型可以通过几次学习达到新的最先进水平，只需用特定于任务的示例提示模型即可。在众多基准测试中，Flamingo 的性能优于根据数千倍的特定任务数据进行微调的模型。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> For tasks lying anywhere on this spectrum, a single Flamingo model can achieve a new state of the art with few-shot learning, simply by prompting the model with task-specific examples.
+> **English** — For tasks lying anywhere on this spectrum, a single Flamingo model can achieve a new state of the art with few-shot learning, simply by prompting the model with task-specific examples.
+>
+> **中文** — 对于此范围内任何位置的任务，单个 Flamingo 模型可以通过几次学习达到新的最先进水平，只需用特定于任务的示例提示模型即可。
 
-> On numerous benchmarks, Flamingo outperforms models fine-tuned on thousands of times more task-specific data.
+> **English** — On numerous benchmarks, Flamingo outperforms models fine-tuned on thousands of times more task-specific data.
+>
+> **中文** — 在众多基准测试中，Flamingo 的性能优于根据数千倍的特定任务数据进行微调的模型。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

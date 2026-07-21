@@ -1,6 +1,11 @@
 # Generative Adversarial Networks
 
-> `gan` · 2014 · `nn` · `milestone` · 本轮调研补充节点
+> `gan` · 2014 · `nn` · `milestone`
+
+## 标题对照
+
+- **English** — Generative Adversarial Networks
+- **中文** — 生成对抗网络
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We propose a new framework for estimating generative models via an adversarial process, in which we simultaneously train two models: a generative model G that captures the data distribution, and a discriminative model D that estimates the probability that a sample came from the training data rather than G.
+> **English** — We propose a new framework for estimating generative models via an adversarial process, in which we simultaneously train two models: a generative model G that captures the data distribution, and a discriminative model D that estimates the probability that a sample came from the training data rather than G.
+>
+> **中文** — 我们提出了一个通过对抗过程估计生成模型的新框架，其中我们同时训练两个模型：捕获数据分布的生成模型 G，以及估计样本来自训练数据而不是 G 的概率的判别模型 D。
 
 ### 论文摘要（英文原文）
 
 > We propose a new framework for estimating generative models via an adversarial process, in which we simultaneously train two models: a generative model G that captures the data distribution, and a discriminative model D that estimates the probability that a sample came from the training data rather than G. The training procedure for G is to maximize the probability of D making a mistake. This framework corresponds to a minimax two-player game. In the space of arbitrary functions G and D, a unique solution exists, with G recovering the training data distribution and D equal to 1/2 everywhere. In the case where G and D are defined by multilayer perceptrons, the entire system can be trained with backpropagation. There is no need for any Markov chains or unrolled approximate inference networks during either training or generation of samples. Experiments demonstrate the potential of the framework through qualitative and quantitative evaluation of the generated samples.
 
+### 论文摘要（中文翻译）
+
+> 我们提出了一个通过对抗过程估计生成模型的新框架，其中我们同时训练两个模型：捕获数据分布的生成模型 G，以及估计样本来自训练数据而不是 G 的概率的判别模型 D。G 的训练过程是最大化 D 犯错误的概率。该框架对应于极小极大两人游戏。在任意函数 G 和 D 的空间中，存在唯一解，G 恢复训练数据分布，D 处处等于 1/2。在 G 和 D 由多层感知器定义的情况下，整个系统可以通过反向传播进行训练。在训练或生成样本期间不需要任何马尔可夫链或展开的近似推理网络。实验通过对生成的样本进行定性和定量评估来证明该框架的潜力。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> There is no need for any Markov chains or unrolled approximate inference networks during either training or generation of samples.
+> **English** — There is no need for any Markov chains or unrolled approximate inference networks during either training or generation of samples.
+>
+> **中文** — 在训练或生成样本期间不需要任何马尔可夫链或展开的近似推理网络。
 
-> Experiments demonstrate the potential of the framework through qualitative and quantitative evaluation of the generated samples.
+> **English** — Experiments demonstrate the potential of the framework through qualitative and quantitative evaluation of the generated samples.
+>
+> **中文** — 实验通过对生成的样本进行定性和定量评估来证明该框架的潜力。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

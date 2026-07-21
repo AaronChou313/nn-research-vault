@@ -1,6 +1,11 @@
 # Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model
 
-> `muzero` · 2020 · `wm` · `milestone` · 原始脉络节点
+> `muzero` · 2020 · `wm` · `milestone`
+
+## 标题对照
+
+- **English** — Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model
+- **中文** — 通过学习模型进行规划，掌握 Atari、围棋、国际象棋和将棋
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> In this work we present the MuZero algorithm which, by combining a tree-based search with a learned model, achieves superhuman performance in a range of challenging and visually complex domains, without any knowledge of their underlying dynamics.
+> **English** — In this work we present the MuZero algorithm which, by combining a tree-based search with a learned model, achieves superhuman performance in a range of challenging and visually complex domains, without any knowledge of their underlying dynamics.
+>
+> **中文** — 在这项工作中，我们提出了 MuZero 算法，该算法通过将基于树的搜索与学习模型相结合，在一系列具有挑战性和视觉复杂性的领域中实现了超人的性能，而无需了解其潜在的动态。
 
 ### 论文摘要（英文原文）
 
 > Constructing agents with planning capabilities has long been one of the main challenges in the pursuit of artificial intelligence. Tree-based planning methods have enjoyed huge success in challenging domains, such as chess and Go, where a perfect simulator is available. However, in real-world problems the dynamics governing the environment are often complex and unknown. In this work we present the MuZero algorithm which, by combining a tree-based search with a learned model, achieves superhuman performance in a range of challenging and visually complex domains, without any knowledge of their underlying dynamics. MuZero learns a model that, when applied iteratively, predicts the quantities most directly relevant to planning: the reward, the action-selection policy, and the value function. When evaluated on 57 different Atari games - the canonical video game environment for testing AI techniques, in which model-based planning approaches have historically struggled - our new algorithm achieved a new state of the art. When evaluated on Go, chess and shogi, without any knowledge of the game rules, MuZero matched the superhuman performance of the AlphaZero algorithm that was supplied with the game rules.
 
+### 论文摘要（中文翻译）
+
+> 构建具有规划能力的代理长期以来一直是追求人工智能的主要挑战之一。基于树的规划方法在具有挑战性的领域取得了巨大成功，例如国际象棋和围棋，这些领域可以使用完美的模拟器。然而，在现实世界的问题中，控制环境的动态往往是复杂且未知的。在这项工作中，我们提出了 MuZero 算法，该算法通过将基于树的搜索与学习模型相结合，在一系列具有挑战性和视觉复杂性的领域中实现了超人的性能，而无需了解其潜在的动态。 MuZero 学习了一个模型，当迭代应用时，该模型可以预测与规划最直接相关的数量：奖励、行动选择策略和价值函数。当对 57 种不同的 Atari 游戏（用于测试 AI 技术的标准视频游戏环境，其中基于模型的规划方法历来表现不佳）进行评估时，我们的新算法达到了新的最先进水平。当在不了解任何游戏规则的情况下对围棋、国际象棋和将棋进行评估时，MuZero 的表现与游戏规则中提供的 AlphaZero 算法的超人性能相当。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> In this work we present the MuZero algorithm which, by combining a tree-based search with a learned model, achieves superhuman performance in a range of challenging and visually complex domains, without any knowledge of their underlying dynamics.
+> **English** — In this work we present the MuZero algorithm which, by combining a tree-based search with a learned model, achieves superhuman performance in a range of challenging and visually complex domains, without any knowledge of their underlying dynamics.
+>
+> **中文** — 在这项工作中，我们提出了 MuZero 算法，该算法通过将基于树的搜索与学习模型相结合，在一系列具有挑战性和视觉复杂性的领域中实现了超人的性能，而无需了解其潜在的动态。
 
-> When evaluated on 57 different Atari games - the canonical video game environment for testing AI techniques, in which model-based planning approaches have historically struggled - our new algorithm achieved a new state of the art.
+> **English** — When evaluated on 57 different Atari games - the canonical video game environment for testing AI techniques, in which model-based planning approaches have historically struggled - our new algorithm achieved a new state of the art.
+>
+> **中文** — 当对 57 种不同的 Atari 游戏（用于测试 AI 技术的标准视频游戏环境，其中基于模型的规划方法历来表现不佳）进行评估时，我们的新算法达到了新的最先进水平。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

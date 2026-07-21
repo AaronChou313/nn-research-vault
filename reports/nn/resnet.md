@@ -1,6 +1,11 @@
 # Deep Residual Learning for Image Recognition
 
-> `resnet` · 2015 · `nn` · `milestone` · 原始脉络节点
+> `resnet` · 2015 · `nn` · `milestone`
+
+## 标题对照
+
+- **English** — Deep Residual Learning for Image Recognition
+- **中文** — 用于图像识别的深度残差学习
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously.
+> **English** — We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously.
+>
+> **中文** — 我们提出了一个残差学习框架，以简化比以前使用的网络更深的网络训练。
 
 ### 论文摘要（英文原文）
 
 > Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers---8x deeper than VGG nets but still having lower complexity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classification task. We also present analysis on CIFAR-10 with 100 and 1000 layers. The depth of representations is of central importance for many visual recognition tasks. Solely due to our extremely deep representations, we obtain a 28% relative improvement on the COCO object detection dataset. Deep residual nets are foundations of our submissions to ILSVRC & COCO 2015 competitions, where we also won the 1st places on the tasks of ImageNet detection, ImageNet localization, COCO detection, and COCO segmentation.
 
+### 论文摘要（中文翻译）
+
+> 更深层次的神经网络更难训练。我们提出了一个残差学习框架，以简化比以前使用的网络更深的网络训练。我们明确地将层重新表示为参考层输入的学习残差函数，而不是学习未引用的函数。我们提供了全面的经验证据，表明这些残差网络更容易优化，并且可以通过显着增加的深度来获得准确性。在 ImageNet 数据集上，我们评估深度高达 152 层的残差网络——比 VGG 网络深 8 倍，但复杂度仍然较低。这些残差网络的集合在 ImageNet 测试集上实现了 3.57% 的误​​差。该结果在 ILSVRC 2015 分类任务中获得第一名。我们还对 100 层和 1000 层的 CIFAR-10 进行了分析。表示的深度对于许多视觉识别任务至关重要。仅仅由于我们极深的表示，我们在 COCO 目标检测数据集上获得了 28% 的相对改进。深度残差网络是我们提交 ILSVRC 和 COCO 2015 竞赛的基础，我们还在 ImageNet 检测、ImageNet 定位、COCO 检测和 COCO 分割任务上获得了第一名。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> An ensemble of these residual nets achieves 3.57% error on the ImageNet test set.
+> **English** — An ensemble of these residual nets achieves 3.57% error on the ImageNet test set.
+>
+> **中文** — 这些残差网络的集合在 ImageNet 测试集上实现了 3.57% 的误​​差。
 
-> Solely due to our extremely deep representations, we obtain a 28% relative improvement on the COCO object detection dataset.
+> **English** — Solely due to our extremely deep representations, we obtain a 28% relative improvement on the COCO object detection dataset.
+>
+> **中文** — 仅仅由于我们极深的表示，我们在 COCO 目标检测数据集上获得了 28% 的相对改进。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

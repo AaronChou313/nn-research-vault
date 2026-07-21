@@ -1,6 +1,11 @@
 # Playing Atari with Deep Reinforcement Learning
 
-> `dqn` · 2013 · `nn` · `milestone` · 本轮调研补充节点
+> `dqn` · 2013 · `nn` · `milestone`
+
+## 标题对照
+
+- **English** — Playing Atari with Deep Reinforcement Learning
+- **中文** — 通过深度强化学习玩 Atari
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We present the first deep learning model to successfully learn control policies directly from high-dimensional sensory input using reinforcement learning.
+> **English** — We present the first deep learning model to successfully learn control policies directly from high-dimensional sensory input using reinforcement learning.
+>
+> **中文** — 我们提出了第一个深度学习模型，可以使用强化学习直接从高维感官输入成功学习控制策略。
 
-> We apply our method to seven Atari 2600 games from the Arcade Learning Environment, with no adjustment of the architecture or learning algorithm.
+> **English** — We apply our method to seven Atari 2600 games from the Arcade Learning Environment, with no adjustment of the architecture or learning algorithm.
+>
+> **中文** — 我们将我们的方法应用于街机学习环境中的七款 Atari 2600 游戏，无需调整架构或学习算法。
 
 ### 论文摘要（英文原文）
 
 > We present the first deep learning model to successfully learn control policies directly from high-dimensional sensory input using reinforcement learning. The model is a convolutional neural network, trained with a variant of Q-learning, whose input is raw pixels and whose output is a value function estimating future rewards. We apply our method to seven Atari 2600 games from the Arcade Learning Environment, with no adjustment of the architecture or learning algorithm. We find that it outperforms all previous approaches on six of the games and surpasses a human expert on three of them.
 
+### 论文摘要（中文翻译）
+
+> 我们提出了第一个深度学习模型，可以使用强化学习直接从高维感官输入成功学习控制策略。该模型是一个卷积神经网络，采用 Q 学习的变体进行训练，其输入是原始像素，其输出是估计未来奖励的值函数。我们将我们的方法应用于街机学习环境中的七款 Atari 2600 游戏，无需调整架构或学习算法。我们发现它在六款游戏中的表现优于之前的所有方法，并在其中三款游戏中超越了人类专家。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We find that it outperforms all previous approaches on six of the games and surpasses a human expert on three of them.
+> **English** — We find that it outperforms all previous approaches on six of the games and surpasses a human expert on three of them.
+>
+> **中文** — 我们发现它在六款游戏中的表现优于之前的所有方法，并在其中三款游戏中超越了人类专家。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

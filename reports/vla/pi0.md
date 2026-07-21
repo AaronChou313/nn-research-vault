@@ -1,6 +1,11 @@
 # π₀: A Vision-Language-Action Flow Model for General Robot Control
 
-> `pi0` · 2024 · `vla` · `major` · 原始脉络节点
+> `pi0` · 2024 · `vla` · `major`
+
+## 标题对照
+
+- **English** — π₀: A Vision-Language-Action Flow Model for General Robot Control
+- **中文** — π₀：通用机器人控制的视觉-语言-动作流模型
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We propose a novel flow matching architecture built on top of a pre-trained vision-language model (VLM) to inherit Internet-scale semantic knowledge.
+> **English** — We propose a novel flow matching architecture built on top of a pre-trained vision-language model (VLM) to inherit Internet-scale semantic knowledge.
+>
+> **中文** — 我们提出了一种基于预训练视觉语言模型（VLM）的新型流匹配架构，以继承互联网规模的语义知识。
 
-> We evaluate our model in terms of its ability to perform tasks in zero shot after pre-training, follow language instructions from people and from a high-level VLM policy, and its ability to acquire new skills via fine-tuning.
+> **English** — We evaluate our model in terms of its ability to perform tasks in zero shot after pre-training, follow language instructions from people and from a high-level VLM policy, and its ability to acquire new skills via fine-tuning.
+>
+> **中文** — 我们根据预训练后零样本执行任务的能力、遵循人们和高级 VLM 策略的语言指令以及通过微调获取新技能的能力来评估我们的模型。
 
 ### 论文摘要（英文原文）
 
 > Robot learning holds tremendous promise to unlock the full potential of flexible, general, and dexterous robot systems, as well as to address some of the deepest questions in artificial intelligence. However, bringing robot learning to the level of generality required for effective real-world systems faces major obstacles in terms of data, generalization, and robustness. In this paper, we discuss how generalist robot policies (i.e., robot foundation models) can address these challenges, and how we can design effective generalist robot policies for complex and highly dexterous tasks. We propose a novel flow matching architecture built on top of a pre-trained vision-language model (VLM) to inherit Internet-scale semantic knowledge. We then discuss how this model can be trained on a large and diverse dataset from multiple dexterous robot platforms, including single-arm robots, dual-arm robots, and mobile manipulators. We evaluate our model in terms of its ability to perform tasks in zero shot after pre-training, follow language instructions from people and from a high-level VLM policy, and its ability to acquire new skills via fine-tuning. Our results cover a wide variety of tasks, such as laundry folding, table cleaning, and assembling boxes.
 
+### 论文摘要（中文翻译）
+
+> 机器人学习有望释放灵活、通用和灵巧的机器人系统的全部潜力，并解决人工智能中一些最深层次的问题。然而，将机器人学习提升到有效的现实世界系统所需的通用性水平在数据、通用性和鲁棒性方面面临着重大障碍。在本文中，我们讨论通用机器人策略（即机器人基础模型）如何应对这些挑战，以及如何为复杂和高度灵巧的任务设计有效的通用机器人策略。我们提出了一种基于预训练视觉语言模型（VLM）的新型流匹配架构，以继承互联网规模的语义知识。然后，我们讨论如何在来自多个灵巧机器人平台（包括单臂机器人、双臂机器人和移动机械手）的大型且多样化的数据集上训练该模型。我们根据预训练后零样本执行任务的能力、遵循人们和高级 VLM 策略的语言指令以及通过微调获取新技能的能力来评估我们的模型。我们的结果涵盖了各种各样的任务，例如衣物折叠、桌子清洁和组装盒子。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We evaluate our model in terms of its ability to perform tasks in zero shot after pre-training, follow language instructions from people and from a high-level VLM policy, and its ability to acquire new skills via fine-tuning.
+> **English** — We evaluate our model in terms of its ability to perform tasks in zero shot after pre-training, follow language instructions from people and from a high-level VLM policy, and its ability to acquire new skills via fine-tuning.
+>
+> **中文** — 我们根据预训练后零样本执行任务的能力、遵循人们和高级 VLM 策略的语言指令以及通过微调获取新技能的能力来评估我们的模型。
 
-> Our results cover a wide variety of tasks, such as laundry folding, table cleaning, and assembling boxes.
+> **English** — Our results cover a wide variety of tasks, such as laundry folding, table cleaning, and assembling boxes.
+>
+> **中文** — 我们的结果涵盖了各种各样的任务，例如衣物折叠、桌子清洁和组装盒子。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

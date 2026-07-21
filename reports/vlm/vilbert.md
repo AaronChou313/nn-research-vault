@@ -1,6 +1,11 @@
 # ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations
 
-> `vilbert` · 2019 · `vlm` · `major` · 原始脉络节点
+> `vilbert` · 2019 · `vlm` · `major`
+
+## 标题对照
+
+- **English** — ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations
+- **中文** — ViLBERT：预训练任务无关的视觉语言表示
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We present ViLBERT (short for Vision-and-Language BERT), a model for learning task-agnostic joint representations of image content and natural language.
+> **English** — We present ViLBERT (short for Vision-and-Language BERT), a model for learning task-agnostic joint representations of image content and natural language.
+>
+> **中文** — 我们提出了 ViLBERT（视觉和语言 BERT 的缩写），这是一种用于学习图像内容和自然语言的任务无关联合表示的模型。
 
-> We pretrain our model through two proxy tasks on the large, automatically collected Conceptual Captions dataset and then transfer it to multiple established vision-and-language tasks -- visual question answering, visual commonsense reasoning, referring expressions, and caption-based image retrieval -- by making only minor additions to the base architecture.
+> **English** — We pretrain our model through two proxy tasks on the large, automatically collected Conceptual Captions dataset and then transfer it to multiple established vision-and-language tasks -- visual question answering, visual commonsense reasoning, referring expressions, and caption-based image retrieval -- by making only minor additions to the base architecture.
+>
+> **中文** — 我们通过在自动收集的大型概念字幕数据集上的两个代理任务来预训练我们的模型，然后通过仅对基础架​​构进行少量添加，将其转移到多个已建立的视觉和语言任务——视觉问答、视觉常识推理、指称表达和基于字幕的图像检索。
 
 ### 论文摘要（英文原文）
 
 > We present ViLBERT (short for Vision-and-Language BERT), a model for learning task-agnostic joint representations of image content and natural language. We extend the popular BERT architecture to a multi-modal two-stream model, pro-cessing both visual and textual inputs in separate streams that interact through co-attentional transformer layers. We pretrain our model through two proxy tasks on the large, automatically collected Conceptual Captions dataset and then transfer it to multiple established vision-and-language tasks -- visual question answering, visual commonsense reasoning, referring expressions, and caption-based image retrieval -- by making only minor additions to the base architecture. We observe significant improvements across tasks compared to existing task-specific models -- achieving state-of-the-art on all four tasks. Our work represents a shift away from learning groundings between vision and language only as part of task training and towards treating visual grounding as a pretrainable and transferable capability.
 
+### 论文摘要（中文翻译）
+
+> 我们提出了 ViLBERT（视觉和语言 BERT 的缩写），这是一种用于学习图像内容和自然语言的任务无关联合表示的模型。我们将流行的 BERT 架构扩展到多模态双流模型，在单独的流中处理视觉和文本输入，这些流通过共同注意转换器层进行交互。我们通过在自动收集的大型概念字幕数据集上的两个代理任务来预训练我们的模型，然后通过仅对基础架​​构进行少量添加，将其转移到多个已建立的视觉和语言任务——视觉问答、视觉常识推理、指称表达和基于字幕的图像检索。与现有的特定于任务的模型相比，我们观察到跨任务的显着改进——在所有四项任务上都实现了最先进的水平。我们的工作代表了一种转变，即从仅将视觉和语言之间的学习基础作为任务训练的一部分，转向将视觉基础视为可预训练和可转移的能力。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We observe significant improvements across tasks compared to existing task-specific models -- achieving state-of-the-art on all four tasks.
+> **English** — We observe significant improvements across tasks compared to existing task-specific models -- achieving state-of-the-art on all four tasks.
+>
+> **中文** — 与现有的特定于任务的模型相比，我们观察到跨任务的显着改进——在所有四项任务上都实现了最先进的水平。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

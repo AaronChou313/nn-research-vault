@@ -1,6 +1,11 @@
 # Beyond the Nav-Graph: Vision-and-Language Navigation in Continuous Environments
 
-> `vlnce` · 2020 · `vln` · `benchmark` · 本轮调研补充节点
+> `vlnce` · 2020 · `vln` · `benchmark`
+
+## 标题对照
+
+- **English** — Beyond the Nav-Graph: Vision-and-Language Navigation in Continuous Environments
+- **中文** — 超越导航图：连续环境中的视觉和语言导航
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> By being situated in continuous environments, this setting lifts a number of assumptions implicit in prior work that represents environments as a sparse graph of panoramas with edges corresponding to navigability.
+> **English** — By being situated in continuous environments, this setting lifts a number of assumptions implicit in prior work that represents environments as a sparse graph of panoramas with edges corresponding to navigability.
+>
+> **中文** — 通过位于连续的环境中，此设置提升了先前工作中隐含的许多假设，这些假设将环境表示为具有与可导航性相对应的边缘的稀疏全景图。
 
-> Specifically, our setting drops the presumptions of known environment topologies, short-range oracle navigation, and perfect agent localization.
+> **English** — Specifically, our setting drops the presumptions of known environment topologies, short-range oracle navigation, and perfect agent localization.
+>
+> **中文** — 具体来说，我们的设置放弃了已知环境拓扑、短程预言机导航和完美代理本地化的假设。
 
 ### 论文摘要（英文原文）
 
 > We develop a language-guided navigation task set in a continuous 3D environment where agents must execute low-level actions to follow natural language navigation directions. By being situated in continuous environments, this setting lifts a number of assumptions implicit in prior work that represents environments as a sparse graph of panoramas with edges corresponding to navigability. Specifically, our setting drops the presumptions of known environment topologies, short-range oracle navigation, and perfect agent localization. To contextualize this new task, we develop models that mirror many of the advances made in prior settings as well as single-modality baselines. While some of these techniques transfer, we find significantly lower absolute performance in the continuous setting -- suggesting that performance in prior `navigation-graph' settings may be inflated by the strong implicit assumptions.
 
+### 论文摘要（中文翻译）
+
+> 我们在连续 3D 环境中开发语言引导的导航任务集，其中代理必须执行低级操作才能遵循自然语言导航方向。通过位于连续的环境中，此设置提升了先前工作中隐含的许多假设，这些假设将环境表示为具有与可导航性相对应的边缘的稀疏全景图。具体来说，我们的设置放弃了已知环境拓扑、短程预言机导航和完美代理本地化的假设。为了将这项新任务置于背景中，我们开发了反映先前设置以及单模态基线中取得的许多进步的模型。虽然其中一些技术发生了转移，但我们发现连续设置中的绝对性能明显较低，这表明先前“导航图”设置中的性能可能会因强烈的隐含假设而夸大。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> To contextualize this new task, we develop models that mirror many of the advances made in prior settings as well as single-modality baselines.
+> **English** — To contextualize this new task, we develop models that mirror many of the advances made in prior settings as well as single-modality baselines.
+>
+> **中文** — 为了将这项新任务置于背景中，我们开发了反映先前设置以及单模态基线中取得的许多进步的模型。
 
-> While some of these techniques transfer, we find significantly lower absolute performance in the continuous setting -- suggesting that performance in prior `navigation-graph' settings may be inflated by the strong implicit assumptions.
+> **English** — While some of these techniques transfer, we find significantly lower absolute performance in the continuous setting -- suggesting that performance in prior `navigation-graph' settings may be inflated by the strong implicit assumptions.
+>
+> **中文** — 虽然其中一些技术发生了转移，但我们发现连续设置中的绝对性能明显较低，这表明先前“导航图”设置中的性能可能会因强烈的隐含假设而夸大。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

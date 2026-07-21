@@ -1,6 +1,11 @@
 # ReAct: Synergizing Reasoning and Acting in Language Models
 
-> `react` · 2023 · `llm` · `milestone` · 本轮调研补充节点
+> `react` · 2023 · `llm` · `milestone`
+
+## 标题对照
+
+- **English** — ReAct: Synergizing Reasoning and Acting in Language Models
+- **中文** — ReAct：在语言模型中协同推理和行动
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> chain-of-thought prompting) and acting (e.g.
+> **English** — chain-of-thought prompting) and acting (e.g.
+>
+> **中文** — 思维链提示）和行动（例如
 
-> action plan generation) have primarily been studied as separate topics.
+> **English** — action plan generation) have primarily been studied as separate topics.
+>
+> **中文** — 行动计划生成）主要作为单独的主题进行研究。
 
 ### 论文摘要（英文原文）
 
 > While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples. Project site with code: https://react-lm.github.io
 
+### 论文摘要（中文翻译）
+
+> 虽然大型语言模型（LLM）在语言理解和交互式决策制定等任务中表现出了令人印象深刻的能力，但它们的推理（例如思维链提示）和行动（例如行动计划生成）能力主要作为单独的主题进行研究。在本文中，我们探索使用 LLM 以交错的方式生成推理轨迹和特定于任务的操作，从而实现两者之间更大的协同作用：推理轨迹帮助模型诱导、跟踪和更新操作计划以及处理异常，而操作允许模型与外部源（例如知识库或环境）交互，以收集更多信息。我们将名为 ReAct 的方法应用于多种语言和决策任务，并证明其在最先进的基线上的有效性，以及比没有推理或行动组件的方法提高的人类可解释性和可信度。具体来说，在问答（HotpotQA）和事实验证（Fever）方面，ReAct 通过与简单的维基百科 API 交互，克服了思维链推理中普遍存在的幻觉和错误传播问题，并生成比没有推理痕迹的基线更容易解释的类人任务解决轨迹。在两个交互式决策基准（ALFWorld 和 WebShop）上，ReAct 的表现优于模仿和强化学习方法，绝对成功率分别为 34% 和 10%，同时仅用一两个上下文示例进行提示。项目站点及代码：https://react-lm.github.io
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components.
+> **English** — We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components.
+>
+> **中文** — 我们将名为 ReAct 的方法应用于多种语言和决策任务，并证明其在最先进的基线上的有效性，以及比没有推理或行动组件的方法提高的人类可解释性和可信度。
 
-> On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples.
+> **English** — On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples.
+>
+> **中文** — 在两个交互式决策基准（ALFWorld 和 WebShop）上，ReAct 的表现优于模仿和强化学习方法，绝对成功率分别为 34% 和 10%，同时仅用一两个上下文示例进行提示。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

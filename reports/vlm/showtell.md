@@ -1,6 +1,11 @@
 # Show and Tell: A Neural Image Caption Generator
 
-> `showtell` · 2014 · `vlm` · `major` · 原始脉络节点
+> `showtell` · 2014 · `vlm` · `major`
+
+## 标题对照
+
+- **English** — Show and Tell: A Neural Image Caption Generator
+- **中文** — 展示和讲述：神经图像字幕生成器
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@ CNN 编码图像、LSTM 生成描述，视觉语言模型路线从语言模型�
 
 论文摘要中直接描述方法的证据如下：
 
-> In this paper, we present a generative model based on a deep recurrent architecture that combines recent advances in computer vision and machine translation and that can be used to generate natural sentences describing an image.
+> **English** — In this paper, we present a generative model based on a deep recurrent architecture that combines recent advances in computer vision and machine translation and that can be used to generate natural sentences describing an image.
+>
+> **中文** — 在本文中，我们提出了一种基于深度循环架构的生成模型，该模型结合了计算机视觉和机器翻译的最新进展，可用于生成描述图像的自然句子。
 
-> Our model is often quite accurate, which we verify both qualitatively and quantitatively.
+> **English** — Our model is often quite accurate, which we verify both qualitatively and quantitatively.
+>
+> **中文** — 我们的模型通常非常准确，我们从定性和定量方面验证了这一点。
 
 ### 论文摘要（英文原文）
 
 > Automatically describing the content of an image is a fundamental problem in artificial intelligence that connects computer vision and natural language processing. In this paper, we present a generative model based on a deep recurrent architecture that combines recent advances in computer vision and machine translation and that can be used to generate natural sentences describing an image. The model is trained to maximize the likelihood of the target description sentence given the training image. Experiments on several datasets show the accuracy of the model and the fluency of the language it learns solely from image descriptions. Our model is often quite accurate, which we verify both qualitatively and quantitatively. For instance, while the current state-of-the-art BLEU-1 score (the higher the better) on the Pascal dataset is 25, our approach yields 59, to be compared to human performance around 69. We also show BLEU-1 score improvements on Flickr30k, from 56 to 66, and on SBU, from 19 to 28. Lastly, on the newly released COCO dataset, we achieve a BLEU-4 of 27.7, which is the current state-of-the-art.
 
+### 论文摘要（中文翻译）
+
+> 自动描述图像内容是连接计算机视觉和自然语言处理的人工智能的一个基本问题。在本文中，我们提出了一种基于深度循环架构的生成模型，该模型结合了计算机视觉和机器翻译的最新进展，可用于生成描述图像的自然句子。训练模型以最大化给定训练图像的目标描述句子的可能性。对多个数据集的实验表明了该模型的准确性以及仅从图像描述中学习的语言的流畅性。我们的模型通常非常准确，我们从定性和定量方面验证了这一点。例如，虽然 Pascal 数据集上当前最先进的 BLEU-1 分数（越高越好）为 25，但我们的方法得到了 59 分，而人类表现约为 69 分。我们还展示了 Flickr30k 上的 BLEU-1 分数从 56 提高到 66，SBU 上的分数从 19 提高到 28。最后，在新发布的 COCO 数据集上，我们实现了 BLEU-4 27.7，这是当前最先进的。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We also show BLEU-1 score improvements on Flickr30k, from 56 to 66, and on SBU, from 19 to 28.
+> **English** — We also show BLEU-1 score improvements on Flickr30k, from 56 to 66, and on SBU, from 19 to 28.
+>
+> **中文** — 我们还展示了 BLEU-1 在 Flickr30k 上的得分从 56 提高到 66，在 SBU 上从 19 提高到 28。
 
-> Lastly, on the newly released COCO dataset, we achieve a BLEU-4 of 27.7, which is the current state-of-the-art.
+> **English** — Lastly, on the newly released COCO dataset, we achieve a BLEU-4 of 27.7, which is the current state-of-the-art.
+>
+> **中文** — 最后，在新发布的 COCO 数据集上，我们实现了 27.7 的 BLEU-4，这是当前的最佳水平。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

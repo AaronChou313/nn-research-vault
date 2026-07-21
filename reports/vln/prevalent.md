@@ -1,6 +1,11 @@
 # PREVALENT: Learning Transferable Visual Representations for Vision-and-Language Navigation
 
-> `prevalent` · 2020 · `vln` · `improvement` · 原始脉络节点
+> `prevalent` · 2020 · `vln` · `improvement`
+
+## 标题对照
+
+- **English** — PREVALENT: Learning Transferable Visual Representations for Vision-and-Language Navigation
+- **中文** — 流行：学习可迁移的视觉表示以进行视觉和语言导航
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> 'stairs') to visual content in the environment (pixels corresponding to 'stairs').
+> **English** — 'stairs') to visual content in the environment (pixels corresponding to 'stairs').
+>
+> **中文** — '楼梯'）到环境中的视觉内容（与'楼梯'相对应的像素）。
 
-> We ask the following question -- can we leverage abundant 'disembodied' web-scraped vision-and-language corpora (e.g.
+> **English** — We ask the following question -- can we leverage abundant 'disembodied' web-scraped vision-and-language corpora (e.g.
+>
+> **中文** — 我们提出以下问题——我们能否利用丰富的“脱离实体”的网络抓取视觉和语言语料库（例如
 
 ### 论文摘要（英文原文）
 
 > Following a navigation instruction such as 'Walk down the stairs and stop at the brown sofa' requires embodied AI agents to ground scene elements referenced via language (e.g. 'stairs') to visual content in the environment (pixels corresponding to 'stairs'). We ask the following question -- can we leverage abundant 'disembodied' web-scraped vision-and-language corpora (e.g. Conceptual Captions) to learn visual groundings (what do 'stairs' look like?) that improve performance on a relatively data-starved embodied perception task (Vision-and-Language Navigation)? Specifically, we develop VLN-BERT, a visiolinguistic transformer-based model for scoring the compatibility between an instruction ('...stop at the brown sofa') and a sequence of panoramic RGB images captured by the agent. We demonstrate that pretraining VLN-BERT on image-text pairs from the web before fine-tuning on embodied path-instruction data significantly improves performance on VLN -- outperforming the prior state-of-the-art in the fully-observed setting by 4 absolute percentage points on success rate. Ablations of our pretraining curriculum show each stage to be impactful -- with their combination resulting in further positive synergistic effects.
 
+### 论文摘要（中文翻译）
+
+> 遵循诸如“走下楼梯并停在棕色沙发处”之类的导航指令需要具体的人工智能代理将通过语言（例如“楼梯”）引用的场景元素接地到环境中的视觉内容（与“楼梯”相对应的像素）。我们提出以下问题——我们能否利用丰富的“脱离实体”的网络抓取视觉和语言语料库（例如概念字幕）来学习视觉基础（“楼梯”是什么样子？），从而提高相对缺乏数据的实体感知任务（视觉和语言导航）的性能？具体来说，我们开发了 VLN-BERT，这是一种基于视觉语言变压器的模型，用于对指令（“……停在棕色沙发前”）与代理捕获的一系列全景 RGB 图像之间的兼容性进行评分。我们证明，在对具体路径指令数据进行微调之前，对来自网络的图像文本对进行 VLN-BERT 预训练可以显着提高 VLN 的性能——在完全观察的环境中，成功率比之前最先进的技术高出 4 个绝对百分点。我们对预培训课程的删减表明每个阶段都是有影响力的——它们的结合会产生进一步积极的协同效应。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Conceptual Captions) to learn visual groundings (what do 'stairs' look like?) that improve performance on a relatively data-starved embodied perception task (Vision-and-Language Navigation)?
+> **English** — Conceptual Captions) to learn visual groundings (what do 'stairs' look like?) that improve performance on a relatively data-starved embodied perception task (Vision-and-Language Navigation)?
+>
+> **中文** — 概念字幕）来学习视觉基础（“楼梯”是什么样子？），从而提高相对缺乏数据的具体感知任务（视觉和语言导航）的性能？
 
-> We demonstrate that pretraining VLN-BERT on image-text pairs from the web before fine-tuning on embodied path-instruction data significantly improves performance on VLN -- outperforming the prior state-of-the-art in the fully-observed setting by 4 absolute percentage points on success rate.
+> **English** — We demonstrate that pretraining VLN-BERT on image-text pairs from the web before fine-tuning on embodied path-instruction data significantly improves performance on VLN -- outperforming the prior state-of-the-art in the fully-observed setting by 4 absolute percentage points on success rate.
+>
+> **中文** — 我们证明，在对具体路径指令数据进行微调之前，对来自网络的图像文本对进行 VLN-BERT 预训练可以显着提高 VLN 的性能——在完全观察的环境中，成功率比之前最先进的技术高出 4 个绝对百分点。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

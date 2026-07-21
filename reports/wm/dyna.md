@@ -1,6 +1,11 @@
 # Dyna: An Integrated Architecture for Learning, Planning, and Reacting
 
-> `dyna` · 1990 · `wm` · `milestone` · 原始脉络节点
+> `dyna` · 1990 · `wm` · `milestone`
+
+## 标题对照
+
+- **English** — Dyna: An Integrated Architecture for Learning, Planning, and Reacting
+- **中文** — Dyna：学习、规划和反应的集成架构
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

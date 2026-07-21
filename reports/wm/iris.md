@@ -1,6 +1,11 @@
 # Transformers are Sample-Efficient World Models
 
-> `iris` · 2022 · `wm` · `major` · 本轮调研补充节点
+> `iris` · 2022 · `wm` · `major`
+
+## 标题对照
+
+- **English** — Transformers are Sample-Efficient World Models
+- **中文** — 变形金刚是样本高效的世界模型
 
 ## 一句话定位
 
@@ -18,17 +23,25 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Motivated by the success of Transformers in sequence modeling tasks, we introduce IRIS, a data-efficient agent that learns in a world model composed of a discrete autoencoder and an autoregressive Transformer.
+> **English** — Motivated by the success of Transformers in sequence modeling tasks, we introduce IRIS, a data-efficient agent that learns in a world model composed of a discrete autoencoder and an autoregressive Transformer.
+>
+> **中文** — 受 Transformer 在序列建模任务中取得成功的激励，我们引入了 IRIS，这是一种数据高效的代理，可以在由离散自动编码器和自回归 Transformer 组成的世界模型中学习。
 
 ### 论文摘要（英文原文）
 
 > Deep reinforcement learning agents are notoriously sample inefficient, which considerably limits their application to real-world problems. Recently, many model-based methods have been designed to address this issue, with learning in the imagination of a world model being one of the most prominent approaches. However, while virtually unlimited interaction with a simulated environment sounds appealing, the world model has to be accurate over extended periods of time. Motivated by the success of Transformers in sequence modeling tasks, we introduce IRIS, a data-efficient agent that learns in a world model composed of a discrete autoencoder and an autoregressive Transformer. With the equivalent of only two hours of gameplay in the Atari 100k benchmark, IRIS achieves a mean human normalized score of 1.046, and outperforms humans on 10 out of 26 games, setting a new state of the art for methods without lookahead search. To foster future research on Transformers and world models for sample-efficient reinforcement learning, we release our code and models at https://github.com/eloialonso/iris.
 
+### 论文摘要（中文翻译）
+
+> 众所周知，深度强化学习代理的样本效率低下，这极大地限制了它们在现实世界问题中的应用。最近，许多基于模型的方法被设计来解决这个问题，其中在世界模型的想象中学习是最突出的方法之一。然而，虽然与模拟环境几乎无限的交互听起来很吸引人，但世界模型必须在很长一段时间内保持准确。受 Transformer 在序列建模任务中取得成功的激励，我们引入了 IRIS，这是一种数据高效的代理，可以在由离散自动编码器和自回归 Transformer 组成的世界模型中学习。在 Atari 100k 基准测试中，仅玩两个小时的游戏，IRIS 的人类标准化平均得分为 1.046，并且在 26 场游戏中的 10 场比赛中优于人类，为无需前瞻搜索的方法设定了新的技术水平。为了促进未来对 Transformer 和样本高效强化学习世界模型的研究，我们在 https://github.com/eloialonso/iris 发布了我们的代码和模型。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> With the equivalent of only two hours of gameplay in the Atari 100k benchmark, IRIS achieves a mean human normalized score of 1.046, and outperforms humans on 10 out of 26 games, setting a new state of the art for methods without lookahead search.
+> **English** — With the equivalent of only two hours of gameplay in the Atari 100k benchmark, IRIS achieves a mean human normalized score of 1.046, and outperforms humans on 10 out of 26 games, setting a new state of the art for methods without lookahead search.
+>
+> **中文** — 在 Atari 100k 基准测试中，仅玩两个小时的游戏，IRIS 的人类标准化平均得分为 1.046，并且在 26 场游戏中的 10 场比赛中优于人类，为无需前瞻搜索的方法设定了新的技术水平。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

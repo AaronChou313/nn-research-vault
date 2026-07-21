@@ -1,6 +1,11 @@
 # VIMA: General Robot Manipulation with Multimodal Prompts
 
-> `vima` · 2022 · `vla` · `major` · 本轮调研补充节点
+> `vima` · 2022 · `vla` · `major`
+
+## 标题对照
+
+- **English** — VIMA: General Robot Manipulation with Multimodal Prompts
+- **中文** — VIMA：具有多模式提示的通用机器人操作
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Accordingly, we develop a new simulation benchmark that consists of thousands of procedurally-generated tabletop tasks with multimodal prompts, 600K+ expert trajectories for imitation learning, and a four-level evaluation protocol for systematic generalization.
+> **English** — Accordingly, we develop a new simulation benchmark that consists of thousands of procedurally-generated tabletop tasks with multimodal prompts, 600K+ expert trajectories for imitation learning, and a four-level evaluation protocol for systematic generalization.
+>
+> **中文** — 因此，我们开发了一个新的模拟基准，其中包含数千个程序生成的带有多模式提示的桌面任务、用于模仿学习的 60 万多个专家轨迹以及用于系统泛化的四级评估协议。
 
 ### 论文摘要（英文原文）
 
 > Prompt-based learning has emerged as a successful paradigm in natural language processing, where a single general-purpose language model can be instructed to perform any task specified by input prompts. Yet task specification in robotics comes in various forms, such as imitating one-shot demonstrations, following language instructions, and reaching visual goals. They are often considered different tasks and tackled by specialized models. We show that a wide spectrum of robot manipulation tasks can be expressed with multimodal prompts, interleaving textual and visual tokens. Accordingly, we develop a new simulation benchmark that consists of thousands of procedurally-generated tabletop tasks with multimodal prompts, 600K+ expert trajectories for imitation learning, and a four-level evaluation protocol for systematic generalization. We design a transformer-based robot agent, VIMA, that processes these prompts and outputs motor actions autoregressively. VIMA features a recipe that achieves strong model scalability and data efficiency. It outperforms alternative designs in the hardest zero-shot generalization setting by up to $2.9\times$ task success rate given the same training data. With $10\times$ less training data, VIMA still performs $2.7\times$ better than the best competing variant. Code and video demos are available at https://vimalabs.github.io/
 
+### 论文摘要（中文翻译）
+
+> 基于提示的学习已成为自然语言处理中的成功范例，其中可以指示单个通用语言模型执行输入提示指定的任何任务。然而，机器人技术中的任务规范有多种形式，例如模仿一次性演示、遵循语言指令以及达到视觉目标。它们通常被认为是不同的任务并由专门的模型来处理。我们证明，可以通过多模式提示、交错的文本和视觉标记来表达广泛的机器人操作任务。因此，我们开发了一个新的模拟基准，其中包含数千个程序生成的带有多模式提示的桌面任务、用于模仿学习的 60 万多个专家轨迹以及用于系统泛化的四级评估协议。我们设计了一个基于变压器的机器人代理 VIMA，它可以处理这些提示并以自回归方式输出运动动作。 VIMA 具有实现强大模型可扩展性和数据效率的秘诀。在给定相同训练数据的情况下，它在最难的零样本泛化设置中优于替代设计，任务成功率高达 $2.9\times$。训练数据减少了 10 倍，VIMA 的性能仍然比最佳竞争变体好 2.7 倍。代码和视频演示可在 https://vimalabs.github.io/ 获取
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We show that a wide spectrum of robot manipulation tasks can be expressed with multimodal prompts, interleaving textual and visual tokens.
+> **English** — We show that a wide spectrum of robot manipulation tasks can be expressed with multimodal prompts, interleaving textual and visual tokens.
+>
+> **中文** — 我们证明，可以通过多模式提示、交错的文本和视觉标记来表达广泛的机器人操作任务。
 
-> VIMA features a recipe that achieves strong model scalability and data efficiency.
+> **English** — VIMA features a recipe that achieves strong model scalability and data efficiency.
+>
+> **中文** — VIMA 具有实现强大模型可扩展性和数据效率的秘诀。
 
-> It outperforms alternative designs in the hardest zero-shot generalization setting by up to $2.9\times$ task success rate given the same training data.
+> **English** — It outperforms alternative designs in the hardest zero-shot generalization setting by up to $2.9\times$ task success rate given the same training data.
+>
+> **中文** — 在给定相同训练数据的情况下，它在最难的零样本泛化设置中优于替代设计，任务成功率高达 $2.9\times$。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

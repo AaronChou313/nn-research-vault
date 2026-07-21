@@ -1,6 +1,11 @@
 # Qwen2.5-VL Technical Report
 
-> `qwen25vl` · 2025 · `vlm` · `improvement` · 本轮调研补充节点
+> `qwen25vl` · 2025 · `vlm` · `improvement`
+
+## 标题对照
+
+- **English** — Qwen2.5-VL Technical Report
+- **中文** — Qwen2.5-VL技术报告
 
 ## 一句话定位
 
@@ -18,17 +23,25 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce Qwen2.5-VL, the latest flagship model of Qwen vision-language series, which demonstrates significant advancements in both foundational capabilities and innovative functionalities.
+> **English** — We introduce Qwen2.5-VL, the latest flagship model of Qwen vision-language series, which demonstrates significant advancements in both foundational capabilities and innovative functionalities.
+>
+> **中文** — 我们推出Qwen2.5-VL，它是Qwen视觉语言系列的最新旗舰模型，它在基础能力和创新功能上都展现了显着的进步。
 
 ### 论文摘要（英文原文）
 
 > We introduce Qwen2.5-VL, the latest flagship model of Qwen vision-language series, which demonstrates significant advancements in both foundational capabilities and innovative functionalities. Qwen2.5-VL achieves a major leap forward in understanding and interacting with the world through enhanced visual recognition, precise object localization, robust document parsing, and long-video comprehension. A standout feature of Qwen2.5-VL is its ability to localize objects using bounding boxes or points accurately. It provides robust structured data extraction from invoices, forms, and tables, as well as detailed analysis of charts, diagrams, and layouts. To handle complex inputs, Qwen2.5-VL introduces dynamic resolution processing and absolute time encoding, enabling it to process images of varying sizes and videos of extended durations (up to hours) with second-level event localization. This allows the model to natively perceive spatial scales and temporal dynamics without relying on traditional normalization techniques. By training a native dynamic-resolution Vision Transformer (ViT) from scratch and incorporating Window Attention, we reduce computational overhead while maintaining native resolution. As a result, Qwen2.5-VL excels not only in static image and document understanding but also as an interactive visual agent capable of reasoning, tool usage, and task execution in real-world scenarios such as operating computers and mobile devices. Qwen2.5-VL is available in three sizes, addressing diverse use cases from edge AI to high-performance computing. The flagship Qwen2.5-VL-72B model matches state-of-the-art models like GPT-4o and Claude 3.5 Sonnet, particularly excelling in document and diagram understanding. Additionally, Qwen2.5-VL maintains robust linguistic performance, preserving the core language competencies of the Qwen2.5 LLM.
 
+### 论文摘要（中文翻译）
+
+> 我们推出Qwen2.5-VL，它是Qwen视觉语言系列的最新旗舰模型，它在基础能力和创新功能上都展现了显着的进步。 Qwen2.5-VL通过增强的视觉识别、精确的对象定位、强大的文档解析和长视频理解，在理解世界和与世界互动方面实现了重大飞跃。 Qwen2.5-VL 的一个突出特点是它能够使用边界框或点准确地定位对象。它提供从发票、表单和表格中提取强大的结构化数据，以及对图表、图表和布局的详细分析。为了处理复杂的输入，Qwen2.5-VL引入了动态分辨率处理和绝对时间编码，使其能够通过二级事件定位处理不同尺寸的图像和长时间（长达数小时）的视频。这使得模型能够原生感知空间尺度和时间动态，而无需依赖传统的归一化技术。通过从头开始训练原生动态分辨率视觉变换器（ViT）并结合窗口注意力，我们在保持原生分辨率的同时减少了计算开销。因此，Qwen2.5-VL 不仅在静态图像和文档理解方面表现出色，而且作为交互式视觉代理，能够在操作计算机和移动设备等现实场景中进行推理、工具使用和任务执行。 Qwen2.5-VL 提供三种尺寸，可满足从边缘人工智能到高性能计算的各种用例。旗舰 Qwen2.5-VL-72B 模型可与 GPT-4o 和 Claude 3.5 Sonnet 等最先进的模型相匹配，尤其在文档和图表理解方面表现出色。此外，Qwen2.5-VL 保持了强大的语言性能，保留了 Qwen2.5 LLM 的核心语言能力。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Qwen2.5-VL achieves a major leap forward in understanding and interacting with the world through enhanced visual recognition, precise object localization, robust document parsing, and long-video comprehension.
+> **English** — Qwen2.5-VL achieves a major leap forward in understanding and interacting with the world through enhanced visual recognition, precise object localization, robust document parsing, and long-video comprehension.
+>
+> **中文** — Qwen2.5-VL通过增强的视觉识别、精确的对象定位、强大的文档解析和长视频理解，在理解世界和与世界互动方面实现了重大飞跃。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

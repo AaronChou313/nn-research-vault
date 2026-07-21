@@ -1,6 +1,11 @@
 # Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation
 
-> `duet` · 2022 · `vln` · `improvement` · 原始脉络节点
+> `duet` · 2022 · `vln` · `improvement`
+
+## 标题对照
+
+- **English** — Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation
+- **中文** — 放眼全球，行动本地：用于视觉和语言导航的双尺度图形转换器
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce two novel algorithms for real-time EEG phase estimation on autonomous wearable devices.
+> **English** — We introduce two novel algorithms for real-time EEG phase estimation on autonomous wearable devices.
+>
+> **中文** — 我们引入了两种新颖的算法，用于自主可穿戴设备上的实时脑电图相位估计。
 
-> The algorithms were based on a phase-locked loop (PLL) and, for the first time, a phase vocoder (PV).
+> **English** — The algorithms were based on a phase-locked loop (PLL) and, for the first time, a phase vocoder (PV).
+>
+> **中文** — 该算法基于锁相环（PLL），并且首次基于相位声码器（PV）。
 
 ### 论文摘要（英文原文）
 
 > Auditory stimulation of EEG slow waves (SW) during non-rapid eye movement (NREM) sleep has shown to improve cognitive function when it is delivered at the up-phase of SW. SW enhancement is particularly desirable in subjects with low-amplitude SW such as older adults or patients suffering from neurodegeneration such as Parkinson disease (PD). However, existing algorithms to estimate the up-phase suffer from a poor phase accuracy at low EEG amplitudes and when SW frequencies are not constant. We introduce two novel algorithms for real-time EEG phase estimation on autonomous wearable devices. The algorithms were based on a phase-locked loop (PLL) and, for the first time, a phase vocoder (PV). We compared these phase tracking algorithms with a simple amplitude threshold approach. The optimized algorithms were benchmarked for phase accuracy, the capacity to estimate phase at SW amplitudes between 20 and 60 microV, and SW frequencies above 1 Hz on 324 recordings from healthy older adults and PD patients. Furthermore, the algorithms were implemented on a wearable device and the computational efficiency and the performance was evaluated on simulated sleep EEG, as well as prospectively during a recording with a PD patient. All three algorithms delivered more than 70% of the stimulation triggers during the SW up-phase. The PV showed the highest capacity on targeting low-amplitude SW and SW with frequencies above 1 Hz. The testing on real-time hardware revealed that both PV and PLL have marginal impact on microcontroller load, while the efficiency of the PV was 4% lower than the PLL. Active auditory stimulation did not influence the phase tracking. This work demonstrated that phase-accurate auditory stimulation can be delivered during home-based sleep interventions with a wearable device also in populations with low-amplitude SW.
 
+### 论文摘要（中文翻译）
+
+> 研究表明，在非快速眼动 (NREM) 睡眠期间，脑电图慢波 (SW) 的听觉刺激在 SW 上相时可以改善认知功能。 SW 增强对于具有低幅度 SW 的受试者（例如老年人或患有帕金森病 (PD) 等神经退行性疾病的患者）尤其理想。然而，现有的估计上相位的算法在低 EEG 幅度和 SW 频率不恒定时相位精度较差。我们引入了两种新颖的算法，用于自主可穿戴设备上的实时脑电图相位估计。该算法基于锁相环（PLL），并且首次基于相位声码器（PV）。我们将这些相位跟踪算法与简单的幅度阈值方法进行了比较。优化的算法针对相位精度、在 20 至 60 微伏之间的 SW 幅度下估计相位的能力以及来自健康老年人和 PD 患者的 324 个记录的 1 Hz 以上的 SW 频率进行了基准测试。此外，这些算法是在可穿戴设备上实现的，并在模拟睡眠脑电图上以及在对帕金森病患者进行记录期间对计算效率和性能进行了评估。所有三种算法在 SW 上升阶段都提供了超过 70% 的刺激触发。 PV 在针对低幅度 SW 和频率高于 1 Hz 的 SW 方面表现出最高的能力。对实时硬件的测试表明，PV和PLL对微控制器负载都有边际影响，而PV的效率比PLL低4%。主动听觉刺激不影响相位跟踪。这项工作表明，在家庭睡眠干预期间，也可以在低振幅 SW 人群中使用可穿戴设备提供相位精确的听觉刺激。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Auditory stimulation of EEG slow waves (SW) during non-rapid eye movement (NREM) sleep has shown to improve cognitive function when it is delivered at the up-phase of SW.
+> **English** — Auditory stimulation of EEG slow waves (SW) during non-rapid eye movement (NREM) sleep has shown to improve cognitive function when it is delivered at the up-phase of SW.
+>
+> **中文** — 研究表明，在非快速眼动 (NREM) 睡眠期间，脑电图慢波 (SW) 的听觉刺激在 SW 上相时可以改善认知功能。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

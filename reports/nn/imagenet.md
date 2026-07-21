@@ -1,6 +1,11 @@
 # ImageNet: A Large-Scale Hierarchical Image Database
 
-> `imagenet` · 2009 · `nn` · `benchmark` · 原始脉络节点
+> `imagenet` · 2009 · `nn` · `benchmark`
+
+## 标题对照
+
+- **English** — ImageNet: A Large-Scale Hierarchical Image Database
+- **中文** — ImageNet：大规模分层图像数据库
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

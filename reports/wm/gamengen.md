@@ -1,6 +1,11 @@
 # Diffusion Models Are Real-Time Game Engines
 
-> `gamengen` · 2024 · `wm` · `major` · 本轮调研补充节点
+> `gamengen` · 2024 · `wm` · `major`
+
+## 标题对照
+
+- **English** — Diffusion Models Are Real-Time Game Engines
+- **中文** — 扩散模型是实时游戏引擎
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We present GameNGen, the first game engine powered entirely by a neural model that also enables real-time interaction with a complex environment over long trajectories at high quality.
+> **English** — We present GameNGen, the first game engine powered entirely by a neural model that also enables real-time interaction with a complex environment over long trajectories at high quality.
+>
+> **中文** — 我们推出了 GameNGen，这是第一个完全由神经模型驱动的游戏引擎，它还能够在长轨迹上以高质量与复杂环境进行实时交互。
 
 ### 论文摘要（英文原文）
 
 > We present GameNGen, the first game engine powered entirely by a neural model that also enables real-time interaction with a complex environment over long trajectories at high quality. When trained on the classic game DOOM, GameNGen extracts gameplay and uses it to generate a playable environment that can interactively simulate new trajectories. GameNGen runs at 20 frames per second on a single TPU and remains stable over extended multi-minute play sessions. Next frame prediction achieves a PSNR of 29.4, comparable to lossy JPEG compression. Human raters are only slightly better than random chance at distinguishing short clips of the game from clips of the simulation, even after 5 minutes of auto-regressive generation. GameNGen is trained in two phases: (1) an RL-agent learns to play the game and the training sessions are recorded, and (2) a diffusion model is trained to produce the next frame, conditioned on the sequence of past frames and actions. Conditioning augmentations help ensure stable auto-regressive generation over long trajectories, and decoder fine-tuning improves the fidelity of visual details and text.
 
+### 论文摘要（中文翻译）
+
+> 我们推出了 GameNGen，这是第一个完全由神经模型驱动的游戏引擎，它还能够在长轨迹上以高质量与复杂环境进行实时交互。当在经典游戏《DOOM》上进行训练时，GameNGen 会提取游戏玩法并使用它来生成可交互模拟新轨迹的可玩环境。 GameNGen 在单个 TPU 上以每秒 20 帧的速度运行，并在长时间的多分钟游戏会话中保持稳定。下一帧预测的 PSNR 达到 29.4，与有损 JPEG 压缩相当。即使在 5 分钟的自动回归生成之后，人类评分者在区分游戏短片和模拟片段方面也仅比随机机会稍好一些。 GameNGen 的训练分为两个阶段：(1) RL 代理学习玩游戏并记录训练课程，(2) 训练扩散模型以生成下一帧，以过去的帧和动作的顺序为条件。条件增强有助于确保长轨迹上稳定的自回归生成，解码器微调可提高视觉细节和文本的保真度。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Next frame prediction achieves a PSNR of 29.4, comparable to lossy JPEG compression.
+> **English** — Next frame prediction achieves a PSNR of 29.4, comparable to lossy JPEG compression.
+>
+> **中文** — 下一帧预测的 PSNR 达到 29.4，与有损 JPEG 压缩相当。
 
-> Conditioning augmentations help ensure stable auto-regressive generation over long trajectories, and decoder fine-tuning improves the fidelity of visual details and text.
+> **English** — Conditioning augmentations help ensure stable auto-regressive generation over long trajectories, and decoder fine-tuning improves the fidelity of visual details and text.
+>
+> **中文** — 条件增强有助于确保长轨迹上稳定的自回归生成，解码器微调可提高视觉细节和文本的保真度。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

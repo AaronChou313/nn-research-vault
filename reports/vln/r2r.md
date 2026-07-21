@@ -1,6 +1,11 @@
 # Vision-and-Language Navigation: Interpreting Visually-Grounded Navigation Instructions in Real Environments
 
-> `r2r` · 2017 · `vln` · `benchmark` · 原始脉络节点
+> `r2r` · 2017 · `vln` · `benchmark`
+
+## 标题对照
+
+- **English** — Vision-and-Language Navigation: Interpreting Visually-Grounded Navigation Instructions in Real Environments
+- **中文** — 视觉和语言导航：在真实环境中解释基于视觉的导航指令
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> To enable and encourage the application of vision and language methods to the problem of interpreting visually-grounded navigation instructions, we present the Matterport3D Simulator -- a large-scale reinforcement learning environment based on real imagery.
+> **English** — To enable and encourage the application of vision and language methods to the problem of interpreting visually-grounded navigation instructions, we present the Matterport3D Simulator -- a large-scale reinforcement learning environment based on real imagery.
+>
+> **中文** — 为了实现并鼓励应用视觉和语言方法来解决基于视觉的导航指令的解释问题，我们推出了 Matterport3D 模拟器——一个基于真实图像的大规模强化学习环境。
 
 ### 论文摘要（英文原文）
 
 > A robot that can carry out a natural-language instruction has been a dream since before the Jetsons cartoon series imagined a life of leisure mediated by a fleet of attentive robot helpers. It is a dream that remains stubbornly distant. However, recent advances in vision and language methods have made incredible progress in closely related areas. This is significant because a robot interpreting a natural-language navigation instruction on the basis of what it sees is carrying out a vision and language process that is similar to Visual Question Answering. Both tasks can be interpreted as visually grounded sequence-to-sequence translation problems, and many of the same methods are applicable. To enable and encourage the application of vision and language methods to the problem of interpreting visually-grounded navigation instructions, we present the Matterport3D Simulator -- a large-scale reinforcement learning environment based on real imagery. Using this simulator, which can in future support a range of embodied vision and language tasks, we provide the first benchmark dataset for visually-grounded natural language navigation in real buildings -- the Room-to-Room (R2R) dataset.
 
+### 论文摘要（中文翻译）
+
+> 在杰森一家卡通系列想象由一群细心的机器人助手介导的休闲生活之前，能够执行自然语言指令的机器人一直是一个梦想。这是一个依然遥不可及的梦想。然而，视觉和语言方法的最新进展在密切相关的领域取得了令人难以置信的进展。这很重要，因为机器人根据所看到的内容解释自然语言导航指令，正在执行类似于视觉问答的视觉和语言过程。这两个任务都可以解释为基于视觉的序列到序列的翻译问题，并且许多相同的方法都是适用的。为了实现并鼓励应用视觉和语言方法来解决基于视觉的导航指令的解释问题，我们推出了 Matterport3D 模拟器——一个基于真实图像的大规模强化学习环境。使用这个模拟器（未来可以支持一系列具体视觉和语言任务），我们为真实建筑中基于视觉的自然语言导航提供了第一个基准数据集——房间到房间（R2R）数据集。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> To enable and encourage the application of vision and language methods to the problem of interpreting visually-grounded navigation instructions, we present the Matterport3D Simulator -- a large-scale reinforcement learning environment based on real imagery.
+> **English** — To enable and encourage the application of vision and language methods to the problem of interpreting visually-grounded navigation instructions, we present the Matterport3D Simulator -- a large-scale reinforcement learning environment based on real imagery.
+>
+> **中文** — 为了实现并鼓励应用视觉和语言方法来解决基于视觉的导航指令的解释问题，我们推出了 Matterport3D 模拟器——一个基于真实图像的大规模强化学习环境。
 
-> Using this simulator, which can in future support a range of embodied vision and language tasks, we provide the first benchmark dataset for visually-grounded natural language navigation in real buildings -- the Room-to-Room (R2R) dataset.
+> **English** — Using this simulator, which can in future support a range of embodied vision and language tasks, we provide the first benchmark dataset for visually-grounded natural language navigation in real buildings -- the Room-to-Room (R2R) dataset.
+>
+> **中文** — 使用这个模拟器（未来可以支持一系列具体视觉和语言任务），我们为真实建筑中基于视觉的自然语言导航提供了第一个基准数据集——房间到房间（R2R）数据集。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

@@ -1,6 +1,11 @@
 # VisualBERT: A Simple and Performant Baseline for Vision and Language
 
-> `visualbert` · 2019 · `vlm` · `major` · 本轮调研补充节点
+> `visualbert` · 2019 · `vlm` · `major`
+
+## 标题对照
+
+- **English** — VisualBERT: A Simple and Performant Baseline for Vision and Language
+- **中文** — VisualBERT：视觉和语言的简单且高性能的基准
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We propose VisualBERT, a simple and flexible framework for modeling a broad range of vision-and-language tasks.
+> **English** — We propose VisualBERT, a simple and flexible framework for modeling a broad range of vision-and-language tasks.
+>
+> **中文** — 我们提出了 VisualBERT，这是一个简单而灵活的框架，用于对广泛的视觉和语言任务进行建模。
 
-> VisualBERT consists of a stack of Transformer layers that implicitly align elements of an input text and regions in an associated input image with self-attention.
+> **English** — VisualBERT consists of a stack of Transformer layers that implicitly align elements of an input text and regions in an associated input image with self-attention.
+>
+> **中文** — VisualBERT 由一堆 Transformer 层组成，这些层通过自注意力隐式对齐输入文本的元素和相关输入图像中的区域。
 
 ### 论文摘要（英文原文）
 
 > We propose VisualBERT, a simple and flexible framework for modeling a broad range of vision-and-language tasks. VisualBERT consists of a stack of Transformer layers that implicitly align elements of an input text and regions in an associated input image with self-attention. We further propose two visually-grounded language model objectives for pre-training VisualBERT on image caption data. Experiments on four vision-and-language tasks including VQA, VCR, NLVR2, and Flickr30K show that VisualBERT outperforms or rivals with state-of-the-art models while being significantly simpler. Further analysis demonstrates that VisualBERT can ground elements of language to image regions without any explicit supervision and is even sensitive to syntactic relationships, tracking, for example, associations between verbs and image regions corresponding to their arguments.
 
+### 论文摘要（中文翻译）
+
+> 我们提出了 VisualBERT，这是一个简单而灵活的框架，用于对广泛的视觉和语言任务进行建模。 VisualBERT 由一堆 Transformer 层组成，这些层通过自注意力隐式对齐输入文本的元素和相关输入图像中的区域。我们进一步提出了两个基于视觉的语言模型目标，用于在图像标题数据上预训练 VisualBERT。对 VQA、VCR、NLVR2 和 Flickr30K 等四种视觉和语言任务的实验表明，VisualBERT 的性能优于或与最先进的模型相媲美，同时显着简单。进一步的分析表明，VisualBERT 可以在没有任何明确监督的情况下将语言元素融入图像区域，甚至对句法关系敏感，跟踪例如动词和与其参数相对应的图像区域之间的关联。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Experiments on four vision-and-language tasks including VQA, VCR, NLVR2, and Flickr30K show that VisualBERT outperforms or rivals with state-of-the-art models while being significantly simpler.
+> **English** — Experiments on four vision-and-language tasks including VQA, VCR, NLVR2, and Flickr30K show that VisualBERT outperforms or rivals with state-of-the-art models while being significantly simpler.
+>
+> **中文** — 对 VQA、VCR、NLVR2 和 Flickr30K 等四种视觉和语言任务的实验表明，VisualBERT 的性能优于或与最先进的模型相媲美，同时显着简单。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

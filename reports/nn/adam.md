@@ -1,6 +1,11 @@
 # Adam: A Method for Stochastic Optimization
 
-> `adam` · 2015 · `nn` · `milestone` · 本轮调研补充节点
+> `adam` · 2015 · `nn` · `milestone`
+
+## 标题对照
+
+- **English** — Adam: A Method for Stochastic Optimization
+- **中文** — Adam：随机优化的方法
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments.
+> **English** — We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments.
+>
+> **中文** — 我们引入 Adam，一种基于低阶矩自适应估计的随机目标函数一阶梯度优化算法。
 
-> Finally, we discuss AdaMax, a variant of Adam based on the infinity norm.
+> **English** — Finally, we discuss AdaMax, a variant of Adam based on the infinity norm.
+>
+> **中文** — 最后，我们讨论 AdaMax，它是 Adam 基于无穷范数的变体。
 
 ### 论文摘要（英文原文）
 
 > We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments. The method is straightforward to implement, is computationally efficient, has little memory requirements, is invariant to diagonal rescaling of the gradients, and is well suited for problems that are large in terms of data and/or parameters. The method is also appropriate for non-stationary objectives and problems with very noisy and/or sparse gradients. The hyper-parameters have intuitive interpretations and typically require little tuning. Some connections to related algorithms, on which Adam was inspired, are discussed. We also analyze the theoretical convergence properties of the algorithm and provide a regret bound on the convergence rate that is comparable to the best known results under the online convex optimization framework. Empirical results demonstrate that Adam works well in practice and compares favorably to other stochastic optimization methods. Finally, we discuss AdaMax, a variant of Adam based on the infinity norm.
 
+### 论文摘要（中文翻译）
+
+> 我们引入 Adam，一种基于低阶矩自适应估计的随机目标函数一阶梯度优化算法。该方法实现简单，计算效率高，内存需求小，对梯度的对角线重新缩放具有不变性，并且非常适合数据和/或参数较大的问题。该方法还适用于非平稳目标以及具有非常嘈杂和/或稀疏梯度的问题。超参数具有直观的解释，通常需要很少的调整。讨论了 Adam 受到启发的与相关算法的一些联系。我们还分析了该算法的理论收敛特性，并提供了收敛速度的遗憾界限，该收敛速度与在线凸优化框架下的最佳已知结果相当。实证结果表明 Adam 在实践中效果良好，并且与其他随机优化方法相比具有优势。最后，我们讨论 AdaMax，它是 Adam 基于无穷范数的变体。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Empirical results demonstrate that Adam works well in practice and compares favorably to other stochastic optimization methods.
+> **English** — Empirical results demonstrate that Adam works well in practice and compares favorably to other stochastic optimization methods.
+>
+> **中文** — 实证结果表明 Adam 在实践中效果良好，并且与其他随机优化方法相比具有优势。
 
-> Finally, we discuss AdaMax, a variant of Adam based on the infinity norm.
+> **English** — Finally, we discuss AdaMax, a variant of Adam based on the infinity norm.
+>
+> **中文** — 最后，我们讨论 AdaMax，它是 Adam 基于无穷范数的变体。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

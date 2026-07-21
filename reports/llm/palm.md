@@ -1,6 +1,11 @@
 # PaLM: Scaling Language Modeling with Pathways
 
-> `palm` · 2022 · `llm` · `major` · 本轮调研补充节点
+> `palm` · 2022 · `llm` · `major`
+
+## 标题对照
+
+- **English** — PaLM: Scaling Language Modeling with Pathways
+- **中文** — PaLM：通过路径扩展语言建模
 
 ## 一句话定位
 
@@ -18,23 +23,37 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> To further our understanding of the impact of scale on few-shot learning, we trained a 540-billion parameter, densely activated, Transformer language model, which we call Pathways Language Model PaLM.
+> **English** — To further our understanding of the impact of scale on few-shot learning, we trained a 540-billion parameter, densely activated, Transformer language model, which we call Pathways Language Model PaLM.
+>
+> **中文** — 为了进一步了解规模对小样本学习的影响，我们训练了一个包含 5400 亿个参数的密集激活 Transformer 语言模型，我们将其称为 Pathways 语言模型 PaLM。
 
-> We trained PaLM on 6144 TPU v4 chips using Pathways, a new ML system which enables highly efficient training across multiple TPU Pods.
+> **English** — We trained PaLM on 6144 TPU v4 chips using Pathways, a new ML system which enables highly efficient training across multiple TPU Pods.
+>
+> **中文** — 我们使用 Pathways 在 6144 TPU v4 芯片上训练 PaLM，Pathways 是一种新的 ML 系统，可以跨多个 TPU Pod 进行高效训练。
 
 ### 论文摘要（英文原文）
 
 > Large language models have been shown to achieve remarkable performance across a variety of natural language tasks using few-shot learning, which drastically reduces the number of task-specific training examples needed to adapt the model to a particular application. To further our understanding of the impact of scale on few-shot learning, we trained a 540-billion parameter, densely activated, Transformer language model, which we call Pathways Language Model PaLM. We trained PaLM on 6144 TPU v4 chips using Pathways, a new ML system which enables highly efficient training across multiple TPU Pods. We demonstrate continued benefits of scaling by achieving state-of-the-art few-shot learning results on hundreds of language understanding and generation benchmarks. On a number of these tasks, PaLM 540B achieves breakthrough performance, outperforming the finetuned state-of-the-art on a suite of multi-step reasoning tasks, and outperforming average human performance on the recently released BIG-bench benchmark. A significant number of BIG-bench tasks showed discontinuous improvements from model scale, meaning that performance steeply increased as we scaled to our largest model. PaLM also has strong capabilities in multilingual tasks and source code generation, which we demonstrate on a wide array of benchmarks. We additionally provide a comprehensive analysis on bias and toxicity, and study the extent of training data memorization with respect to model scale. Finally, we discuss the ethical considerations related to large language models and discuss potential mitigation strategies.
 
+### 论文摘要（中文翻译）
+
+> 大型语言模型已被证明可以使用少量学习在各种自然语言任务中实现卓越的性能，这大大减少了使模型适应特定应用程序所需的特定于任务的训练示例的数量。为了进一步了解规模对小样本学习的影响，我们训练了一个包含 5400 亿个参数的密集激活 Transformer 语言模型，我们将其称为 Pathways 语言模型 PaLM。我们使用 Pathways 在 6144 TPU v4 芯片上训练 PaLM，Pathways 是一种新的 ML 系统，可以跨多个 TPU Pod 进行高效训练。我们通过在数百种语言理解和生成基准上实现最先进的几次学习结果，展示了扩展的持续优势。在其中许多任务中，PaLM 540B 实现了突破性的性能，在一系列多步骤推理任务上超越了经过微调的最先进技术，并在最近发布的 BIG-bench 基准测试中超越了人类的平均表现。大量 BIG-bench 任务显示出模型规模的不连续改进，这意味着当我们扩展到最大的模型时，性能急剧提高。 PaLM 在多语言任务和源代码生成方面也具有强大的能力，我们在广泛的基准测试中证明了这一点。我们还提供了对偏差和毒性的全面分析，并研究了模型规模的训练数据记忆程度。最后，我们讨论与大型语言模型相关的道德考虑因素，并讨论潜在的缓解策略。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Large language models have been shown to achieve remarkable performance across a variety of natural language tasks using few-shot learning, which drastically reduces the number of task-specific training examples needed to adapt the model to a particular application.
+> **English** — Large language models have been shown to achieve remarkable performance across a variety of natural language tasks using few-shot learning, which drastically reduces the number of task-specific training examples needed to adapt the model to a particular application.
+>
+> **中文** — 大型语言模型已被证明可以使用少量学习在各种自然语言任务中实现卓越的性能，这大大减少了使模型适应特定应用程序所需的特定于任务的训练示例的数量。
 
-> We demonstrate continued benefits of scaling by achieving state-of-the-art few-shot learning results on hundreds of language understanding and generation benchmarks.
+> **English** — We demonstrate continued benefits of scaling by achieving state-of-the-art few-shot learning results on hundreds of language understanding and generation benchmarks.
+>
+> **中文** — 我们通过在数百种语言理解和生成基准上实现最先进的几次学习结果，展示了扩展的持续优势。
 
-> On a number of these tasks, PaLM 540B achieves breakthrough performance, outperforming the finetuned state-of-the-art on a suite of multi-step reasoning tasks, and outperforming average human performance on the recently released BIG-bench benchmark.
+> **English** — On a number of these tasks, PaLM 540B achieves breakthrough performance, outperforming the finetuned state-of-the-art on a suite of multi-step reasoning tasks, and outperforming average human performance on the recently released BIG-bench benchmark.
+>
+> **中文** — 在其中许多任务中，PaLM 540B 实现了突破性的性能，在一系列多步骤推理任务上超越了经过微调的最先进技术，并在最近发布的 BIG-bench 基准测试中超越了人类的平均表现。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

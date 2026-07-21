@@ -1,6 +1,11 @@
 # Towards Learning a Generalist Model for Embodied Navigation
 
-> `navillm` · 2024 · `vln` · `major` · 本轮调研补充节点
+> `navillm` · 2024 · `vln` · `major`
+
+## 标题对照
+
+- **English** — Towards Learning a Generalist Model for Embodied Navigation
+- **中文** — 学习具体化导航的通才模型
 
 ## 一句话定位
 
@@ -18,23 +23,37 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Drawing on this, we propose the first generalist model for embodied navigation, NaviLLM.
+> **English** — Drawing on this, we propose the first generalist model for embodied navigation, NaviLLM.
+>
+> **中文** — 以此为基础，我们提出了第一个实体导航通用模型 NaviLLM。
 
-> We conduct extensive experiments to evaluate the performance and generalizability of our model.
+> **English** — We conduct extensive experiments to evaluate the performance and generalizability of our model.
+>
+> **中文** — 我们进行了大量的实验来评估我们模型的性能和通用性。
 
-> Moreover, our model also demonstrates strong generalizability and presents impressive results on unseen tasks, e.g., embodied question answering and 3D captioning.
+> **English** — Moreover, our model also demonstrates strong generalizability and presents impressive results on unseen tasks, e.g., embodied question answering and 3D captioning.
+>
+> **中文** — 此外，我们的模型还表现出很强的通用性，并在看不见的任务上呈现出令人印象深刻的结果，例如，具体问题回答和 3D 字幕。
 
 ### 论文摘要（英文原文）
 
 > Building a generalist agent that can interact with the world is the intriguing target of AI systems, thus spurring the research for embodied navigation, where an agent is required to navigate according to instructions or respond to queries. Despite the major progress attained, previous works primarily focus on task-specific agents and lack generalizability to unseen scenarios. Recently, LLMs have presented remarkable capabilities across various fields, and provided a promising opportunity for embodied navigation. Drawing on this, we propose the first generalist model for embodied navigation, NaviLLM. It adapts LLMs to embodied navigation by introducing schema-based instruction. The schema-based instruction flexibly casts various tasks into generation problems, thereby unifying a wide range of tasks. This approach allows us to integrate diverse data sources from various datasets into the training, equipping NaviLLM with a wide range of capabilities required by embodied navigation. We conduct extensive experiments to evaluate the performance and generalizability of our model. The experimental results demonstrate that our unified model achieves state-of-the-art performance on CVDN, SOON, and ScanQA. Specifically, it surpasses the previous stats-of-the-art method by a significant margin of 29% in goal progress on CVDN. Moreover, our model also demonstrates strong generalizability and presents impressive results on unseen tasks, e.g., embodied question answering and 3D captioning.
 
+### 论文摘要（中文翻译）
+
+> 构建一个可以与世界交互的多面手智能体是人工智能系统的有趣目标，从而刺激了对实体导航的研究，其中智能体需要根据指令进行导航或响应查询。尽管取得了重大进展，但以前的工作主要集中在特定于任务的代理上，缺乏对未见过的场景的概括性。最近，法学硕士在各个领域展现了卓越的能力，并为体现导航提供了有前途的机会。以此为基础，我们提出了第一个实体导航通用模型 NaviLLM。它通过引入基于模式的教学使法学硕士适应具体导航。基于模式的指令灵活地将各种任务转化为生成问题，从而统一了广泛的任务。这种方法使我们能够将来自不同数据集的不同数据源集成到训练中，为 NaviLLM 配备体现导航所需的广泛功能。我们进行了大量的实验来评估我们模型的性能和通用性。实验结果表明，我们的统一模型在 CVDN、SOON 和 ScanQA 上实现了最先进的性能。具体来说，它在 CVDN 上的目标进度显着超过了之前最先进的统计方法 29%。此外，我们的模型还表现出很强的通用性，并在看不见的任务上呈现出令人印象深刻的结果，例如，具体问题回答和 3D 字幕。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> The experimental results demonstrate that our unified model achieves state-of-the-art performance on CVDN, SOON, and ScanQA.
+> **English** — The experimental results demonstrate that our unified model achieves state-of-the-art performance on CVDN, SOON, and ScanQA.
+>
+> **中文** — 实验结果表明，我们的统一模型在 CVDN、SOON 和 ScanQA 上实现了最先进的性能。
 
-> Specifically, it surpasses the previous stats-of-the-art method by a significant margin of 29% in goal progress on CVDN.
+> **English** — Specifically, it surpasses the previous stats-of-the-art method by a significant margin of 29% in goal progress on CVDN.
+>
+> **中文** — 具体来说，它在 CVDN 上的目标进度显着超过了之前最先进的统计方法 29%。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

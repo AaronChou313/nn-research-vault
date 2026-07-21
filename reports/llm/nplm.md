@@ -1,6 +1,11 @@
 # A Neural Probabilistic Language Model
 
-> `nplm` · 2003 · `llm` · `milestone` · 原始脉络节点
+> `nplm` · 2003 · `llm` · `milestone`
+
+## 标题对照
+
+- **English** — A Neural Probabilistic Language Model
+- **中文** — 神经概率语言模型
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

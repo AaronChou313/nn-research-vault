@@ -1,6 +1,11 @@
 # BEVBert: Multimodal Map Pre-training for Language-guided Navigation
 
-> `bevbert` · 2023 · `vln` · `major` · 本轮调研补充节点
+> `bevbert` · 2023 · `vln` · `major`
+
+## 标题对照
+
+- **English** — BEVBert: Multimodal Map Pre-training for Language-guided Navigation
+- **中文** — BEVert：语言引导导航的多模式地图预训练
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Thus, we propose a new map-based pre-training paradigm that is spatial-aware for use in VLN.
+> **English** — Thus, we propose a new map-based pre-training paradigm that is spatial-aware for use in VLN.
+>
+> **中文** — 因此，我们提出了一种新的基于地图的预训练范式，该范式具有空间感知能力，可用于 VLN。
 
-> Then, based on the hybrid map, we devise a pre-training framework to learn a multimodal map representation, which enhances spatial-aware cross-modal reasoning thereby facilitating the language-guided navigation goal.
+> **English** — Then, based on the hybrid map, we devise a pre-training framework to learn a multimodal map representation, which enhances spatial-aware cross-modal reasoning thereby facilitating the language-guided navigation goal.
+>
+> **中文** — 然后，基于混合地图，我们设计了一个预训练框架来学习多模态地图表示，这增强了空间感知的跨模态推理，从而促进了语言引导的导航目标。
 
 ### 论文摘要（英文原文）
 
 > Large-scale pre-training has shown promising results on the vision-and-language navigation (VLN) task. However, most existing pre-training methods employ discrete panoramas to learn visual-textual associations. This requires the model to implicitly correlate incomplete, duplicate observations within the panoramas, which may impair an agent's spatial understanding. Thus, we propose a new map-based pre-training paradigm that is spatial-aware for use in VLN. Concretely, we build a local metric map to explicitly aggregate incomplete observations and remove duplicates, while modeling navigation dependency in a global topological map. This hybrid design can balance the demand of VLN for both short-term reasoning and long-term planning. Then, based on the hybrid map, we devise a pre-training framework to learn a multimodal map representation, which enhances spatial-aware cross-modal reasoning thereby facilitating the language-guided navigation goal. Extensive experiments demonstrate the effectiveness of the map-based pre-training route for VLN, and the proposed method achieves state-of-the-art on four VLN benchmarks.
 
+### 论文摘要（中文翻译）
+
+> 大规模预训练在视觉和语言导航（VLN）任务上显示出了有希望的结果。然而，大多数现有的预训练方法都采用离散全景来学习视觉文本关联。这要求模型隐式关联全景图中不完整、重复的观察结果，这可能会损害智能体的空间理解。因此，我们提出了一种新的基于地图的预训练范式，该范式具有空间感知能力，可用于 VLN。具体来说，我们构建了一个局部度量地图来显式聚合不完整的观察结果并删除重复项，同时在全局拓扑地图中对导航依赖性进行建模。这种混合设计可以平衡 VLN 对短期推理和长期规划的需求。然后，基于混合地图，我们设计了一个预训练框架来学习多模态地图表示，这增强了空间感知的跨模态推理，从而促进了语言引导的导航目标。大量实验证明了基于地图的 VLN 预训练路线的有效性，并且所提出的方法在四个 VLN 基准上达到了最先进的水平。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Extensive experiments demonstrate the effectiveness of the map-based pre-training route for VLN, and the proposed method achieves state-of-the-art on four VLN benchmarks.
+> **English** — Extensive experiments demonstrate the effectiveness of the map-based pre-training route for VLN, and the proposed method achieves state-of-the-art on four VLN benchmarks.
+>
+> **中文** — 大量实验证明了基于地图的 VLN 预训练路线的有效性，并且所提出的方法在四个 VLN 基准上达到了最先进的水平。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

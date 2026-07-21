@@ -1,6 +1,11 @@
 # VQA: Visual Question Answering
 
-> `vqa` · 2015 · `vlm` · `benchmark` · 原始脉络节点
+> `vqa` · 2015 · `vlm` · `benchmark`
+
+## 标题对照
+
+- **English** — VQA: Visual Question Answering
+- **中文** — VQA：视觉问答
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We propose the task of free-form and open-ended Visual Question Answering (VQA).
+> **English** — We propose the task of free-form and open-ended Visual Question Answering (VQA).
+>
+> **中文** — 我们提出了自由形式和开放式的视觉问答（VQA）任务。
 
 ### 论文摘要（英文原文）
 
 > We propose the task of free-form and open-ended Visual Question Answering (VQA). Given an image and a natural language question about the image, the task is to provide an accurate natural language answer. Mirroring real-world scenarios, such as helping the visually impaired, both the questions and answers are open-ended. Visual questions selectively target different areas of an image, including background details and underlying context. As a result, a system that succeeds at VQA typically needs a more detailed understanding of the image and complex reasoning than a system producing generic image captions. Moreover, VQA is amenable to automatic evaluation, since many open-ended answers contain only a few words or a closed set of answers that can be provided in a multiple-choice format. We provide a dataset containing ~0.25M images, ~0.76M questions, and ~10M answers (www.visualqa.org), and discuss the information it provides. Numerous baselines and methods for VQA are provided and compared with human performance. Our VQA demo is available on CloudCV (http://cloudcv.org/vqa).
 
+### 论文摘要（中文翻译）
+
+> 我们提出了自由形式和开放式的视觉问答（VQA）任务。给定图像和有关该图像的自然语言问题，任务是提供准确的自然语言答案。反映现实世界的场景，例如帮助视障人士，问题和答案都是开放式的。视觉问题有选择地针对图像的不同区域，包括背景细节和底层上下文。因此，与生成通用图像说明的系统相比，在 VQA 方面取得成功的系统通常需要对图像有更详细的理解和复杂的推理。此外，VQA 适合自动评估，因为许多开放式答案仅包含几个单词或一组可以以多项选择格式提供的封闭答案。我们提供了一个包含约 25 万张图像、约 0.76 万个问题和约 1000 万个答案的数据集 (www.visualqa.org)，并讨论了它提供的信息。提供了许多 VQA 基线和方法，并与人类表现进行比较。我们的 VQA 演示可在 CloudCV (http://cloudcv.org/vqa) 上获取。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Numerous baselines and methods for VQA are provided and compared with human performance.
+> **English** — Numerous baselines and methods for VQA are provided and compared with human performance.
+>
+> **中文** — 提供了许多 VQA 基线和方法，并与人类表现进行比较。
 
-> Our VQA demo is available on CloudCV (http://cloudcv.org/vqa).
+> **English** — Our VQA demo is available on CloudCV (http://cloudcv.org/vqa).
+>
+> **中文** — 我们的 VQA 演示可在 CloudCV (http://cloudcv.org/vqa) 上获取。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

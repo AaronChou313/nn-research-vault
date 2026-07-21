@@ -1,6 +1,11 @@
 # Neural Networks and Physical Systems with Emergent Collective Computational Abilities
 
-> `hopfield` · 1982 · `nn` · `major` · 原始脉络节点
+> `hopfield` · 1982 · `nn` · `major`
+
+## 标题对照
+
+- **English** — Neural Networks and Physical Systems with Emergent Collective Computational Abilities
+- **中文** — 具有突发集体计算能力的神经网络和物理系统
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

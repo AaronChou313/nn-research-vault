@@ -1,6 +1,11 @@
 # PaLM-E: An Embodied Multimodal Language Model
 
-> `palme` · 2023 · `vla` · `major` · 原始脉络节点
+> `palme` · 2023 · `vla` · `major`
+
+## 标题对照
+
+- **English** — PaLM-E: An Embodied Multimodal Language Model
+- **中文** — PaLM-E：一种具体的多模态语言模型
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We propose embodied language models to directly incorporate real-world continuous sensor modalities into language models and thereby establish the link between words and percepts.
+> **English** — We propose embodied language models to directly incorporate real-world continuous sensor modalities into language models and thereby establish the link between words and percepts.
+>
+> **中文** — 我们提出体现语言模型，将现实世界的连续传感器模态直接纳入语言模型中，从而建立单词和感知之间的联系。
 
-> We train these encodings end-to-end, in conjunction with a pre-trained large language model, for multiple embodied tasks including sequential robotic manipulation planning, visual question answering, and captioning.
+> **English** — We train these encodings end-to-end, in conjunction with a pre-trained large language model, for multiple embodied tasks including sequential robotic manipulation planning, visual question answering, and captioning.
+>
+> **中文** — 我们结合预先训练的大型语言模型对这些编码进行端到端训练，以执行多种具体任务，包括顺序机器人操作规划、视觉问答和字幕。
 
 ### 论文摘要（英文原文）
 
 > Large language models excel at a wide range of complex tasks. However, enabling general inference in the real world, e.g., for robotics problems, raises the challenge of grounding. We propose embodied language models to directly incorporate real-world continuous sensor modalities into language models and thereby establish the link between words and percepts. Input to our embodied language model are multi-modal sentences that interleave visual, continuous state estimation, and textual input encodings. We train these encodings end-to-end, in conjunction with a pre-trained large language model, for multiple embodied tasks including sequential robotic manipulation planning, visual question answering, and captioning. Our evaluations show that PaLM-E, a single large embodied multimodal model, can address a variety of embodied reasoning tasks, from a variety of observation modalities, on multiple embodiments, and further, exhibits positive transfer: the model benefits from diverse joint training across internet-scale language, vision, and visual-language domains. Our largest model, PaLM-E-562B with 562B parameters, in addition to being trained on robotics tasks, is a visual-language generalist with state-of-the-art performance on OK-VQA, and retains generalist language capabilities with increasing scale.
 
+### 论文摘要（中文翻译）
+
+> 大型语言模型擅长处理各种复杂的任务。然而，在现实世界中实现一般推理（例如机器人问题）会带来基础的挑战。我们提出体现语言模型，将现实世界的连续传感器模态直接纳入语言模型中，从而建立单词和感知之间的联系。我们的具体语言模型的输入是多模态句子，它们交织视觉、连续状态估计和文本输入编码。我们结合预先训练的大型语言模型对这些编码进行端到端训练，以执行多种具体任务，包括顺序机器人操作规划、视觉问答和字幕。我们的评估表明，PaLM-E，一个单一的大型具身多模态模型，可以在多个实施例上从各种观察模式解决各种具身推理任务，并且进一步表现出正迁移：该模型受益于跨互联网规模语言、视觉和视觉语言领域的多样化联合训练。我们最大的模型 PaLM-E-562B 具有 562B 参数，除了接受过机器人任务训练之外，还是一个视觉语言通才，在 OK-VQA 上具有最先进的性能，并且随着规模的增加保留了通才语言能力。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Our evaluations show that PaLM-E, a single large embodied multimodal model, can address a variety of embodied reasoning tasks, from a variety of observation modalities, on multiple embodiments, and further, exhibits positive transfer: the model benefits from diverse joint training across internet-scale language, vision, and visual-language domains.
+> **English** — Our evaluations show that PaLM-E, a single large embodied multimodal model, can address a variety of embodied reasoning tasks, from a variety of observation modalities, on multiple embodiments, and further, exhibits positive transfer: the model benefits from diverse joint training across internet-scale language, vision, and visual-language domains.
+>
+> **中文** — 我们的评估表明，PaLM-E，一个单一的大型具身多模态模型，可以在多个实施例上从各种观察模式解决各种具身推理任务，并且进一步表现出正迁移：该模型受益于跨互联网规模语言、视觉和视觉语言领域的多样化联合训练。
 
-> Our largest model, PaLM-E-562B with 562B parameters, in addition to being trained on robotics tasks, is a visual-language generalist with state-of-the-art performance on OK-VQA, and retains generalist language capabilities with increasing scale.
+> **English** — Our largest model, PaLM-E-562B with 562B parameters, in addition to being trained on robotics tasks, is a visual-language generalist with state-of-the-art performance on OK-VQA, and retains generalist language capabilities with increasing scale.
+>
+> **中文** — 我们最大的模型 PaLM-E-562B 具有 562B 参数，除了接受过机器人任务训练之外，还是一个视觉语言通才，在 OK-VQA 上具有最先进的性能，并且随着规模的增加保留了通才语言能力。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

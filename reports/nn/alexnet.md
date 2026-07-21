@@ -1,6 +1,11 @@
 # ImageNet Classification with Deep Convolutional Neural Networks
 
-> `alexnet` · 2012 · `nn` · `milestone` · 原始脉络节点
+> `alexnet` · 2012 · `nn` · `milestone`
+
+## 标题对照
+
+- **English** — ImageNet Classification with Deep Convolutional Neural Networks
+- **中文** — 使用深度卷积神经网络进行 ImageNet 分类
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@ GPU、ReLU 与 Dropout 带来 ImageNet 压倒性胜利。
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

@@ -1,6 +1,11 @@
 # Dream to Control: Learning Behaviors by Latent Imagination
 
-> `dreamer` · 2020 · `wm` · `milestone` · 原始脉络节点
+> `dreamer` · 2020 · `wm` · `milestone`
+
+## 标题对照
+
+- **English** — Dream to Control: Learning Behaviors by Latent Imagination
+- **中文** — 控制梦想：通过潜在想象力学习行为
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We present Dreamer, a reinforcement learning agent that solves long-horizon tasks from images purely by latent imagination.
+> **English** — We present Dreamer, a reinforcement learning agent that solves long-horizon tasks from images purely by latent imagination.
+>
+> **中文** — 我们推出了 Dreamer，一种强化学习代理，它纯粹通过潜在想象力解决图像中的长期任务。
 
 ### 论文摘要（英文原文）
 
 > Learned world models summarize an agent's experience to facilitate learning complex behaviors. While learning world models from high-dimensional sensory inputs is becoming feasible through deep learning, there are many potential ways for deriving behaviors from them. We present Dreamer, a reinforcement learning agent that solves long-horizon tasks from images purely by latent imagination. We efficiently learn behaviors by propagating analytic gradients of learned state values back through trajectories imagined in the compact state space of a learned world model. On 20 challenging visual control tasks, Dreamer exceeds existing approaches in data-efficiency, computation time, and final performance.
 
+### 论文摘要（中文翻译）
+
+> 学习世界模型总结了代理的经验，以促进学习复杂的行为。虽然通过深度学习从高维感官输入学习世界模型变得可行，但有许多潜在的方法可以从中导出行为。我们推出了 Dreamer，一种强化学习代理，它纯粹通过潜在想象力解决图像中的长期任务。我们通过将学习状态值的分析梯度传播回学习世界模型的紧凑状态空间中想象的轨迹来有效地学习行为。在 20 项具有挑战性的视觉控制任务中，Dreamer 在数据效率、计算时间和最终性能方面超越了现有方法。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> We efficiently learn behaviors by propagating analytic gradients of learned state values back through trajectories imagined in the compact state space of a learned world model.
+> **English** — We efficiently learn behaviors by propagating analytic gradients of learned state values back through trajectories imagined in the compact state space of a learned world model.
+>
+> **中文** — 我们通过将学习状态值的分析梯度传播回学习世界模型的紧凑状态空间中想象的轨迹来有效地学习行为。
 
-> On 20 challenging visual control tasks, Dreamer exceeds existing approaches in data-efficiency, computation time, and final performance.
+> **English** — On 20 challenging visual control tasks, Dreamer exceeds existing approaches in data-efficiency, computation time, and final performance.
+>
+> **中文** — 在 20 项具有挑战性的视觉控制任务中，Dreamer 在数据效率、计算时间和最终性能方面超越了现有方法。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

@@ -1,6 +1,11 @@
 # VLN-BERT: A Recurrent Vision-and-Language BERT for Navigation
 
-> `vlnbert` · 2019 · `vln` · `improvement` · 原始脉络节点
+> `vlnbert` · 2019 · `vln` · `improvement`
+
+## 标题对照
+
+- **English** — VLN-BERT: A Recurrent Vision-and-Language BERT for Navigation
+- **中文** — VLN-BERT：用于导航的循环视觉和语言 BERT
 
 ## 一句话定位
 
@@ -10,7 +15,7 @@
 
 该工作位于视觉语言导航路线，必须把自然语言指令、第一视角观测、空间记忆和序列动作闭环起来。 在这项工作出现时，现有方法仍受表示、训练稳定性、数据规模、跨模态接口或闭环决策中的一项或多项约束。作者关注的不是孤立的榜单提升，而是能否通过新的模型结构、训练目标、数据组织或推理过程改变这一约束。
 
-论文作者：Leonardo F. Calderón、Leonardo A. Pachón。
+论文作者：Yicong Hong、Qi Wu、Yuankai Qi、Cristian Rodriguez-Opazo、Stephen Gould。
 
 ## 核心方法
 
@@ -18,21 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> For the natural situation of illumination by incoherent (sun)light, the relevance of these vibrations is analyzed here for light-harvesting vibronic prototype dimers.
+> **English** — In this paper we propose a recurrent BERT model that is time-aware for use in VLN.
+>
+> **中文** — 在本文中，我们提出了一种用于 VLN 的时间感知循环 BERT 模型。
 
-> The detailed analysis of the density matrix dynamics reveals that the inclusion of the intramolecular vibrational modes reinforce up to one order of magnitude the exciton coherence and may increase the populations of lowest energy single exciton states, as well as populations and coherences in the site basis.
+> **English** — Through extensive experiments on R2R and REVERIE we demonstrate that our model can replace more complex encoder-decoder models to achieve state-of-the-art results.
+>
+> **中文** — 通过对 R2R 和 REVERIE 的大量实验，我们证明我们的模型可以取代更复杂的编码器-解码器模型，以实现最先进的结果。
 
 ### 论文摘要（英文原文）
 
-> Experimental and theoretical evidence point out to the crucial role of specific resonant intramolecular vibrational modes in the interpretation of long-lived coherences observed in two-dimensional spectra of some natural and synthetic light harvesting complexes. For the natural situation of illumination by incoherent (sun)light, the relevance of these vibrations is analyzed here for light-harvesting vibronic prototype dimers. The detailed analysis of the density matrix dynamics reveals that the inclusion of the intramolecular vibrational modes reinforce up to one order of magnitude the exciton coherence and may increase the populations of lowest energy single exciton states, as well as populations and coherences in the site basis. In sharp contrast to the case of initial-state preparation by coherent (laser)light-sources, the initial thermal state of the local vibrational modes, as well as that of the anti-correlated mode, evolves devoid of non-classical correlations as confirmed by the absence of negative values of its phase-space quasi-probability distribution at all times. Therefore, not only the long-lived coherences observed in two-dimensional spectra are induced by the coherent character of pulsed laser sources, but it is unambiguously shown here that the non-classical character generally assigned to the anti-correlated vibrational mode also comes as the result of the preparation of the initial state by coherent pulsed laser sources.
+> Accuracy of many visiolinguistic tasks has benefited significantly from the application of vision-and-language(V&L) BERT. However, its application for the task of vision-and-language navigation (VLN) remains limited. One reason for this is the difficulty adapting the BERT architecture to the partially observable Markov decision process present in VLN, requiring history-dependent attention and decision making. In this paper we propose a recurrent BERT model that is time-aware for use in VLN. Specifically, we equip the BERT model with a recurrent function that maintains cross-modal state information for the agent. Through extensive experiments on R2R and REVERIE we demonstrate that our model can replace more complex encoder-decoder models to achieve state-of-the-art results. Moreover, our approach can be generalised to other transformer-based architectures, supports pre-training, and is capable of solving navigation and referring expression tasks simultaneously.
+
+### 论文摘要（中文翻译）
+
+> 视觉和语言 (V&L) BERT 的应用显着提高了许多视觉语言任务的准确性。然而，它在视觉和语言导航（VLN）任务中的应用仍然有限。原因之一是 BERT 架构很难适应 VLN 中存在的部分可观察马尔可夫决策过程，需要依赖于历史的注意力和决策。在本文中，我们提出了一种用于 VLN 的时间感知循环 BERT 模型。具体来说，我们为 BERT 模型配备了一个循环函数，用于维护代理的跨模式状态信息。通过对 R2R 和 REVERIE 的大量实验，我们证明我们的模型可以取代更复杂的编码器-解码器模型，以实现最先进的结果。此外，我们的方法可以推广到其他基于 Transformer 的架构，支持预训练，并且能够同时解决导航和引用表达任务。
 
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> In sharp contrast to the case of initial-state preparation by coherent (laser)light-sources, the initial thermal state of the local vibrational modes, as well as that of the anti-correlated mode, evolves devoid of non-classical correlations as confirmed by the absence of negative values of its phase-space quasi-probability distribution at all times.
-
-> Therefore, not only the long-lived coherences observed in two-dimensional spectra are induced by the coherent character of pulsed laser sources, but it is unambiguously shown here that the non-classical character generally assigned to the anti-correlated vibrational mode also comes as the result of the preparation of the initial state by coherent pulsed laser sources.
+> **English** — Through extensive experiments on R2R and REVERIE we demonstrate that our model can replace more complex encoder-decoder models to achieve state-of-the-art results.
+>
+> **中文** — 通过对 R2R 和 REVERIE 的大量实验，我们证明我们的模型可以取代更复杂的编码器-解码器模型，以实现最先进的结果。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

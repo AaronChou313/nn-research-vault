@@ -1,6 +1,11 @@
 # Learning to Navigate Unseen Environments: Back Translation with Environmental Dropout
 
-> `envdrop` · 2019 · `vln` · `major` · 本轮调研补充节点
+> `envdrop` · 2019 · `vln` · `major`
+
+## 标题对照
+
+- **English** — Learning to Navigate Unseen Environments: Back Translation with Environmental Dropout
+- **中文** — 学习驾驭看不见的环境：使用环境 Dropout 进行反向翻译
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> A grand goal in AI is to build a robot that can accurately navigate based on natural language instructions, which requires the agent to perceive the scene, understand and ground language, and act in the real-world environment.
+> **English** — A grand goal in AI is to build a robot that can accurately navigate based on natural language instructions, which requires the agent to perceive the scene, understand and ground language, and act in the real-world environment.
+>
+> **中文** — 人工智能的一个宏伟目标是构建一个能够基于自然语言指令精确导航的机器人，这需要代理感知场景、理解地面语言并在现实环境中采取行动。
 
-> In this paper, we present a generalizable navigational agent.
+> **English** — In this paper, we present a generalizable navigational agent.
+>
+> **中文** — 在本文中，我们提出了一种可推广的导航代理。
 
-> To generate these unseen triplets, we propose a simple but effective 'environmental dropout' method to mimic unseen environments, which overcomes the problem of limited seen environment variability.
+> **English** — To generate these unseen triplets, we propose a simple but effective 'environmental dropout' method to mimic unseen environments, which overcomes the problem of limited seen environment variability.
+>
+> **中文** — 为了生成这些看不见的三元组，我们提出了一种简单但有效的“环境退出”方法来模仿看不见的环境，这克服了有限的可见环境变化的问题。
 
 ### 论文摘要（英文原文）
 
 > A grand goal in AI is to build a robot that can accurately navigate based on natural language instructions, which requires the agent to perceive the scene, understand and ground language, and act in the real-world environment. One key challenge here is to learn to navigate in new environments that are unseen during training. Most of the existing approaches perform dramatically worse in unseen environments as compared to seen ones. In this paper, we present a generalizable navigational agent. Our agent is trained in two stages. The first stage is training via mixed imitation and reinforcement learning, combining the benefits from both off-policy and on-policy optimization. The second stage is fine-tuning via newly-introduced 'unseen' triplets (environment, path, instruction). To generate these unseen triplets, we propose a simple but effective 'environmental dropout' method to mimic unseen environments, which overcomes the problem of limited seen environment variability. Next, we apply semi-supervised learning (via back-translation) on these dropped-out environments to generate new paths and instructions. Empirically, we show that our agent is substantially better at generalizability when fine-tuned with these triplets, outperforming the state-of-art approaches by a large margin on the private unseen test set of the Room-to-Room task, and achieving the top rank on the leaderboard.
 
+### 论文摘要（中文翻译）
+
+> 人工智能的一个宏伟目标是构建一个能够基于自然语言指令精确导航的机器人，这需要代理感知场景、理解地面语言并在现实环境中采取行动。这里的一个关键挑战是学习如何在训练期间看不见的新环境中导航。与可见环境相比，大多数现有方法在不可见环境中的表现要差得多。在本文中，我们提出了一种可推广的导航代理。我们的代理分两个阶段进行培训。第一阶段是通过混合模仿和强化学习进行训练，结合离策略和在策略优化的好处。第二阶段是通过新引入的“看不见的”三元组（环境、路径、指令）进行微调。为了生成这些看不见的三元组，我们提出了一种简单但有效的“环境退出”方法来模仿看不见的环境，这克服了有限的可见环境变化的问题。接下来，我们在这些退出环境上应用半监督学习（通过反向翻译）来生成新的路径和指令。根据经验，我们表明，当对这些三元组进行微调时，我们的代理在泛化性方面要好得多，在 Room-to-Room 任务的私人未见过的测试集上大大优于最先进的方法，并在排行榜上名列前茅。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Empirically, we show that our agent is substantially better at generalizability when fine-tuned with these triplets, outperforming the state-of-art approaches by a large margin on the private unseen test set of the Room-to-Room task, and achieving the top rank on the leaderboard.
+> **English** — Empirically, we show that our agent is substantially better at generalizability when fine-tuned with these triplets, outperforming the state-of-art approaches by a large margin on the private unseen test set of the Room-to-Room task, and achieving the top rank on the leaderboard.
+>
+> **中文** — 根据经验，我们表明，当对这些三元组进行微调时，我们的代理在泛化性方面要好得多，在 Room-to-Room 任务的私人未见过的测试集上大大优于最先进的方法，并在排行榜上名列前茅。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

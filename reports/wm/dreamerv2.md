@@ -1,6 +1,11 @@
 # Mastering Atari with Discrete World Models
 
-> `dreamerv2` · 2022 · `wm` · `improvement` · 原始脉络节点
+> `dreamerv2` · 2022 · `wm` · `improvement`
+
+## 标题对照
+
+- **English** — Mastering Atari with Discrete World Models
+- **中文** — 使用离散世界模型掌握 Atari
 
 ## 一句话定位
 
@@ -18,21 +23,33 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> We introduce DreamerV2, a reinforcement learning agent that learns behaviors purely from predictions in the compact latent space of a powerful world model.
+> **English** — We introduce DreamerV2, a reinforcement learning agent that learns behaviors purely from predictions in the compact latent space of a powerful world model.
+>
+> **中文** — 我们引入了 DreamerV2，这是一种强化学习代理，它纯粹根据强大世界模型的紧凑潜在空间中的预测来学习行为。
 
 ### 论文摘要（英文原文）
 
 > Intelligent agents need to generalize from past experience to achieve goals in complex environments. World models facilitate such generalization and allow learning behaviors from imagined outcomes to increase sample-efficiency. While learning world models from image inputs has recently become feasible for some tasks, modeling Atari games accurately enough to derive successful behaviors has remained an open challenge for many years. We introduce DreamerV2, a reinforcement learning agent that learns behaviors purely from predictions in the compact latent space of a powerful world model. The world model uses discrete representations and is trained separately from the policy. DreamerV2 constitutes the first agent that achieves human-level performance on the Atari benchmark of 55 tasks by learning behaviors inside a separately trained world model. With the same computational budget and wall-clock time, Dreamer V2 reaches 200M frames and surpasses the final performance of the top single-GPU agents IQN and Rainbow. DreamerV2 is also applicable to tasks with continuous actions, where it learns an accurate world model of a complex humanoid robot and solves stand-up and walking from only pixel inputs.
 
+### 论文摘要（中文翻译）
+
+> 智能代理需要从过去的经验中进行概括，以在复杂的环境中实现目标。世界模型促进了这种概括，并允许从想象的结果中学习行为，以提高样本效率。虽然最近从图像输入中学习世界模型对于某些任务来说已经变得可行，但多年来对 Atari 游戏进行足够准确的建模以导出成功的行为仍然是一个开放的挑战。我们引入了 DreamerV2，这是一种强化学习代理，它纯粹根据强大世界模型的紧凑潜在空间中的预测来学习行为。世界模型使用离散表示，并与策略分开训练。 DreamerV2 是第一个通过在单独训练的世界模型中学习行为，在 55 项任务的 Atari 基准上实现人类水平性能的智能体。在相同的计算预算和挂钟时间下，Dreamer V2 达到了 200M 帧，并超越了顶级单 GPU 代理 IQN 和 Rainbow 的最终性能。 DreamerV2 还适用于具有连续动作的任务，它可以学习复杂人形机器人的准确世界模型，并仅通过像素输入解决站立和行走问题。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Intelligent agents need to generalize from past experience to achieve goals in complex environments.
+> **English** — Intelligent agents need to generalize from past experience to achieve goals in complex environments.
+>
+> **中文** — 智能代理需要从过去的经验中进行概括，以在复杂的环境中实现目标。
 
-> DreamerV2 constitutes the first agent that achieves human-level performance on the Atari benchmark of 55 tasks by learning behaviors inside a separately trained world model.
+> **English** — DreamerV2 constitutes the first agent that achieves human-level performance on the Atari benchmark of 55 tasks by learning behaviors inside a separately trained world model.
+>
+> **中文** — DreamerV2 是第一个通过在单独训练的世界模型中学习行为，在 55 项任务的 Atari 基准上实现人类水平性能的智能体。
 
-> With the same computational budget and wall-clock time, Dreamer V2 reaches 200M frames and surpasses the final performance of the top single-GPU agents IQN and Rainbow.
+> **English** — With the same computational budget and wall-clock time, Dreamer V2 reaches 200M frames and surpasses the final performance of the top single-GPU agents IQN and Rainbow.
+>
+> **中文** — 在相同的计算预算和挂钟时间下，Dreamer V2 达到了 200M 帧，并超越了顶级单 GPU 代理 IQN 和 Rainbow 的最终性能。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 

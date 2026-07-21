@@ -1,6 +1,11 @@
 # Improving Language Understanding by Generative Pre-Training
 
-> `gpt1` · 2018 · `llm` · `milestone` · 原始脉络节点
+> `gpt1` · 2018 · `llm` · `milestone`
+
+## 标题对照
+
+- **English** — Improving Language Understanding by Generative Pre-Training
+- **中文** — 通过生成预训练提高语言理解
 
 ## 一句话定位
 
@@ -23,6 +28,10 @@
 ### 论文摘要（英文原文）
 
 > 无可公开抓取的 arXiv 摘要；请直接阅读下方论文或官方材料。
+
+### 论文摘要（中文翻译）
+
+> 该来源没有可公开抓取的英文摘要。
 
 ## 实验与论文结论
 

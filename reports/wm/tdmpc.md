@@ -1,6 +1,11 @@
 # Temporal Difference Learning for Model Predictive Control
 
-> `tdmpc` · 2022 · `wm` · `milestone` · 本轮调研补充节点
+> `tdmpc` · 2022 · `wm` · `milestone`
+
+## 标题对照
+
+- **English** — Temporal Difference Learning for Model Predictive Control
+- **中文** — 模型预测控制的时差学习
 
 ## 一句话定位
 
@@ -18,19 +23,29 @@
 
 论文摘要中直接描述方法的证据如下：
 
-> Our method, TD-MPC, achieves superior sample efficiency and asymptotic performance over prior work on both state and image-based continuous control tasks from DMControl and Meta-World.
+> **English** — Our method, TD-MPC, achieves superior sample efficiency and asymptotic performance over prior work on both state and image-based continuous control tasks from DMControl and Meta-World.
+>
+> **中文** — 与 DMControl 和 Meta-World 的状态和基于图像的连续控制任务的先前工作相比，我们的方法 TD-MPC 实现了卓越的样本效率和渐近性能。
 
 ### 论文摘要（英文原文）
 
 > Data-driven model predictive control has two key advantages over model-free methods: a potential for improved sample efficiency through model learning, and better performance as computational budget for planning increases. However, it is both costly to plan over long horizons and challenging to obtain an accurate model of the environment. In this work, we combine the strengths of model-free and model-based methods. We use a learned task-oriented latent dynamics model for local trajectory optimization over a short horizon, and use a learned terminal value function to estimate long-term return, both of which are learned jointly by temporal difference learning. Our method, TD-MPC, achieves superior sample efficiency and asymptotic performance over prior work on both state and image-based continuous control tasks from DMControl and Meta-World. Code and video results are available at https://nicklashansen.github.io/td-mpc.
 
+### 论文摘要（中文翻译）
+
+> 与无模型方法相比，数据驱动的模型预测控制具有两个关键优势：通过模型学习提高样本效率的潜力，以及随着规划计算预算的增加而获得更好的性能。然而，长期规划成本高昂，而且获得准确的环境模型也充满挑战。在这项工作中，我们结合了无模型方法和基于模型方法的优点。我们使用学习的面向任务的潜在动力学模型在短期内进行局部轨迹优化，并使用学习的终值函数来估计长期回报，两者都是通过时间差异学习联合学习的。与 DMControl 和 Meta-World 的状态和基于图像的连续控制任务的先前工作相比，我们的方法 TD-MPC 实现了卓越的样本效率和渐近性能。代码和视频结果可在 https://nicklashansen.github.io/td-mpc 获取。
+
 ## 实验与论文结论
 
 以下句子从论文公开摘要中提取，保留原文以避免转述引入数字错误：
 
-> Data-driven model predictive control has two key advantages over model-free methods: a potential for improved sample efficiency through model learning, and better performance as computational budget for planning increases.
+> **English** — Data-driven model predictive control has two key advantages over model-free methods: a potential for improved sample efficiency through model learning, and better performance as computational budget for planning increases.
+>
+> **中文** — 与无模型方法相比，数据驱动的模型预测控制具有两个关键优势：通过模型学习提高样本效率的潜力，以及随着规划计算预算的增加而获得更好的性能。
 
-> Our method, TD-MPC, achieves superior sample efficiency and asymptotic performance over prior work on both state and image-based continuous control tasks from DMControl and Meta-World.
+> **English** — Our method, TD-MPC, achieves superior sample efficiency and asymptotic performance over prior work on both state and image-based continuous control tasks from DMControl and Meta-World.
+>
+> **中文** — 与 DMControl 和 Meta-World 的状态和基于图像的连续控制任务的先前工作相比，我们的方法 TD-MPC 实现了卓越的样本效率和渐近性能。
 
 这些结果只支持论文所覆盖的数据集、模型规模和评测协议。跨数据集、跨形态或真实部署结论，需要额外实验，不能由单一基准自动推出。
 
