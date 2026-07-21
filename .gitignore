@@ -6,3 +6,10 @@ __pycache__/
 desktop-check.png
 mobile-check.png
 .DS_Store
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
