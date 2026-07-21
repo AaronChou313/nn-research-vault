@@ -30,6 +30,7 @@ BRANCH_KEYS = {
     "视觉语言导航": "vln",
     "视觉语言动作": "vla",
     "世界模型": "wm",
+    "三维重建与地图": "map",
 }
 
 MILESTONES = {
@@ -190,12 +191,35 @@ ADDITIONS = [
     ("gamengen", 2024, "wm", "major", "Diffusion Models Are Real-Time Game Engines", "2408.14837", "以扩散模型根据动作实时生成 DOOM 画面，展示神经生成模型可近似完整交互式游戏引擎。", ["ddpm", "videopred"]),
     ("oasis", 2024, "wm", "system", "Oasis: A Universe in a Transformer", None, "以键鼠动作条件化的自回归潜扩散模型实时生成可玩的开放世界画面，是公开权重的系统演示但没有同行评审论文。", ["gamengen"]),
     ("vjepa2", 2025, "wm", "major", "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning", "2506.09985", "在大规模视频潜表示预测基础上加入动作条件化世界模型，并展示少量机器人数据下的理解、预测和规划迁移。", ["vjepa", "tdmpc"]),
+    ("nerf", 2020, "map", "milestone", "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis", "2003.08934", "用带位置编码的多层感知机表示连续体密度与视角相关颜色，并通过可微体渲染从多视图图像优化场景，奠定神经辐射场路线。", ["backprop"]),
+    ("instantngp", 2022, "map", "improvement", "Instant Neural Graphics Primitives with a Multiresolution Hash Encoding", "2201.05989", "以多分辨率哈希表编码空间坐标，把 NeRF 等神经图形基元的训练从小时级压缩到秒或分钟级，同时保持紧凑模型。", ["nerf"]),
+    ("gaussiansplatting", 2023, "map", "milestone", "3D Gaussian Splatting for Real-Time Radiance Field Rendering", "2308.04079", "以可优化的各向异性三维高斯显式表示场景，并结合可见性排序的快速 splatting，在高质量新视角合成与实时渲染之间取得关键突破。", ["nerf", "instantngp"]),
+    ("dust3r", 2024, "map", "milestone", "DUSt3R: Geometric 3D Vision Made Easy", "2312.14132", "把双目匹配、深度、相机位姿和三维重建统一为点图回归与全局对齐问题，弱化经典多视图几何流水线对精确标定和逐模块求解的依赖。", ["transformer", "vit"]),
+    ("splatam", 2024, "map", "major", "SplaTAM: Splat, Track & Map 3D Gaussians for Dense RGB-D SLAM", "2312.02126", "把三维高斯直接作为在线 RGB-D SLAM 的地图表示，联合相机跟踪、增量建图和照片级渲染，展示 3DGS 从离线新视角合成走向实时定位建图。", ["gaussiansplatting"]),
+    ("gaussianslam", 2024, "map", "improvement", "Gaussian-SLAM: Photo-realistic Dense SLAM with Gaussian Splatting", "2312.10070", "围绕高斯地图设计跟踪、关键帧选择、几何校验和自适应扩图流程，在单目与 RGB-D 条件下追求照片级稠密 SLAM。", ["gaussiansplatting"]),
+    ("langsplat", 2024, "map", "major", "LangSplat: 3D Language Gaussian Splatting", "2312.16084", "把语言特征压缩并蒸馏到三维高斯，使显式辐射场同时支持开放词汇查询、语义定位和高质量渲染，建立 Gaussian-language map 的早期代表范式。", ["gaussiansplatting", "clip"]),
+    ("semanticgaussians", 2024, "map", "major", "Semantic Gaussians: Open-Vocabulary Scene Understanding with 3D Gaussian Splatting", "2403.15624", "将二维开放词汇视觉特征迁移到三维高斯并进行语义训练，使渲染表示兼具开放集合分割、三维语义理解和实时查询能力。", ["gaussiansplatting", "clip"]),
+    ("legs", 2024, "map", "major", "Language-Embedded Gaussian Splats (LEGS): Incrementally Building Room-Scale Representations with a Mobile Robot", "2409.18108", "让移动机器人增量构建房间尺度的语言嵌入高斯地图，重点处理真实采集、在线更新和自然语言空间查询，而非只在离线数据上优化单一场景。", ["langsplat", "splatam"]),
+    ("cut3r", 2025, "map", "milestone", "Continuous 3D Perception Model with Persistent State", "2501.12387", "以持续更新的隐状态把逐帧观测接入统一三维坐标系，使前馈几何模型能够流式处理任意长度视频，并同时预测点图、相机和轨迹。", ["dust3r", "transformer"]),
+    ("vggt", 2025, "map", "milestone", "VGGT: Visual Geometry Grounded Transformer", "2503.11651", "用一个前馈 Transformer 从一组或一段图像联合预测相机、深度、点图与跟踪，推动通用三维视觉从任务专用优化转向大规模预训练几何模型。", ["dust3r", "transformer"]),
+    ("gaussianmapvln", 2025, "map", "major", "3D Gaussian Map with Open-Set Semantic Grouping for Vision-Language Navigation", "2605.26500", "把开放集合语义分组嵌入三维高斯地图，并将连续空间中的对象、区域和语言指令组织为可供 VLN 规划使用的显式场景记忆。", ["gaussiansplatting", "langsplat", "bevbert"]),
+    ("lingbotmap", 2026, "map", "major", "Geometric Context Transformer for Streaming 3D Reconstruction", "2604.14141", "提出 Geometric Context Transformer，以锚点上下文、位姿参考窗口和轨迹记忆维持长序列几何一致性，实现面向超长视频的前馈流式三维重建；该方法不使用 3D Gaussian Splatting。", ["cut3r", "vggt"]),
+    ("glmap", 2026, "map", "major", "Multi-Scale Gaussian-Language Map for Zero-shot Embodied Navigation and Reasoning", "2605.01736", "构建多尺度 Gaussian-language map，把局部对象细节与全局场景结构同时暴露给视觉语言模型，面向零样本具身导航与空间推理。", ["langsplat", "gaussianmapvln"]),
 ]
 
 NON_ARXIV_PAPERS = {
     "alphago": "https://doi.org/10.1038/nature16961",
     "gpt2": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
     "oasis": "https://oasis-model.github.io/",
+}
+
+PAPER_URL_OVERRIDES = {
+    "gaussianmapvln": "https://openaccess.thecvf.com/content/ICCV2025/html/Gao_3D_Gaussian_Map_with_Open-Set_Semantic_Grouping_for_Vision-Language_Navigation_ICCV_2025_paper.html",
+}
+
+PROJECT_URLS = {
+    "lingbotmap": "https://technology.robbyant.com/lingbot-map",
+    "legs": "https://berkeleyautomation.github.io/LEGS",
 }
 
 ADDITION_CODE = {
@@ -242,6 +266,20 @@ ADDITION_CODE = {
     "vjepa": "https://github.com/facebookresearch/jepa",
     "vjepa2": "https://github.com/facebookresearch/vjepa2",
     "oasis": "https://github.com/etched-ai/open-oasis",
+    "nerf": "https://github.com/bmild/nerf",
+    "instantngp": "https://github.com/NVlabs/instant-ngp",
+    "gaussiansplatting": "https://github.com/graphdeco-inria/gaussian-splatting",
+    "dust3r": "https://github.com/naver/dust3r",
+    "splatam": "https://github.com/spla-tam/SplaTAM",
+    "gaussianslam": "https://github.com/VladimirYugay/Gaussian-SLAM",
+    "langsplat": "https://github.com/minghanqin/LangSplat",
+    "semanticgaussians": "https://github.com/ShijieZhou-UCLA/feature-3dgs",
+    "legs": "https://github.com/BerkeleyAutomation/L3GS",
+    "cut3r": "https://github.com/CUT3R/CUT3R",
+    "vggt": "https://github.com/facebookresearch/vggt",
+    "gaussianmapvln": "https://github.com/Gaozzzz/3D-Gaussian-Map-VLN",
+    "lingbotmap": "https://github.com/robbyant/lingbot-map",
+    "glmap": "https://github.com/sx-zhang/GLMap",
 }
 
 BRANCH_CONTEXT = {
@@ -251,6 +289,7 @@ BRANCH_CONTEXT = {
     "vln": "该工作位于视觉语言导航路线，必须把自然语言指令、第一视角观测、空间记忆和序列动作闭环起来。",
     "vla": "该工作位于视觉语言动作路线，难点是把互联网语义知识落到具身状态和连续、实时、可执行的控制信号。",
     "wm": "该工作位于世界模型路线，通过学习环境动力学支持预测、规划、策略学习或交互式生成；模型误差累积是共同风险。",
+    "map": "该工作位于三维重建与地图路线，研究如何从多视图或视频恢复几何、外观、相机轨迹和可供语言或行动使用的空间记忆。",
 }
 
 BRANCH_LIMITS = {
@@ -260,6 +299,7 @@ BRANCH_LIMITS = {
     "vln": "模拟器、预定义可导航图和静态扫描会简化真实感知与控制；未见环境得分不能完全代表真实机器人部署能力。",
     "vla": "机器人数据规模远小于网络数据，动作空间又依赖硬件；跨形态迁移、闭环安全、时延与失败恢复仍是主要边界。",
     "wm": "多步生成会放大微小模型误差，视觉逼真也不保证动力学正确；规划收益必须在闭环干预和分布外状态中验证。",
+    "map": "高质量渲染不等于几何、位姿或语义均正确；遮挡、动态物体、长序列漂移、内存增长和跨场景泛化必须分别评估。",
 }
 
 REPRO_POINTS = {
@@ -269,6 +309,7 @@ REPRO_POINTS = {
     "vln": "使用官方 simulator、特征文件和评测脚本，分别报告 seen/unseen、SR、SPL 等指标；连续环境还要固定低层控制器。",
     "vla": "记录机器人本体、相机标定、控制频率、动作表示、动作块长度和数据混合比例；离线指标不能替代真实闭环成功率。",
     "wm": "同时报告单步预测、多步 rollout、规划回报与真实环境样本量；用闭环干预检查模型是否学到动作相关动力学。",
+    "map": "固定相机标定、输入分辨率、场景划分和评测轨迹；分别报告位姿、深度/几何、渲染质量、速度、显存与地图增长，不能只展示最佳可视化。",
 }
 
 
@@ -323,7 +364,7 @@ def parse_seed() -> list[dict]:
 
 def add_supplements(works: list[dict]) -> None:
     for work_id, year, branch, kind, title, arxiv_id, note, parents in ADDITIONS:
-        paper_url = f"https://arxiv.org/abs/{arxiv_id}" if arxiv_id else NON_ARXIV_PAPERS[work_id]
+        paper_url = PAPER_URL_OVERRIDES.get(work_id) or (f"https://arxiv.org/abs/{arxiv_id}" if arxiv_id else NON_ARXIV_PAPERS[work_id])
         works.append({
             "id": work_id,
             "name": title.split(":", 1)[0],
@@ -335,6 +376,7 @@ def add_supplements(works: list[dict]) -> None:
             "paper_url": paper_url,
             "paper_status": "no_public_paper" if work_id == "oasis" else "verified",
             "code_url": ADDITION_CODE.get(work_id),
+            "project_url": PROJECT_URLS.get(work_id),
             "summary_zh": note,
             "parent_ids": parents,
             "cross_branch_influence": [],
@@ -430,6 +472,7 @@ def render_report(work: dict, metadata: dict, translations: dict) -> str:
     abstract_zh = translations.get(f"abstract:{abstract}") or translate_text(abstract, translations, "abstract")
     parent_text = "、".join(f"`{item}`" for item in work["parent_ids"]) or "无显式上游条目"
     code_text = f"[作者/机构官方实现]({work['code_url']})" if work.get("code_url") else "未确认作者官方开源实现"
+    project_text = f"- [官方项目页]({work['project_url']})\n" if work.get("project_url") else ""
     experiment = "\n\n".join(
         f"> **English** — {sentence}\n>\n> **中文** — {translate_text(sentence, translations, 'result')}"
         for sentence in results
@@ -516,7 +559,7 @@ def render_report(work: dict, metadata: dict, translations: dict) -> str:
 ## 一手来源
 
 - [论文原文或官方技术材料]({work['paper_url']})
-""" + (f"- [官方代码仓库]({work['code_url']})\n" if work.get("code_url") else "- 官方代码：未确认。\n")
+{project_text}""" + (f"- [官方代码仓库]({work['code_url']})\n" if work.get("code_url") else "- 官方代码：未确认。\n")
 
 
 def add_children(works: list[dict]) -> None:
@@ -537,8 +580,8 @@ def render_indexes(works: list[dict]) -> None:
     (ROOT / "indexes" / "timeline.md").write_text("\n".join(timeline) + "\n", encoding="utf-8")
 
     branch_lines = ["# 主题索引", ""]
-    names = {"nn": "神经网络", "llm": "大语言模型", "vlm": "视觉语言模型", "vln": "视觉语言导航", "vla": "视觉语言动作", "wm": "世界模型"}
-    for branch in ("nn", "llm", "vlm", "vln", "vla", "wm"):
+    names = {"nn": "神经网络", "llm": "大语言模型", "vlm": "视觉语言模型", "vln": "视觉语言导航", "vla": "视觉语言动作", "wm": "世界模型", "map": "三维重建与地图"}
+    for branch in ("nn", "llm", "vlm", "vln", "vla", "wm", "map"):
         branch_lines.extend([f"## {names[branch]} (`{branch}`)", ""])
         for work in ordered:
             if work["branch"] == branch:
@@ -554,10 +597,11 @@ def render_indexes(works: list[dict]) -> None:
 
 def render_session_records(works: list[dict]) -> None:
     session = ROOT / "research-sessions" / "2026-07-21-neural-network-lineage"
+    session_works = [work for work in works if work["branch"] != "map"]
     reviewed = {}
     relevant = {}
     graph = {}
-    for work in works:
+    for work in session_works:
         record = {
             "title": work["title"],
             "year": work["year"],

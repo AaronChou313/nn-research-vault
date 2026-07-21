@@ -1,0 +1,23 @@
+{
+  "included": [
+    "nerf",
+    "instantngp",
+    "gaussiansplatting",
+    "dust3r",
+    "splatam",
+    "gaussianslam",
+    "langsplat",
+    "semanticgaussians",
+    "legs",
+    "cut3r",
+    "vggt",
+    "gaussianmapvln",
+    "lingbotmap",
+    "glmap"
+  ],
+  "excluded_or_deferred": {
+    "MonoGS": "与本轮 Gaussian SLAM 代表节点高度重叠，留待 SLAM 专题扩展。",
+    "LEGO-SLAM": "较新的语言增强 Gaussian SLAM 工作，需等待更充分的独立复现与后续影响。",
+    "HOSG-Nav": "与具身 Gaussian-language map 前沿相关，但当前脉络已有 GLMap 和 3D Gaussian Map for VLN 作为代表。"
+  }
+}

@@ -29,6 +29,7 @@ const BRANCHES = {
   vln: { label: '视觉语言导航', short: 'VLN', color: 'violet', description: '指令、空间记忆与导航动作' },
   vla: { label: '视觉语言动作', short: 'VLA', color: 'teal', description: '语义知识落到具身控制' },
   wm: { label: '世界模型', short: 'WM', color: 'gold', description: '预测、规划与交互式环境' },
+  map: { label: '三维重建与地图', short: '3D', color: 'rose', description: '几何、辐射场与空间语义地图' },
 }
 
 const TYPE_LABELS = {

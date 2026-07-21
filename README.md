@@ -1,11 +1,11 @@
 # 神经网络研究发展知识库
 
-本仓库把神经网络、世界模型、大语言模型（LLM）、视觉语言模型（VLM）、视觉语言导航（VLN）和视觉语言动作（VLA）的代表性工作组织为可追踪、可核验、可持续扩展的研究知识库。
+本仓库把神经网络、世界模型、大语言模型（LLM）、视觉语言模型（VLM）、视觉语言导航（VLN）、视觉语言动作（VLA）以及三维重建与地图的代表性工作组织为可追踪、可核验、可持续扩展的研究知识库。
 
 ## 快速入口
 
 - [总时间线](indexes/timeline.md)：按年份阅读完整发展脉络。
-- [主题索引](indexes/by-branch.md)：按六条研究分支浏览。
+- [主题索引](indexes/by-branch.md)：按七条研究分支浏览。
 - [覆盖审计](indexes/coverage-audit.md)：查看知识库覆盖与维护说明。
 - [工作目录](data/works.json)：机器可读的唯一事实源（source of truth）。
 - [逐项报告](reports/)：每个工作一份独立报告。
@@ -14,6 +14,7 @@
 - [报告模板](methodology/report-template.md)：新增工作时必须遵循的字段与章节。
 - [本次调研记录](research-sessions/2026-07-21-neural-network-lineage/)：查询、纳入与排除记录。
 - [本次调研综述](research-sessions/2026-07-21-neural-network-lineage/SUMMARY.md)：六条路线的综合结论、统计与研究空白。
+- [三维地图调研记录](research-sessions/2026-07-21-lingbot-map-3d-gaussian/)：LingBot-Map 与 3D Gaussian 路线的检索、筛选和综合结论。
 - [前端研究浏览器](src/main.jsx)：Vite + React 时间树与报告阅读界面。
 - [原始脉络](ai-research-browser-tree.md)：用户提供的 84 节点输入快照，保留不改。
 

@@ -164,3 +164,20 @@
 - 2025 · [Cosmos](../reports/wm/cosmos.md) · `major`
 - 2025 · [Genie 3](../reports/wm/genie3.md) · `system`
 - 2025 · [V-JEPA 2](../reports/wm/vjepa2.md) · `major`
+
+## 三维重建与地图 (`map`)
+
+- 2020 · [NeRF](../reports/map/nerf.md) · `milestone`
+- 2022 · [Instant Neural Graphics Primitives with a Multiresolution Hash Encoding](../reports/map/instantngp.md) · `improvement`
+- 2023 · [3D Gaussian Splatting for Real-Time Radiance Field Rendering](../reports/map/gaussiansplatting.md) · `milestone`
+- 2024 · [DUSt3R](../reports/map/dust3r.md) · `milestone`
+- 2024 · [Gaussian-SLAM](../reports/map/gaussianslam.md) · `improvement`
+- 2024 · [LangSplat](../reports/map/langsplat.md) · `major`
+- 2024 · [Language-Embedded Gaussian Splats (LEGS)](../reports/map/legs.md) · `major`
+- 2024 · [Semantic Gaussians](../reports/map/semanticgaussians.md) · `major`
+- 2024 · [SplaTAM](../reports/map/splatam.md) · `major`
+- 2025 · [Continuous 3D Perception Model with Persistent State](../reports/map/cut3r.md) · `milestone`
+- 2025 · [3D Gaussian Map with Open-Set Semantic Grouping for Vision-Language Navigation](../reports/map/gaussianmapvln.md) · `major`
+- 2025 · [VGGT](../reports/map/vggt.md) · `milestone`
+- 2026 · [Multi-Scale Gaussian-Language Map for Zero-shot Embodied Navigation and Reasoning](../reports/map/glmap.md) · `major`
+- 2026 · [Geometric Context Transformer for Streaming 3D Reconstruction](../reports/map/lingbotmap.md) · `major`

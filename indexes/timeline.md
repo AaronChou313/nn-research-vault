@@ -58,6 +58,7 @@
 | 2020 | `llm` | [RAG](../reports/llm/rag.md) | `major` |
 | 2020 | `llm` | [Scaling Laws](../reports/llm/scaling.md) | `milestone` |
 | 2020 | `llm` | [Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer](../reports/llm/t5.md) | `milestone` |
+| 2020 | `map` | [NeRF](../reports/map/nerf.md) | `milestone` |
 | 2020 | `nn` | [Denoising Diffusion Probabilistic Models](../reports/nn/ddpm.md) | `milestone` |
 | 2020 | `nn` | [ViT](../reports/nn/vit.md) | `milestone` |
 | 2020 | `vlm` | [Oscar](../reports/vlm/oscar.md) | `improvement` |
@@ -80,6 +81,7 @@
 | 2022 | `llm` | [InstructGPT](../reports/llm/instructgpt.md) | `milestone` |
 | 2022 | `llm` | [PaLM](../reports/llm/palm.md) | `major` |
 | 2022 | `llm` | [Self-Consistency Improves Chain of Thought Reasoning in Language Models](../reports/llm/selfconsistency.md) | `improvement` |
+| 2022 | `map` | [Instant Neural Graphics Primitives with a Multiresolution Hash Encoding](../reports/map/instantngp.md) | `improvement` |
 | 2022 | `nn` | [High-Resolution Image Synthesis with Latent Diffusion Models](../reports/nn/latentdiffusion.md) | `major` |
 | 2022 | `nn` | [Masked Autoencoders Are Scalable Vision Learners](../reports/nn/mae.md) | `major` |
 | 2022 | `vla` | [BC-Z](../reports/vla/bcz.md) | `major` |
@@ -105,6 +107,7 @@
 | 2023 | `llm` | [Mistral 7B](../reports/llm/mistral7b.md) | `major` |
 | 2023 | `llm` | [ReAct](../reports/llm/react.md) | `milestone` |
 | 2023 | `llm` | [Toolformer](../reports/llm/toolformer.md) | `major` |
+| 2023 | `map` | [3D Gaussian Splatting for Real-Time Radiance Field Rendering](../reports/map/gaussiansplatting.md) | `milestone` |
 | 2023 | `vla` | [Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware](../reports/vla/act.md) | `major` |
 | 2023 | `vla` | [Diffusion Policy](../reports/vla/diffusionpolicy.md) | `milestone` |
 | 2023 | `vla` | [PaLM-E](../reports/vla/palme.md) | `major` |
@@ -127,6 +130,12 @@
 | 2024 | `llm` | [DeepSeek-V3 Technical Report](../reports/llm/deepseekv3.md) | `major` |
 | 2024 | `llm` | [The Llama 3 Herd of Models](../reports/llm/llama3.md) | `major` |
 | 2024 | `llm` | [OpenAI o1](../reports/llm/o1.md) | `milestone` |
+| 2024 | `map` | [DUSt3R](../reports/map/dust3r.md) | `milestone` |
+| 2024 | `map` | [Gaussian-SLAM](../reports/map/gaussianslam.md) | `improvement` |
+| 2024 | `map` | [LangSplat](../reports/map/langsplat.md) | `major` |
+| 2024 | `map` | [Language-Embedded Gaussian Splats (LEGS)](../reports/map/legs.md) | `major` |
+| 2024 | `map` | [Semantic Gaussians](../reports/map/semanticgaussians.md) | `major` |
+| 2024 | `map` | [SplaTAM](../reports/map/splatam.md) | `major` |
 | 2024 | `vla` | [CogACT](../reports/vla/cogact.md) | `major` |
 | 2024 | `vla` | [Octo](../reports/vla/octo.md) | `major` |
 | 2024 | `vla` | [OpenVLA](../reports/vla/openvla.md) | `major` |
@@ -142,6 +151,9 @@
 | 2024 | `wm` | [Sora](../reports/wm/sora.md) | `system` |
 | 2024 | `wm` | [Revisiting Feature Prediction for Learning Visual Representations from Video](../reports/wm/vjepa.md) | `major` |
 | 2025 | `llm` | [DeepSeek-R1](../reports/llm/r1.md) | `milestone` |
+| 2025 | `map` | [Continuous 3D Perception Model with Persistent State](../reports/map/cut3r.md) | `milestone` |
+| 2025 | `map` | [3D Gaussian Map with Open-Set Semantic Grouping for Vision-Language Navigation](../reports/map/gaussianmapvln.md) | `major` |
+| 2025 | `map` | [VGGT](../reports/map/vggt.md) | `milestone` |
 | 2025 | `vla` | [FAST](../reports/vla/fast.md) | `major` |
 | 2025 | `vla` | [Gemini Robotics](../reports/vla/geminirobotics.md) | `system` |
 | 2025 | `vla` | [GR00T N1](../reports/vla/groot.md) | `major` |
@@ -151,3 +163,5 @@
 | 2025 | `wm` | [Cosmos](../reports/wm/cosmos.md) | `major` |
 | 2025 | `wm` | [Genie 3](../reports/wm/genie3.md) | `system` |
 | 2025 | `wm` | [V-JEPA 2](../reports/wm/vjepa2.md) | `major` |
+| 2026 | `map` | [Multi-Scale Gaussian-Language Map for Zero-shot Embodied Navigation and Reasoning](../reports/map/glmap.md) | `major` |
+| 2026 | `map` | [Geometric Context Transformer for Streaming 3D Reconstruction](../reports/map/lingbotmap.md) | `major` |

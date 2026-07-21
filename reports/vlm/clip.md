@@ -68,7 +68,7 @@
 ## 脉络关系
 
 - 上游工作：`vit`、`nplm`。
-- 后续工作：`align`、`flamingo`、`blip`、`llava`、`albef`、`coca`、`kosmos1`、`internvl`、`vima`。
+- 后续工作：`align`、`flamingo`、`blip`、`llava`、`albef`、`coca`、`kosmos1`、`internvl`、`vima`、`langsplat`、`semanticgaussians`。
 - 分类：`milestone`。`milestone` 表示范式转折；`major` 表示重要通用工作；`improvement` 表示明确改进；`benchmark` 表示任务/数据贡献；`system` 表示高影响但论文证据有限的系统。
 
 ## 复现要点

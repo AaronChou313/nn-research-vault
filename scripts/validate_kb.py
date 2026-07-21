@@ -16,7 +16,7 @@ REQUIRED = {
     "paper_url", "paper_status", "summary_zh", "parent_ids",
     "child_ids", "report",
 }
-BRANCHES = {"nn", "llm", "vlm", "vln", "vla", "wm"}
+BRANCHES = {"nn", "llm", "vlm", "vln", "vla", "wm", "map"}
 TYPES = {"milestone", "major", "improvement", "benchmark", "system"}
 STATUSES = {"verified", "partial", "no_public_paper", "needs_update"}
 

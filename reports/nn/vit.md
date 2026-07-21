@@ -64,7 +64,7 @@
 ## 脉络关系
 
 - 上游工作：`transformer`、`resnet`。
-- 后续工作：`clip`、`palme`、`qwen2vl`、`mae`、`pali`、`vjepa`。
+- 后续工作：`clip`、`palme`、`qwen2vl`、`mae`、`pali`、`vjepa`、`dust3r`。
 - 分类：`milestone`。`milestone` 表示范式转折；`major` 表示重要通用工作；`improvement` 表示明确改进；`benchmark` 表示任务/数据贡献；`system` 表示高影响但论文证据有限的系统。
 
 ## 复现要点

@@ -59,7 +59,8 @@
       "dropout",
       "gan",
       "adam",
-      "unet"
+      "unet",
+      "nerf"
     ]
   },
   "dyna": {
@@ -292,7 +293,10 @@
       "switch",
       "vima",
       "act",
-      "iris"
+      "iris",
+      "dust3r",
+      "cut3r",
+      "vggt"
     ]
   },
   "r2r": {
@@ -520,7 +524,8 @@
       "qwen2vl",
       "mae",
       "pali",
-      "vjepa"
+      "vjepa",
+      "dust3r"
     ]
   },
   "oscar": {
@@ -625,7 +630,9 @@
       "coca",
       "kosmos1",
       "internvl",
-      "vima"
+      "vima",
+      "langsplat",
+      "semanticgaussians"
     ]
   },
   "airbert": {
@@ -966,7 +973,9 @@
       "hamt",
       "duet"
     ],
-    "children": []
+    "children": [
+      "gaussianmapvln"
+    ]
   },
   "etpnav": {
     "parents": [

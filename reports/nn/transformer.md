@@ -72,7 +72,7 @@
 ## 脉络关系
 
 - 上游工作：`attention`、`seq2seq`。
-- 后续工作：`gpt1`、`bert`、`gpt3`、`vit`、`gato`、`rt1`、`t5`、`switch`、`vima`、`act`、`iris`。
+- 后续工作：`gpt1`、`bert`、`gpt3`、`vit`、`gato`、`rt1`、`t5`、`switch`、`vima`、`act`、`iris`、`dust3r`、`cut3r`、`vggt`。
 - 分类：`milestone`。`milestone` 表示范式转折；`major` 表示重要通用工作；`improvement` 表示明确改进；`benchmark` 表示任务/数据贡献；`system` 表示高影响但论文证据有限的系统。
 
 ## 复现要点

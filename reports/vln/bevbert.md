@@ -64,7 +64,7 @@
 ## 脉络关系
 
 - 上游工作：`hamt`、`duet`。
-- 后续工作：见后续增量更新与引用网络。
+- 后续工作：`gaussianmapvln`。
 - 分类：`major`。`milestone` 表示范式转折；`major` 表示重要通用工作；`improvement` 表示明确改进；`benchmark` 表示任务/数据贡献；`system` 表示高影响但论文证据有限的系统。
 
 ## 复现要点
