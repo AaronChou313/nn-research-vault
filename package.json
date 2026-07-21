@@ -7,7 +7,8 @@
     "sync-data": "node scripts/sync-frontend-data.mjs",
     "dev": "npm run sync-data && vite",
     "build": "npm run sync-data && vite build",
-    "preview": "vite preview"
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
@@ -18,5 +19,8 @@
     "react-dom": "latest",
     "vite": "latest"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.45.1",
+    "wrangler": "^4.112.0"
+  }
 }
