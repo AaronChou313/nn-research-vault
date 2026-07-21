@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/data/
+public/reports/
+__pycache__/
+desktop-check.png
+mobile-check.png
+.DS_Store

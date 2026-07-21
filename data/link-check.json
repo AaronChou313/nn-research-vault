@@ -1,0 +1,1329 @@
+{
+  "checked_at": "2026-07-21T08:06:36.000712+00:00",
+  "counts": {
+    "ok": 216,
+    "blocked": 4
+  },
+  "results": {
+    "http://incompleteideas.net/papers/sutton-90.pdf": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "http://incompleteideas.net/papers/sutton-90.pdf",
+      "checked_at": "2026-07-21T08:05:30.493736+00:00"
+    },
+    "https://arxiv.org/abs/1207.0580": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1207.0580",
+      "checked_at": "2026-07-21T08:05:30.063834+00:00"
+    },
+    "https://arxiv.org/abs/1301.3781": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1301.3781",
+      "checked_at": "2026-07-21T08:05:30.745980+00:00"
+    },
+    "https://arxiv.org/abs/1312.5602": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1312.5602",
+      "checked_at": "2026-07-21T08:05:30.117944+00:00"
+    },
+    "https://arxiv.org/abs/1312.6114": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1312.6114",
+      "checked_at": "2026-07-21T08:05:30.251246+00:00"
+    },
+    "https://arxiv.org/abs/1406.2661": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1406.2661",
+      "checked_at": "2026-07-21T08:05:30.563499+00:00"
+    },
+    "https://arxiv.org/abs/1409.0473": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1409.0473",
+      "checked_at": "2026-07-21T08:05:30.954988+00:00"
+    },
+    "https://arxiv.org/abs/1409.3215": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1409.3215",
+      "checked_at": "2026-07-21T08:05:30.525019+00:00"
+    },
+    "https://arxiv.org/abs/1411.4555": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1411.4555",
+      "checked_at": "2026-07-21T08:05:30.623773+00:00"
+    },
+    "https://arxiv.org/abs/1412.6980": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1412.6980",
+      "checked_at": "2026-07-21T08:05:30.780295+00:00"
+    },
+    "https://arxiv.org/abs/1502.03167": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1502.03167",
+      "checked_at": "2026-07-21T08:05:31.783104+00:00"
+    },
+    "https://arxiv.org/abs/1505.00468": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1505.00468",
+      "checked_at": "2026-07-21T08:05:30.866022+00:00"
+    },
+    "https://arxiv.org/abs/1505.04597": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1505.04597",
+      "checked_at": "2026-07-21T08:05:30.873014+00:00"
+    },
+    "https://arxiv.org/abs/1512.03385": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1512.03385",
+      "checked_at": "2026-07-21T08:05:31.008606+00:00"
+    },
+    "https://arxiv.org/abs/1605.07157": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1605.07157",
+      "checked_at": "2026-07-21T08:05:31.038249+00:00"
+    },
+    "https://arxiv.org/abs/1607.06450": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1607.06450",
+      "checked_at": "2026-07-21T08:05:31.106889+00:00"
+    },
+    "https://arxiv.org/abs/1706.03741": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1706.03741",
+      "checked_at": "2026-07-21T08:05:31.227409+00:00"
+    },
+    "https://arxiv.org/abs/1706.03762": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1706.03762",
+      "checked_at": "2026-07-21T08:05:31.251707+00:00"
+    },
+    "https://arxiv.org/abs/1707.06203": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1707.06203",
+      "checked_at": "2026-07-21T08:05:31.264311+00:00"
+    },
+    "https://arxiv.org/abs/1711.07280": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1711.07280",
+      "checked_at": "2026-07-21T08:05:31.700354+00:00"
+    },
+    "https://arxiv.org/abs/1802.05365": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1802.05365",
+      "checked_at": "2026-07-21T08:05:31.446269+00:00"
+    },
+    "https://arxiv.org/abs/1803.10122": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1803.10122",
+      "checked_at": "2026-07-21T08:05:31.457173+00:00"
+    },
+    "https://arxiv.org/abs/1805.12114": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1805.12114",
+      "checked_at": "2026-07-21T08:05:32.471583+00:00"
+    },
+    "https://arxiv.org/abs/1806.02724": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1806.02724",
+      "checked_at": "2026-07-21T08:05:32.145478+00:00"
+    },
+    "https://arxiv.org/abs/1810.04805": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1810.04805",
+      "checked_at": "2026-07-21T08:05:32.009850+00:00"
+    },
+    "https://arxiv.org/abs/1811.04551": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1811.04551",
+      "checked_at": "2026-07-21T08:05:32.549572+00:00"
+    },
+    "https://arxiv.org/abs/1903.00374": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1903.00374",
+      "checked_at": "2026-07-21T08:05:32.609651+00:00"
+    },
+    "https://arxiv.org/abs/1904.04195": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1904.04195",
+      "checked_at": "2026-07-21T08:05:32.455818+00:00"
+    },
+    "https://arxiv.org/abs/1906.08253": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1906.08253",
+      "checked_at": "2026-07-21T08:05:32.827345+00:00"
+    },
+    "https://arxiv.org/abs/1907.11692": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1907.11692",
+      "checked_at": "2026-07-21T08:05:32.535332+00:00"
+    },
+    "https://arxiv.org/abs/1908.02265": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1908.02265",
+      "checked_at": "2026-07-21T08:05:34.246941+00:00"
+    },
+    "https://arxiv.org/abs/1908.03557": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1908.03557",
+      "checked_at": "2026-07-21T08:05:32.804651+00:00"
+    },
+    "https://arxiv.org/abs/1908.07490": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1908.07490",
+      "checked_at": "2026-07-21T08:05:32.883309+00:00"
+    },
+    "https://arxiv.org/abs/1909.05029": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1909.05029",
+      "checked_at": "2026-07-21T08:05:32.804209+00:00"
+    },
+    "https://arxiv.org/abs/1909.11740": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1909.11740",
+      "checked_at": "2026-07-21T08:05:33.327063+00:00"
+    },
+    "https://arxiv.org/abs/1910.10683": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1910.10683",
+      "checked_at": "2026-07-21T08:05:33.230272+00:00"
+    },
+    "https://arxiv.org/abs/1911.08265": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1911.08265",
+      "checked_at": "2026-07-21T08:05:33.044118+00:00"
+    },
+    "https://arxiv.org/abs/1912.01603": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1912.01603",
+      "checked_at": "2026-07-21T08:05:33.166655+00:00"
+    },
+    "https://arxiv.org/abs/2001.08361": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2001.08361",
+      "checked_at": "2026-07-21T08:05:33.293896+00:00"
+    },
+    "https://arxiv.org/abs/2004.02857": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2004.02857",
+      "checked_at": "2026-07-21T08:05:36.324132+00:00"
+    },
+    "https://arxiv.org/abs/2004.06165": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2004.06165",
+      "checked_at": "2026-07-21T08:05:36.337913+00:00"
+    },
+    "https://arxiv.org/abs/2004.14973": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2004.14973",
+      "checked_at": "2026-07-21T08:05:37.130608+00:00"
+    },
+    "https://arxiv.org/abs/2005.11401": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2005.11401",
+      "checked_at": "2026-07-21T08:05:36.403775+00:00"
+    },
+    "https://arxiv.org/abs/2005.14165": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2005.14165",
+      "checked_at": "2026-07-21T08:05:36.360017+00:00"
+    },
+    "https://arxiv.org/abs/2006.11239": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2006.11239",
+      "checked_at": "2026-07-21T08:05:36.723479+00:00"
+    },
+    "https://arxiv.org/abs/2010.02193": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2010.02193",
+      "checked_at": "2026-07-21T08:05:37.534736+00:00"
+    },
+    "https://arxiv.org/abs/2010.07954": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2010.07954",
+      "checked_at": "2026-07-21T08:05:37.520164+00:00"
+    },
+    "https://arxiv.org/abs/2010.11929": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2010.11929",
+      "checked_at": "2026-07-21T08:05:37.512992+00:00"
+    },
+    "https://arxiv.org/abs/2011.13922": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2011.13922",
+      "checked_at": "2026-07-21T08:05:37.680774+00:00"
+    },
+    "https://arxiv.org/abs/2101.03961": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2101.03961",
+      "checked_at": "2026-07-21T08:05:37.622074+00:00"
+    },
+    "https://arxiv.org/abs/2102.05918": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2102.05918",
+      "checked_at": "2026-07-21T08:05:37.897109+00:00"
+    },
+    "https://arxiv.org/abs/2103.00020": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2103.00020",
+      "checked_at": "2026-07-21T08:05:38.411081+00:00"
+    },
+    "https://arxiv.org/abs/2106.09685": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2106.09685",
+      "checked_at": "2026-07-21T08:05:37.938230+00:00"
+    },
+    "https://arxiv.org/abs/2107.07651": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2107.07651",
+      "checked_at": "2026-07-21T08:05:37.894006+00:00"
+    },
+    "https://arxiv.org/abs/2108.09105": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2108.09105",
+      "checked_at": "2026-07-21T08:05:38.507613+00:00"
+    },
+    "https://arxiv.org/abs/2109.01652": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2109.01652",
+      "checked_at": "2026-07-21T08:05:38.744918+00:00"
+    },
+    "https://arxiv.org/abs/2110.13309": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2110.13309",
+      "checked_at": "2026-07-21T08:05:38.938529+00:00"
+    },
+    "https://arxiv.org/abs/2111.06377": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2111.06377",
+      "checked_at": "2026-07-21T08:05:38.288832+00:00"
+    },
+    "https://arxiv.org/abs/2112.10752": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2112.10752",
+      "checked_at": "2026-07-21T08:05:38.529082+00:00"
+    },
+    "https://arxiv.org/abs/2201.11903": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2201.11903",
+      "checked_at": "2026-07-21T08:05:39.915568+00:00"
+    },
+    "https://arxiv.org/abs/2201.12086": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2201.12086",
+      "checked_at": "2026-07-21T08:05:38.893017+00:00"
+    },
+    "https://arxiv.org/abs/2202.02005": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2202.02005",
+      "checked_at": "2026-07-21T08:05:38.838502+00:00"
+    },
+    "https://arxiv.org/abs/2203.02155": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2203.02155",
+      "checked_at": "2026-07-21T08:05:38.947109+00:00"
+    },
+    "https://arxiv.org/abs/2203.02354": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2203.02354",
+      "checked_at": "2026-07-21T08:05:39.363894+00:00"
+    },
+    "https://arxiv.org/abs/2203.04955": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2203.04955",
+      "checked_at": "2026-07-21T08:05:39.098115+00:00"
+    },
+    "https://arxiv.org/abs/2203.11171": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2203.11171",
+      "checked_at": "2026-07-21T08:05:39.317106+00:00"
+    },
+    "https://arxiv.org/abs/2203.15556": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2203.15556",
+      "checked_at": "2026-07-21T08:05:39.776472+00:00"
+    },
+    "https://arxiv.org/abs/2204.01691": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2204.01691",
+      "checked_at": "2026-07-21T08:05:39.843524+00:00"
+    },
+    "https://arxiv.org/abs/2204.02311": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2204.02311",
+      "checked_at": "2026-07-21T08:05:39.341833+00:00"
+    },
+    "https://arxiv.org/abs/2204.14198": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2204.14198",
+      "checked_at": "2026-07-21T08:05:39.883631+00:00"
+    },
+    "https://arxiv.org/abs/2205.01917": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2205.01917",
+      "checked_at": "2026-07-21T08:05:39.756448+00:00"
+    },
+    "https://arxiv.org/abs/2205.06175": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2205.06175",
+      "checked_at": "2026-07-21T08:05:40.222866+00:00"
+    },
+    "https://arxiv.org/abs/2209.00588": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2209.00588",
+      "checked_at": "2026-07-21T08:05:40.019506+00:00"
+    },
+    "https://arxiv.org/abs/2209.06794": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2209.06794",
+      "checked_at": "2026-07-21T08:05:40.386565+00:00"
+    },
+    "https://arxiv.org/abs/2210.03094": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2210.03094",
+      "checked_at": "2026-07-21T08:05:40.116824+00:00"
+    },
+    "https://arxiv.org/abs/2210.03629": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2210.03629",
+      "checked_at": "2026-07-21T08:05:40.572840+00:00"
+    },
+    "https://arxiv.org/abs/2212.04385": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2212.04385",
+      "checked_at": "2026-07-21T08:05:40.318464+00:00"
+    },
+    "https://arxiv.org/abs/2212.06817": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2212.06817",
+      "checked_at": "2026-07-21T08:05:40.999724+00:00"
+    },
+    "https://arxiv.org/abs/2212.08073": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2212.08073",
+      "checked_at": "2026-07-21T08:05:40.934368+00:00"
+    },
+    "https://arxiv.org/abs/2301.04104": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2301.04104",
+      "checked_at": "2026-07-21T08:05:40.972189+00:00"
+    },
+    "https://arxiv.org/abs/2301.12597": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2301.12597",
+      "checked_at": "2026-07-21T08:05:41.216130+00:00"
+    },
+    "https://arxiv.org/abs/2302.04761": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2302.04761",
+      "checked_at": "2026-07-21T08:05:41.204572+00:00"
+    },
+    "https://arxiv.org/abs/2302.13971": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2302.13971",
+      "checked_at": "2026-07-21T08:05:41.267648+00:00"
+    },
+    "https://arxiv.org/abs/2302.14045": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2302.14045",
+      "checked_at": "2026-07-21T08:05:43.564839+00:00"
+    },
+    "https://arxiv.org/abs/2303.03378": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2303.03378",
+      "checked_at": "2026-07-21T08:05:41.486373+00:00"
+    },
+    "https://arxiv.org/abs/2303.04137": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2303.04137",
+      "checked_at": "2026-07-21T08:05:41.863305+00:00"
+    },
+    "https://arxiv.org/abs/2303.08774": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2303.08774",
+      "checked_at": "2026-07-21T08:05:42.516768+00:00"
+    },
+    "https://arxiv.org/abs/2304.03047": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2304.03047",
+      "checked_at": "2026-07-21T08:05:41.481993+00:00"
+    },
+    "https://arxiv.org/abs/2304.08485": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2304.08485",
+      "checked_at": "2026-07-21T08:05:42.101832+00:00"
+    },
+    "https://arxiv.org/abs/2304.10592": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2304.10592",
+      "checked_at": "2026-07-21T08:05:41.806247+00:00"
+    },
+    "https://arxiv.org/abs/2304.13705": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2304.13705",
+      "checked_at": "2026-07-21T08:05:41.768844+00:00"
+    },
+    "https://arxiv.org/abs/2305.06500": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2305.06500",
+      "checked_at": "2026-07-21T08:05:42.891016+00:00"
+    },
+    "https://arxiv.org/abs/2305.16986": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2305.16986",
+      "checked_at": "2026-07-21T08:05:42.090133+00:00"
+    },
+    "https://arxiv.org/abs/2305.18290": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2305.18290",
+      "checked_at": "2026-07-21T08:05:42.342973+00:00"
+    },
+    "https://arxiv.org/abs/2306.11706": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2306.11706",
+      "checked_at": "2026-07-21T08:05:42.951097+00:00"
+    },
+    "https://arxiv.org/abs/2307.09288": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2307.09288",
+      "checked_at": "2026-07-21T08:05:42.578644+00:00"
+    },
+    "https://arxiv.org/abs/2307.15818": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2307.15818",
+      "checked_at": "2026-07-21T08:05:42.751339+00:00"
+    },
+    "https://arxiv.org/abs/2308.01898": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2308.01898",
+      "checked_at": "2026-07-21T08:05:43.642376+00:00"
+    },
+    "https://arxiv.org/abs/2308.12966": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2308.12966",
+      "checked_at": "2026-07-21T08:05:42.820169+00:00"
+    },
+    "https://arxiv.org/abs/2309.09777": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2309.09777",
+      "checked_at": "2026-07-21T08:05:44.390997+00:00"
+    },
+    "https://arxiv.org/abs/2309.17080": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2309.17080",
+      "checked_at": "2026-07-21T08:05:44.147012+00:00"
+    },
+    "https://arxiv.org/abs/2310.06825": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2310.06825",
+      "checked_at": "2026-07-21T08:05:43.269061+00:00"
+    },
+    "https://arxiv.org/abs/2310.08864": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2310.08864",
+      "checked_at": "2026-07-21T08:05:43.273133+00:00"
+    },
+    "https://arxiv.org/abs/2312.02010": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2312.02010",
+      "checked_at": "2026-07-21T08:05:43.921237+00:00"
+    },
+    "https://arxiv.org/abs/2312.14238": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2312.14238",
+      "checked_at": "2026-07-21T08:05:43.686335+00:00"
+    },
+    "https://arxiv.org/abs/2402.15391": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2402.15391",
+      "checked_at": "2026-07-21T08:05:43.791370+00:00"
+    },
+    "https://arxiv.org/abs/2403.01823": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2403.01823",
+      "checked_at": "2026-07-21T08:05:44.181701+00:00"
+    },
+    "https://arxiv.org/abs/2404.08471": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2404.08471",
+      "checked_at": "2026-07-21T08:05:44.540263+00:00"
+    },
+    "https://arxiv.org/abs/2405.12213": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2405.12213",
+      "checked_at": "2026-07-21T08:05:44.869965+00:00"
+    },
+    "https://arxiv.org/abs/2406.09246": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2406.09246",
+      "checked_at": "2026-07-21T08:05:44.546825+00:00"
+    },
+    "https://arxiv.org/abs/2407.21783": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2407.21783",
+      "checked_at": "2026-07-21T08:05:44.534270+00:00"
+    },
+    "https://arxiv.org/abs/2408.14837": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2408.14837",
+      "checked_at": "2026-07-21T08:05:44.493603+00:00"
+    },
+    "https://arxiv.org/abs/2409.12191": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2409.12191",
+      "checked_at": "2026-07-21T08:05:45.061686+00:00"
+    },
+    "https://arxiv.org/abs/2410.24164": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2410.24164",
+      "checked_at": "2026-07-21T08:05:44.755047+00:00"
+    },
+    "https://arxiv.org/abs/2411.19650": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2411.19650",
+      "checked_at": "2026-07-21T08:05:44.935028+00:00"
+    },
+    "https://arxiv.org/abs/2412.19437": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2412.19437",
+      "checked_at": "2026-07-21T08:05:45.474143+00:00"
+    },
+    "https://arxiv.org/abs/2501.03575": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2501.03575",
+      "checked_at": "2026-07-21T08:05:44.880423+00:00"
+    },
+    "https://arxiv.org/abs/2501.09747": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2501.09747",
+      "checked_at": "2026-07-21T08:05:45.354124+00:00"
+    },
+    "https://arxiv.org/abs/2501.12948": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2501.12948",
+      "checked_at": "2026-07-21T08:05:45.454631+00:00"
+    },
+    "https://arxiv.org/abs/2502.13923": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2502.13923",
+      "checked_at": "2026-07-21T08:05:45.274988+00:00"
+    },
+    "https://arxiv.org/abs/2503.14734": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2503.14734",
+      "checked_at": "2026-07-21T08:05:45.328674+00:00"
+    },
+    "https://arxiv.org/abs/2504.16054": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2504.16054",
+      "checked_at": "2026-07-21T08:05:45.326895+00:00"
+    },
+    "https://arxiv.org/abs/2506.09985": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2506.09985",
+      "checked_at": "2026-07-21T08:05:46.351347+00:00"
+    },
+    "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+      "checked_at": "2026-07-21T08:05:45.922352+00:00"
+    },
+    "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+      "checked_at": "2026-07-21T08:05:46.044130+00:00"
+    },
+    "https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world/",
+      "checked_at": "2026-07-21T08:05:46.356721+00:00"
+    },
+    "https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/",
+      "checked_at": "2026-07-21T08:05:46.685729+00:00"
+    },
+    "https://deepmind.google/discover/blog/genie-3-a-new-frontier-for-world-models/": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+      "checked_at": "2026-07-21T08:05:46.520561+00:00"
+    },
+    "https://doi.org/10.1007/BF00344251": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://link.springer.com/article/10.1007/BF00344251",
+      "checked_at": "2026-07-21T08:05:49.340463+00:00"
+    },
+    "https://doi.org/10.1007/BF02478259": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://link.springer.com/article/10.1007/BF02478259",
+      "checked_at": "2026-07-21T08:05:50.152405+00:00"
+    },
+    "https://doi.org/10.1037/h0042519": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://psycnet.apa.org:443/doiLanding?doi=10.1037/h0042519",
+      "checked_at": "2026-07-21T08:05:49.807274+00:00"
+    },
+    "https://doi.org/10.1038/323533a0": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://www.nature.com/articles/323533a0",
+      "checked_at": "2026-07-21T08:05:49.986279+00:00"
+    },
+    "https://doi.org/10.1038/nature16961": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://www.nature.com/articles/nature16961",
+      "checked_at": "2026-07-21T08:05:50.061759+00:00"
+    },
+    "https://doi.org/10.1073/pnas.79.8.2554": {
+      "state": "blocked",
+      "status": 403,
+      "final_url": "https://pnas.org/doi/full/10.1073/pnas.79.8.2554",
+      "checked_at": "2026-07-21T08:05:47.454780+00:00"
+    },
+    "https://doi.org/10.1109/5.726791": {
+      "state": "ok",
+      "status": 202,
+      "final_url": "https://ieeexplore.ieee.org/document/726791/",
+      "checked_at": "2026-07-21T08:05:48.843510+00:00"
+    },
+    "https://doi.org/10.1109/CVPR.2009.5206848": {
+      "state": "ok",
+      "status": 202,
+      "final_url": "https://ieeexplore.ieee.org/document/5206848/",
+      "checked_at": "2026-07-21T08:05:49.503756+00:00"
+    },
+    "https://doi.org/10.1162/neco.1997.9.8.1735": {
+      "state": "blocked",
+      "status": 403,
+      "final_url": "https://direct.mit.edu/neco/article/9/8/1735-1780/6109",
+      "checked_at": "2026-07-21T08:05:50.333000+00:00"
+    },
+    "https://doi.org/10.1162/neco.2006.18.7.1527": {
+      "state": "blocked",
+      "status": 403,
+      "final_url": "https://direct.mit.edu/neco/article/18/7/1527-1554/7065",
+      "checked_at": "2026-07-21T08:05:50.485300+00:00"
+    },
+    "https://github.com/ChenRocks/UNITER": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/ChenRocks/UNITER",
+      "checked_at": "2026-07-21T08:05:50.870155+00:00"
+    },
+    "https://github.com/CompVis/latent-diffusion": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/CompVis/latent-diffusion",
+      "checked_at": "2026-07-21T08:05:51.103698+00:00"
+    },
+    "https://github.com/GengzeZhou/NavGPT": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/GengzeZhou/NavGPT",
+      "checked_at": "2026-07-21T08:05:51.854287+00:00"
+    },
+    "https://github.com/JeffWang987/DriveDreamer": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/JeffWang987/DriveDreamer",
+      "checked_at": "2026-07-21T08:05:51.094747+00:00"
+    },
+    "https://github.com/MarSaKi/ETPNav": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/MarSaKi/ETPNav",
+      "checked_at": "2026-07-21T08:05:51.682973+00:00"
+    },
+    "https://github.com/MarSaKi/VLN-BEVBert": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/MarSaKi/VLN-BEVBert",
+      "checked_at": "2026-07-21T08:05:51.617202+00:00"
+    },
+    "https://github.com/NVIDIA/Cosmos": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/NVIDIA/Cosmos",
+      "checked_at": "2026-07-21T08:05:51.950720+00:00"
+    },
+    "https://github.com/NVIDIA/Isaac-GR00T": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/NVIDIA/Isaac-GR00T",
+      "checked_at": "2026-07-21T08:05:51.979396+00:00"
+    },
+    "https://github.com/OpenGVLab/InternVL": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/OpenGVLab/InternVL",
+      "checked_at": "2026-07-21T08:05:52.170804+00:00"
+    },
+    "https://github.com/Physical-Intelligence/openpi": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/Physical-Intelligence/openpi",
+      "checked_at": "2026-07-21T08:05:52.883419+00:00"
+    },
+    "https://github.com/QwenLM/Qwen-VL": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/QwenLM/Qwen-VL",
+      "checked_at": "2026-07-21T08:05:52.828855+00:00"
+    },
+    "https://github.com/QwenLM/Qwen2-VL": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/QwenLM/Qwen3-VL",
+      "checked_at": "2026-07-21T08:05:53.196569+00:00"
+    },
+    "https://github.com/QwenLM/Qwen2.5-VL": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/QwenLM/Qwen3-VL",
+      "checked_at": "2026-07-21T08:05:53.205463+00:00"
+    },
+    "https://github.com/Vision-CAIR/MiniGPT-4": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/Vision-CAIR/MiniGPT-4",
+      "checked_at": "2026-07-21T08:05:53.281592+00:00"
+    },
+    "https://github.com/YicongHong/Recurrent-VLN-BERT": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/YicongHong/Recurrent-VLN-BERT",
+      "checked_at": "2026-07-21T08:05:53.674742+00:00"
+    },
+    "https://github.com/airbert-vln/airbert": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/airbert-vln/airbert",
+      "checked_at": "2026-07-21T08:05:54.256667+00:00"
+    },
+    "https://github.com/airsplay/R2R-EnvDrop": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/airsplay/R2R-EnvDrop",
+      "checked_at": "2026-07-21T08:05:53.970087+00:00"
+    },
+    "https://github.com/airsplay/lxmert": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/airsplay/lxmert",
+      "checked_at": "2026-07-21T08:05:54.146455+00:00"
+    },
+    "https://github.com/allenai/bilm-tf": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/allenai/bilm-tf",
+      "checked_at": "2026-07-21T08:05:54.638315+00:00"
+    },
+    "https://github.com/cshizhe/VLN-DUET": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/cshizhe/VLN-DUET",
+      "checked_at": "2026-07-21T08:05:54.420767+00:00"
+    },
+    "https://github.com/cshizhe/VLN-HAMT": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/cshizhe/VLN-HAMT",
+      "checked_at": "2026-07-21T08:05:54.559041+00:00"
+    },
+    "https://github.com/danijar/dreamer": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/danijar/dreamer",
+      "checked_at": "2026-07-21T08:05:54.865114+00:00"
+    },
+    "https://github.com/danijar/dreamerv2": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/danijar/dreamerv2",
+      "checked_at": "2026-07-21T08:05:55.341613+00:00"
+    },
+    "https://github.com/danijar/dreamerv3": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/danijar/dreamerv3",
+      "checked_at": "2026-07-21T08:05:55.993205+00:00"
+    },
+    "https://github.com/deepseek-ai/DeepSeek-R1": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/deepseek-ai/DeepSeek-R1",
+      "checked_at": "2026-07-21T08:05:55.853120+00:00"
+    },
+    "https://github.com/deepseek-ai/DeepSeek-V3": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "checked_at": "2026-07-21T08:05:56.037162+00:00"
+    },
+    "https://github.com/eloialonso/iris": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/eloialonso/iris",
+      "checked_at": "2026-07-21T08:05:55.802729+00:00"
+    },
+    "https://github.com/eric-mitchell/direct-preference-optimization": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/eric-mitchell/direct-preference-optimization",
+      "checked_at": "2026-07-21T08:05:56.036127+00:00"
+    },
+    "https://github.com/etched-ai/open-oasis": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/etched-ai/open-oasis",
+      "checked_at": "2026-07-21T08:05:57.110241+00:00"
+    },
+    "https://github.com/facebookresearch/fairseq": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/facebookresearch/fairseq",
+      "checked_at": "2026-07-21T08:05:57.009408+00:00"
+    },
+    "https://github.com/facebookresearch/jepa": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/facebookresearch/jepa",
+      "checked_at": "2026-07-21T08:05:57.614438+00:00"
+    },
+    "https://github.com/facebookresearch/llama": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/meta-llama/llama",
+      "checked_at": "2026-07-21T08:05:57.352314+00:00"
+    },
+    "https://github.com/facebookresearch/mae": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/facebookresearch/mae",
+      "checked_at": "2026-07-21T08:05:57.057516+00:00"
+    },
+    "https://github.com/facebookresearch/vilbert-multi-task": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/facebookresearch/vilbert-multi-task",
+      "checked_at": "2026-07-21T08:05:57.209464+00:00"
+    },
+    "https://github.com/facebookresearch/vjepa2": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/facebookresearch/vjepa2",
+      "checked_at": "2026-07-21T08:05:58.551297+00:00"
+    },
+    "https://github.com/goodfeli/adversarial": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/goodfeli/adversarial",
+      "checked_at": "2026-07-21T08:05:58.270948+00:00"
+    },
+    "https://github.com/google-deepmind/open_x_embodiment": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/google-deepmind/open_x_embodiment",
+      "checked_at": "2026-07-21T08:05:58.293839+00:00"
+    },
+    "https://github.com/google-research/FLAN": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/google-research/FLAN",
+      "checked_at": "2026-07-21T08:05:58.618672+00:00"
+    },
+    "https://github.com/google-research/bert": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/google-research/bert",
+      "checked_at": "2026-07-21T08:05:58.521134+00:00"
+    },
+    "https://github.com/google-research/planet": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/google-research/planet",
+      "checked_at": "2026-07-21T08:05:58.729856+00:00"
+    },
+    "https://github.com/google-research/text-to-text-transfer-transformer": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/google-research/text-to-text-transfer-transformer",
+      "checked_at": "2026-07-21T08:05:59.647430+00:00"
+    },
+    "https://github.com/google-research/vision_transformer": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/google-research/vision_transformer",
+      "checked_at": "2026-07-21T08:05:59.893634+00:00"
+    },
+    "https://github.com/haotian-liu/LLaVA": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/haotian-liu/LLaVA",
+      "checked_at": "2026-07-21T08:05:59.502172+00:00"
+    },
+    "https://github.com/hardmaru/WorldModelsExperiments": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/hardmaru/WorldModelsExperiments",
+      "checked_at": "2026-07-21T08:05:59.675490+00:00"
+    },
+    "https://github.com/hojonathanho/diffusion": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/hojonathanho/diffusion",
+      "checked_at": "2026-07-21T08:06:01.066707+00:00"
+    },
+    "https://github.com/jacobkrantz/VLN-CE": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/jacobkrantz/VLN-CE",
+      "checked_at": "2026-07-21T08:06:25.634331+00:00"
+    },
+    "https://github.com/jannerm/mbpo": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/jannerm/mbpo",
+      "checked_at": "2026-07-21T08:06:00.661257+00:00"
+    },
+    "https://github.com/kchua/handful-of-trials": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/kchua/handful-of-trials",
+      "checked_at": "2026-07-21T08:06:01.022290+00:00"
+    },
+    "https://github.com/kuz/DeepMind-Atari-Deep-Q-Learner": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/kuz/DeepMind-Atari-Deep-Q-Learner",
+      "checked_at": "2026-07-21T08:06:00.939000+00:00"
+    },
+    "https://github.com/meta-llama/llama3": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/meta-llama/llama3",
+      "checked_at": "2026-07-21T08:06:01.313164+00:00"
+    },
+    "https://github.com/microsoft/CogACT": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/microsoft/CogACT",
+      "checked_at": "2026-07-21T08:06:02.582528+00:00"
+    },
+    "https://github.com/microsoft/LoRA": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/microsoft/LoRA",
+      "checked_at": "2026-07-21T08:06:02.184809+00:00"
+    },
+    "https://github.com/microsoft/Oscar": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/microsoft/Oscar",
+      "checked_at": "2026-07-21T08:06:02.288578+00:00"
+    },
+    "https://github.com/microsoft/unilm": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/microsoft/unilm",
+      "checked_at": "2026-07-21T08:06:02.253738+00:00"
+    },
+    "https://github.com/mistralai/mistral-src": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/mistralai/mistral-inference",
+      "checked_at": "2026-07-21T08:06:05.092108+00:00"
+    },
+    "https://github.com/nicklashansen/tdmpc": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/nicklashansen/tdmpc",
+      "checked_at": "2026-07-21T08:06:04.744389+00:00"
+    },
+    "https://github.com/octo-models/octo": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/octo-models/octo",
+      "checked_at": "2026-07-21T08:06:05.017999+00:00"
+    },
+    "https://github.com/openai/CLIP": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/openai/CLIP",
+      "checked_at": "2026-07-21T08:06:07.029129+00:00"
+    },
+    "https://github.com/openai/finetune-transformer-lm": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/openai/finetune-transformer-lm",
+      "checked_at": "2026-07-21T08:06:07.277893+00:00"
+    },
+    "https://github.com/openai/gpt-2": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/openai/gpt-2",
+      "checked_at": "2026-07-21T08:06:36.000148+00:00"
+    },
+    "https://github.com/openvla/openvla": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/openvla/openvla",
+      "checked_at": "2026-07-21T08:06:08.271734+00:00"
+    },
+    "https://github.com/real-stanford/diffusion_policy": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/real-stanford/diffusion_policy",
+      "checked_at": "2026-07-21T08:06:08.152294+00:00"
+    },
+    "https://github.com/ronghanghu/speaker_follower": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/ronghanghu/speaker_follower",
+      "checked_at": "2026-07-21T08:06:08.606235+00:00"
+    },
+    "https://github.com/salesforce/ALBEF": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/salesforce/ALBEF",
+      "checked_at": "2026-07-21T08:06:08.778692+00:00"
+    },
+    "https://github.com/salesforce/BLIP": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/salesforce/BLIP",
+      "checked_at": "2026-07-21T08:06:09.292068+00:00"
+    },
+    "https://github.com/salesforce/LAVIS": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/salesforce/LAVIS",
+      "checked_at": "2026-07-21T08:06:09.566872+00:00"
+    },
+    "https://github.com/tensorflow/mesh": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/tensorflow/mesh",
+      "checked_at": "2026-07-21T08:06:09.667104+00:00"
+    },
+    "https://github.com/tonyzhaozh/aloha": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/tonyzhaozh/aloha",
+      "checked_at": "2026-07-21T08:06:09.869602+00:00"
+    },
+    "https://github.com/uclanlp/visualbert": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/uclanlp/visualbert",
+      "checked_at": "2026-07-21T08:06:10.205543+00:00"
+    },
+    "https://github.com/vimalabs/VIMA": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/vimalabs/VIMA",
+      "checked_at": "2026-07-21T08:06:10.726739+00:00"
+    },
+    "https://github.com/weituo12321/PREVALENT": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/weituo12321/PREVALENT",
+      "checked_at": "2026-07-21T08:06:10.806121+00:00"
+    },
+    "https://github.com/ysymyth/ReAct": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/ysymyth/ReAct",
+      "checked_at": "2026-07-21T08:06:10.864044+00:00"
+    },
+    "https://github.com/zd11024/NaviLLM": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://github.com/zd11024/NaviLLM",
+      "checked_at": "2026-07-21T08:06:11.345601+00:00"
+    },
+    "https://mitpress.mit.edu/9780262631112/perceptrons/": {
+      "state": "blocked",
+      "status": 403,
+      "final_url": "https://mitpress.mit.edu/9780262631112/perceptrons/",
+      "checked_at": "2026-07-21T08:06:11.145262+00:00"
+    },
+    "https://oasis-model.github.io/": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://oasis-model.github.io/",
+      "checked_at": "2026-07-21T08:06:11.336932+00:00"
+    },
+    "https://openai.com/index/chatgpt/": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://openai.com/index/chatgpt/",
+      "checked_at": "2026-07-21T08:06:11.302281+00:00"
+    },
+    "https://openai.com/index/learning-to-reason-with-llms/": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://openai.com/index/learning-to-reason-with-llms/",
+      "checked_at": "2026-07-21T08:06:11.737402+00:00"
+    },
+    "https://openai.com/index/video-generation-models-as-world-simulators/": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://openai.com/index/video-generation-models-as-world-simulators/",
+      "checked_at": "2026-07-21T08:06:11.871186+00:00"
+    },
+    "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+      "checked_at": "2026-07-21T08:06:12.476951+00:00"
+    },
+    "https://pure.mpg.de/pubman/item/item_2346268_3/component/file_2346267/Hebb_1949_The_Organization_of_Behavior.pdf": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://pure.mpg.de/rest/items/item_2346268_3/component/file_2346267/content",
+      "checked_at": "2026-07-21T08:06:12.644562+00:00"
+    },
+    "https://www.figure.ai/news/helix": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://www.figure.ai/news/helix",
+      "checked_at": "2026-07-21T08:06:12.279586+00:00"
+    },
+    "https://www.jmlr.org/papers/v3/bengio03a.html": {
+      "state": "ok",
+      "status": 200,
+      "final_url": "https://www.jmlr.org/papers/v3/bengio03a.html",
+      "checked_at": "2026-07-21T08:06:12.157288+00:00"
+    }
+  }
+}

@@ -1,0 +1,1229 @@
+{
+  "mcp": {
+    "parents": [],
+    "children": [
+      "hebb",
+      "perceptron"
+    ]
+  },
+  "hebb": {
+    "parents": [
+      "mcp"
+    ],
+    "children": [
+      "perceptron",
+      "hopfield"
+    ]
+  },
+  "perceptron": {
+    "parents": [
+      "mcp",
+      "hebb"
+    ],
+    "children": [
+      "perceptrons",
+      "neo",
+      "backprop"
+    ]
+  },
+  "perceptrons": {
+    "parents": [
+      "perceptron"
+    ],
+    "children": []
+  },
+  "neo": {
+    "parents": [
+      "perceptron"
+    ],
+    "children": [
+      "lenet"
+    ]
+  },
+  "hopfield": {
+    "parents": [
+      "hebb"
+    ],
+    "children": []
+  },
+  "backprop": {
+    "parents": [
+      "perceptron"
+    ],
+    "children": [
+      "lstm",
+      "lenet",
+      "nplm",
+      "dbn",
+      "vae",
+      "dropout",
+      "gan",
+      "adam",
+      "unet"
+    ]
+  },
+  "dyna": {
+    "parents": [],
+    "children": [
+      "videopred",
+      "i2a",
+      "worldmodels",
+      "muzero",
+      "pets"
+    ]
+  },
+  "lstm": {
+    "parents": [
+      "backprop"
+    ],
+    "children": [
+      "seq2seq",
+      "layernorm",
+      "elmo"
+    ]
+  },
+  "lenet": {
+    "parents": [
+      "neo",
+      "backprop"
+    ],
+    "children": [
+      "alexnet",
+      "showtell",
+      "videopred",
+      "unet"
+    ]
+  },
+  "nplm": {
+    "parents": [
+      "backprop"
+    ],
+    "children": [
+      "w2v",
+      "seq2seq",
+      "gpt1",
+      "clip"
+    ]
+  },
+  "dbn": {
+    "parents": [
+      "backprop"
+    ],
+    "children": []
+  },
+  "imagenet": {
+    "parents": [],
+    "children": [
+      "alexnet"
+    ]
+  },
+  "alexnet": {
+    "parents": [
+      "lenet",
+      "imagenet"
+    ],
+    "children": [
+      "resnet",
+      "dqn",
+      "batchnorm"
+    ]
+  },
+  "w2v": {
+    "parents": [
+      "nplm"
+    ],
+    "children": [
+      "elmo"
+    ]
+  },
+  "dqn": {
+    "parents": [
+      "alexnet"
+    ],
+    "children": [
+      "alphago",
+      "humanprefs",
+      "simple"
+    ]
+  },
+  "vae": {
+    "parents": [
+      "backprop"
+    ],
+    "children": [
+      "ddpm",
+      "act"
+    ]
+  },
+  "seq2seq": {
+    "parents": [
+      "lstm",
+      "nplm"
+    ],
+    "children": [
+      "showtell",
+      "attention",
+      "transformer",
+      "speaker"
+    ]
+  },
+  "dropout": {
+    "parents": [
+      "backprop"
+    ],
+    "children": []
+  },
+  "gan": {
+    "parents": [
+      "backprop"
+    ],
+    "children": []
+  },
+  "showtell": {
+    "parents": [
+      "seq2seq",
+      "lenet"
+    ],
+    "children": [
+      "vqa",
+      "r2r",
+      "coca"
+    ]
+  },
+  "attention": {
+    "parents": [
+      "seq2seq"
+    ],
+    "children": [
+      "transformer",
+      "latentdiffusion"
+    ]
+  },
+  "adam": {
+    "parents": [
+      "backprop"
+    ],
+    "children": []
+  },
+  "batchnorm": {
+    "parents": [
+      "alexnet"
+    ],
+    "children": [
+      "layernorm"
+    ]
+  },
+  "resnet": {
+    "parents": [
+      "alexnet"
+    ],
+    "children": [
+      "vilbert",
+      "lxmert",
+      "vit",
+      "visualbert"
+    ]
+  },
+  "unet": {
+    "parents": [
+      "lenet",
+      "backprop"
+    ],
+    "children": []
+  },
+  "vqa": {
+    "parents": [
+      "showtell"
+    ],
+    "children": []
+  },
+  "alphago": {
+    "parents": [
+      "dqn"
+    ],
+    "children": []
+  },
+  "layernorm": {
+    "parents": [
+      "batchnorm",
+      "lstm"
+    ],
+    "children": []
+  },
+  "videopred": {
+    "parents": [
+      "dyna",
+      "lenet"
+    ],
+    "children": [
+      "gaia",
+      "drivedreamer",
+      "genie",
+      "sora",
+      "cosmos",
+      "bcz",
+      "diffusionpolicy",
+      "simple",
+      "gamengen"
+    ]
+  },
+  "humanprefs": {
+    "parents": [
+      "dqn"
+    ],
+    "children": [
+      "instructgpt",
+      "constitutionalai"
+    ]
+  },
+  "transformer": {
+    "parents": [
+      "attention",
+      "seq2seq"
+    ],
+    "children": [
+      "gpt1",
+      "bert",
+      "gpt3",
+      "vit",
+      "gato",
+      "rt1",
+      "t5",
+      "switch",
+      "vima",
+      "act",
+      "iris"
+    ]
+  },
+  "r2r": {
+    "parents": [
+      "showtell"
+    ],
+    "children": [
+      "speaker",
+      "vlnbert",
+      "rxr",
+      "hamt",
+      "navgpt",
+      "envdrop",
+      "vlnce"
+    ]
+  },
+  "i2a": {
+    "parents": [
+      "dyna"
+    ],
+    "children": []
+  },
+  "bert": {
+    "parents": [
+      "transformer"
+    ],
+    "children": [
+      "vilbert",
+      "lxmert",
+      "vlnbert",
+      "rag",
+      "mae",
+      "roberta",
+      "t5",
+      "visualbert",
+      "uniter",
+      "airbert"
+    ]
+  },
+  "elmo": {
+    "parents": [
+      "w2v",
+      "lstm"
+    ],
+    "children": []
+  },
+  "gpt1": {
+    "parents": [
+      "transformer",
+      "nplm"
+    ],
+    "children": [
+      "gpt3",
+      "gpt2"
+    ]
+  },
+  "speaker": {
+    "parents": [
+      "r2r",
+      "seq2seq"
+    ],
+    "children": [
+      "envdrop"
+    ]
+  },
+  "pets": {
+    "parents": [
+      "dyna"
+    ],
+    "children": [
+      "mbpo"
+    ]
+  },
+  "worldmodels": {
+    "parents": [
+      "dyna"
+    ],
+    "children": [
+      "planet",
+      "vjepa"
+    ]
+  },
+  "gpt2": {
+    "parents": [
+      "gpt1"
+    ],
+    "children": []
+  },
+  "roberta": {
+    "parents": [
+      "bert"
+    ],
+    "children": []
+  },
+  "lxmert": {
+    "parents": [
+      "bert",
+      "resnet"
+    ],
+    "children": []
+  },
+  "vilbert": {
+    "parents": [
+      "bert",
+      "resnet"
+    ],
+    "children": []
+  },
+  "visualbert": {
+    "parents": [
+      "bert",
+      "resnet"
+    ],
+    "children": [
+      "uniter"
+    ]
+  },
+  "envdrop": {
+    "parents": [
+      "speaker",
+      "r2r"
+    ],
+    "children": []
+  },
+  "vlnbert": {
+    "parents": [
+      "r2r",
+      "bert"
+    ],
+    "children": [
+      "prevalent",
+      "recurrentvln",
+      "airbert"
+    ]
+  },
+  "mbpo": {
+    "parents": [
+      "pets"
+    ],
+    "children": []
+  },
+  "planet": {
+    "parents": [
+      "worldmodels"
+    ],
+    "children": [
+      "dreamer",
+      "tdmpc"
+    ]
+  },
+  "simple": {
+    "parents": [
+      "videopred",
+      "dqn"
+    ],
+    "children": []
+  },
+  "gpt3": {
+    "parents": [
+      "gpt1",
+      "transformer"
+    ],
+    "children": [
+      "scaling",
+      "rag",
+      "flan",
+      "cot",
+      "instructgpt",
+      "flamingo",
+      "saycan",
+      "palme",
+      "navgpt",
+      "lora",
+      "palm",
+      "toolformer",
+      "kosmos1"
+    ]
+  },
+  "rag": {
+    "parents": [
+      "bert",
+      "gpt3"
+    ],
+    "children": [
+      "react"
+    ]
+  },
+  "scaling": {
+    "parents": [
+      "gpt3"
+    ],
+    "children": [
+      "chinchilla",
+      "switch",
+      "palm"
+    ]
+  },
+  "t5": {
+    "parents": [
+      "transformer",
+      "bert"
+    ],
+    "children": [
+      "pali"
+    ]
+  },
+  "ddpm": {
+    "parents": [
+      "vae"
+    ],
+    "children": [
+      "latentdiffusion",
+      "diffusionpolicy",
+      "gamengen"
+    ]
+  },
+  "vit": {
+    "parents": [
+      "transformer",
+      "resnet"
+    ],
+    "children": [
+      "clip",
+      "palme",
+      "qwen2vl",
+      "mae",
+      "pali",
+      "vjepa"
+    ]
+  },
+  "oscar": {
+    "parents": [
+      "uniter"
+    ],
+    "children": []
+  },
+  "uniter": {
+    "parents": [
+      "visualbert",
+      "bert"
+    ],
+    "children": [
+      "oscar",
+      "albef"
+    ]
+  },
+  "prevalent": {
+    "parents": [
+      "vlnbert"
+    ],
+    "children": []
+  },
+  "rxr": {
+    "parents": [
+      "r2r"
+    ],
+    "children": []
+  },
+  "vlnce": {
+    "parents": [
+      "r2r"
+    ],
+    "children": [
+      "etpnav",
+      "navillm"
+    ]
+  },
+  "dreamer": {
+    "parents": [
+      "planet"
+    ],
+    "children": [
+      "dreamerv2",
+      "iris"
+    ]
+  },
+  "muzero": {
+    "parents": [
+      "dyna"
+    ],
+    "children": [
+      "tdmpc"
+    ]
+  },
+  "flan": {
+    "parents": [
+      "gpt3"
+    ],
+    "children": []
+  },
+  "lora": {
+    "parents": [
+      "gpt3"
+    ],
+    "children": []
+  },
+  "switch": {
+    "parents": [
+      "transformer",
+      "scaling"
+    ],
+    "children": [
+      "deepseekv3"
+    ]
+  },
+  "albef": {
+    "parents": [
+      "clip",
+      "uniter"
+    ],
+    "children": []
+  },
+  "align": {
+    "parents": [
+      "clip"
+    ],
+    "children": []
+  },
+  "clip": {
+    "parents": [
+      "vit",
+      "nplm"
+    ],
+    "children": [
+      "align",
+      "flamingo",
+      "blip",
+      "llava",
+      "albef",
+      "coca",
+      "kosmos1",
+      "internvl",
+      "vima"
+    ]
+  },
+  "airbert": {
+    "parents": [
+      "vlnbert",
+      "bert"
+    ],
+    "children": []
+  },
+  "recurrentvln": {
+    "parents": [
+      "vlnbert"
+    ],
+    "children": []
+  },
+  "chinchilla": {
+    "parents": [
+      "scaling"
+    ],
+    "children": [
+      "llama",
+      "deepseekv3"
+    ]
+  },
+  "cot": {
+    "parents": [
+      "gpt3"
+    ],
+    "children": [
+      "o1",
+      "selfconsistency",
+      "react"
+    ]
+  },
+  "instructgpt": {
+    "parents": [
+      "gpt3",
+      "humanprefs"
+    ],
+    "children": [
+      "chatgpt",
+      "gpt4",
+      "dpo",
+      "o1",
+      "constitutionalai",
+      "llama2"
+    ]
+  },
+  "palm": {
+    "parents": [
+      "scaling",
+      "gpt3"
+    ],
+    "children": []
+  },
+  "selfconsistency": {
+    "parents": [
+      "cot"
+    ],
+    "children": []
+  },
+  "latentdiffusion": {
+    "parents": [
+      "ddpm",
+      "attention"
+    ],
+    "children": []
+  },
+  "mae": {
+    "parents": [
+      "vit",
+      "bert"
+    ],
+    "children": []
+  },
+  "bcz": {
+    "parents": [
+      "videopred"
+    ],
+    "children": [
+      "robocat"
+    ]
+  },
+  "gato": {
+    "parents": [
+      "transformer"
+    ],
+    "children": [
+      "robocat"
+    ]
+  },
+  "rt1": {
+    "parents": [
+      "transformer"
+    ],
+    "children": [
+      "rt2",
+      "openx"
+    ]
+  },
+  "saycan": {
+    "parents": [
+      "gpt3"
+    ],
+    "children": []
+  },
+  "vima": {
+    "parents": [
+      "transformer",
+      "clip"
+    ],
+    "children": []
+  },
+  "blip": {
+    "parents": [
+      "clip"
+    ],
+    "children": [
+      "blip2"
+    ]
+  },
+  "coca": {
+    "parents": [
+      "clip",
+      "showtell"
+    ],
+    "children": []
+  },
+  "flamingo": {
+    "parents": [
+      "clip",
+      "gpt3"
+    ],
+    "children": [
+      "blip2"
+    ]
+  },
+  "pali": {
+    "parents": [
+      "vit",
+      "t5"
+    ],
+    "children": [
+      "qwenvl"
+    ]
+  },
+  "duet": {
+    "parents": [
+      "hamt"
+    ],
+    "children": [
+      "etpnav",
+      "bevbert"
+    ]
+  },
+  "hamt": {
+    "parents": [
+      "r2r"
+    ],
+    "children": [
+      "duet",
+      "bevbert"
+    ]
+  },
+  "dreamerv2": {
+    "parents": [
+      "dreamer"
+    ],
+    "children": [
+      "dreamerv3"
+    ]
+  },
+  "iris": {
+    "parents": [
+      "dreamer",
+      "transformer"
+    ],
+    "children": []
+  },
+  "tdmpc": {
+    "parents": [
+      "planet",
+      "muzero"
+    ],
+    "children": [
+      "vjepa2"
+    ]
+  },
+  "chatgpt": {
+    "parents": [
+      "instructgpt"
+    ],
+    "children": []
+  },
+  "constitutionalai": {
+    "parents": [
+      "instructgpt",
+      "humanprefs"
+    ],
+    "children": []
+  },
+  "dpo": {
+    "parents": [
+      "instructgpt"
+    ],
+    "children": []
+  },
+  "gpt4": {
+    "parents": [
+      "instructgpt"
+    ],
+    "children": []
+  },
+  "llama": {
+    "parents": [
+      "chinchilla"
+    ],
+    "children": [
+      "llava",
+      "llama2",
+      "mistral7b"
+    ]
+  },
+  "llama2": {
+    "parents": [
+      "llama",
+      "instructgpt"
+    ],
+    "children": [
+      "llama3"
+    ]
+  },
+  "mistral7b": {
+    "parents": [
+      "llama"
+    ],
+    "children": []
+  },
+  "react": {
+    "parents": [
+      "cot",
+      "rag"
+    ],
+    "children": [
+      "toolformer"
+    ]
+  },
+  "toolformer": {
+    "parents": [
+      "gpt3",
+      "react"
+    ],
+    "children": []
+  },
+  "act": {
+    "parents": [
+      "transformer",
+      "vae"
+    ],
+    "children": []
+  },
+  "diffusionpolicy": {
+    "parents": [
+      "ddpm",
+      "videopred"
+    ],
+    "children": [
+      "cogact"
+    ]
+  },
+  "palme": {
+    "parents": [
+      "gpt3",
+      "vit"
+    ],
+    "children": [
+      "rt2"
+    ]
+  },
+  "robocat": {
+    "parents": [
+      "gato",
+      "bcz"
+    ],
+    "children": []
+  },
+  "blip2": {
+    "parents": [
+      "blip",
+      "flamingo"
+    ],
+    "children": [
+      "instructblip",
+      "minigpt4"
+    ]
+  },
+  "instructblip": {
+    "parents": [
+      "blip2"
+    ],
+    "children": []
+  },
+  "kosmos1": {
+    "parents": [
+      "gpt3",
+      "clip"
+    ],
+    "children": []
+  },
+  "llava": {
+    "parents": [
+      "clip",
+      "llama"
+    ],
+    "children": [
+      "qwen2vl",
+      "minigpt4",
+      "qwenvl",
+      "internvl"
+    ]
+  },
+  "minigpt4": {
+    "parents": [
+      "blip2",
+      "llava"
+    ],
+    "children": []
+  },
+  "qwenvl": {
+    "parents": [
+      "llava",
+      "pali"
+    ],
+    "children": []
+  },
+  "bevbert": {
+    "parents": [
+      "hamt",
+      "duet"
+    ],
+    "children": []
+  },
+  "etpnav": {
+    "parents": [
+      "vlnce",
+      "duet"
+    ],
+    "children": []
+  },
+  "navgpt": {
+    "parents": [
+      "r2r",
+      "gpt3"
+    ],
+    "children": [
+      "navillm"
+    ]
+  },
+  "dreamerv3": {
+    "parents": [
+      "dreamerv2"
+    ],
+    "children": []
+  },
+  "drivedreamer": {
+    "parents": [
+      "videopred"
+    ],
+    "children": [
+      "unisim"
+    ]
+  },
+  "gaia": {
+    "parents": [
+      "videopred"
+    ],
+    "children": [
+      "unisim"
+    ]
+  },
+  "unisim": {
+    "parents": [
+      "gaia",
+      "drivedreamer"
+    ],
+    "children": []
+  },
+  "rt2": {
+    "parents": [
+      "rt1",
+      "palme"
+    ],
+    "children": [
+      "openvla",
+      "pi0",
+      "geminirobotics",
+      "groot",
+      "helix",
+      "rth",
+      "cogact",
+      "fast"
+    ]
+  },
+  "openx": {
+    "parents": [
+      "rt1"
+    ],
+    "children": [
+      "openvla",
+      "octo"
+    ]
+  },
+  "deepseekv3": {
+    "parents": [
+      "switch",
+      "chinchilla"
+    ],
+    "children": []
+  },
+  "llama3": {
+    "parents": [
+      "llama2"
+    ],
+    "children": []
+  },
+  "o1": {
+    "parents": [
+      "cot",
+      "instructgpt"
+    ],
+    "children": [
+      "r1"
+    ]
+  },
+  "cogact": {
+    "parents": [
+      "rt2",
+      "diffusionpolicy"
+    ],
+    "children": []
+  },
+  "octo": {
+    "parents": [
+      "openx"
+    ],
+    "children": []
+  },
+  "openvla": {
+    "parents": [
+      "rt2",
+      "openx"
+    ],
+    "children": []
+  },
+  "pi0": {
+    "parents": [
+      "rt2"
+    ],
+    "children": [
+      "pi05",
+      "fast"
+    ]
+  },
+  "rth": {
+    "parents": [
+      "rt2"
+    ],
+    "children": []
+  },
+  "internvl": {
+    "parents": [
+      "clip",
+      "llava"
+    ],
+    "children": []
+  },
+  "qwen2vl": {
+    "parents": [
+      "vit",
+      "llava"
+    ],
+    "children": [
+      "qwen25vl"
+    ]
+  },
+  "navillm": {
+    "parents": [
+      "navgpt",
+      "vlnce"
+    ],
+    "children": []
+  },
+  "gamengen": {
+    "parents": [
+      "ddpm",
+      "videopred"
+    ],
+    "children": [
+      "oasis"
+    ]
+  },
+  "genie": {
+    "parents": [
+      "videopred"
+    ],
+    "children": [
+      "genie2"
+    ]
+  },
+  "genie2": {
+    "parents": [
+      "genie"
+    ],
+    "children": [
+      "genie3"
+    ]
+  },
+  "oasis": {
+    "parents": [
+      "gamengen"
+    ],
+    "children": []
+  },
+  "sora": {
+    "parents": [
+      "videopred"
+    ],
+    "children": []
+  },
+  "vjepa": {
+    "parents": [
+      "vit",
+      "worldmodels"
+    ],
+    "children": [
+      "vjepa2"
+    ]
+  },
+  "r1": {
+    "parents": [
+      "o1"
+    ],
+    "children": []
+  },
+  "fast": {
+    "parents": [
+      "rt2",
+      "pi0"
+    ],
+    "children": []
+  },
+  "geminirobotics": {
+    "parents": [
+      "rt2"
+    ],
+    "children": []
+  },
+  "groot": {
+    "parents": [
+      "rt2"
+    ],
+    "children": []
+  },
+  "helix": {
+    "parents": [
+      "rt2"
+    ],
+    "children": []
+  },
+  "pi05": {
+    "parents": [
+      "pi0"
+    ],
+    "children": []
+  },
+  "qwen25vl": {
+    "parents": [
+      "qwen2vl"
+    ],
+    "children": []
+  },
+  "cosmos": {
+    "parents": [
+      "videopred"
+    ],
+    "children": []
+  },
+  "genie3": {
+    "parents": [
+      "genie2"
+    ],
+    "children": []
+  },
+  "vjepa2": {
+    "parents": [
+      "vjepa",
+      "tdmpc"
+    ],
+    "children": []
+  }
+}
