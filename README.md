@@ -48,3 +48,11 @@ npm run dev
 ```
 
 前端在启动和构建前自动把 `data/works.json` 与 `reports/` 同步到 `public/`，因此知识库更新后重新运行 `npm run dev` 或 `npm run build` 即可刷新地图。节点可通过 `?work=<id>` 深链定位，左侧支持搜索、分支/类型筛选和时间顺序切换。
+
+## 部署
+
+推送到 `master` 分支后，GitHub Actions 会自动构建并发布到 GitHub Pages：
+
+<https://aaronchou313.github.io/nn-research-vault/>
+
+仓库的 Pages 来源需设置为 **GitHub Actions**。部署工作流也可在 Actions 页面手动触发。

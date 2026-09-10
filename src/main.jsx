@@ -66,7 +66,7 @@ function App() {
   const [error, setError] = useState('')
 
   useEffect(() => {
-    fetch('/data/works.json')
+    fetch(`${import.meta.env.BASE_URL}data/works.json`)
       .then((response) => {
         if (!response.ok) throw new Error('无法加载知识库目录')
         return response.json()
@@ -86,7 +86,7 @@ function App() {
     if (!selected) return
     const controller = new AbortController()
     setReport('')
-    fetch(`/${selected.report}`, { signal: controller.signal })
+    fetch(`${import.meta.env.BASE_URL}${selected.report}`, { signal: controller.signal })
       .then((response) => {
         if (!response.ok) throw new Error('报告暂时不可用')
         return response.text()
